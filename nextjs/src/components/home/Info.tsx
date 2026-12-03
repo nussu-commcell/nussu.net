@@ -23,25 +23,22 @@ export function Info() {
     const a = two.current;
     const b = three.current;
     if (!a || !b) return;
-    const seen = { two: false, three: false };
+    // Port of Framer's scroll-driven variantAppearEffect (targets text-2 and text-3, threshold 0.5 of the
+    // viewport height, element offset minus 1): variant two from text-2's trigger point, three from text-3's.
     const update = () => {
-      if (seen.three) setVariant("three");
-      else if (seen.two) setVariant("two");
-      else setVariant(b.getBoundingClientRect().top < 0 ? "three" : "one");
+      const y = window.scrollY;
+      const lag = 0.5 * window.innerHeight + 1;
+      const c0 = a.getBoundingClientRect().top + y - lag;
+      const c1 = b.getBoundingClientRect().top + y - lag;
+      setVariant(y >= c1 ? "three" : y >= c0 ? "two" : "one");
     };
-    const io = new IntersectionObserver(
-      (entries) => {
-        for (const e of entries) {
-          if (e.target === a) seen.two = e.isIntersecting;
-          if (e.target === b) seen.three = e.isIntersecting;
-        }
-        update();
-      },
-      { threshold: 0.5 },
-    );
-    io.observe(a);
-    io.observe(b);
-    return () => io.disconnect();
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    return () => {
+      window.removeEventListener("scroll", update);
+      window.removeEventListener("resize", update);
+    };
   }, []);
 
   return (

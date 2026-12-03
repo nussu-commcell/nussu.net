@@ -44,7 +44,6 @@ Preview deployments set `SITE_NOINDEX=1`.
 - "Offical" fixed to "Official" in every title; YIH Reopening gets its own title; copyright shows the current year.
 - Absolute links everywhere (Framer's relative links produced `/work/work/...` URLs; old ones 301).
 - `/work`, `/blog`, `/nus120-merch` (in the old sitemap, 404 on Framer) redirect.
-- Home headline stays readable when a floating photo passes over it.
 - About: the tablet committees carousel is no longer hidden behind the next section; "NUS College Clubdifficulty" fixed.
 - Work and blog pages use the standard menu (Framer had leftover template links); the 404 menu has YIH Reopening.
 - Freshman cards link internally to their project pages.
