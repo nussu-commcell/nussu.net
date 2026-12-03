@@ -39,7 +39,7 @@ export function ProjectItem({ href, img, alt, title }: { href: string; img: stri
             <motion.div
               className={styles.arrowHolder}
               data-section="Arrow"
-              variants={{ rest: { opacity: 0, right: 94, top: "calc(52% - 30px)" }, hover: { opacity: 1, right: 25, top: "calc(50% - 30px)" } }}
+              variants={{ rest: { opacity: 0 }, hover: { opacity: 1 } }}
               transition={spring}
             >
               <div className={styles.arrowBox}>
