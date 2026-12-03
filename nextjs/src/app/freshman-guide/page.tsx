@@ -123,6 +123,39 @@ export default function FreshmanGuidePage() {
         </Prose>
       </Section>
 
+      <Section name="Orientation weeks" width="narrow">
+        <Prose>
+          <p>NUSSU&apos;s FOP channel listed these Orientation Week dates for 2026.</p>
+          <ul>
+            <li>
+              <strong>Faculties.</strong> Arts, Business and the College of Design and Engineering Club, 20 to 23 July. Computing and Science, 21 to 24 July.
+              NUS College Onboarding and Welcome (NOW!), 27 to 31 July.
+            </li>
+            <li>
+              <strong>Hostels.</strong> King Edward VII, 28 to 30 July. Acacia, 28 to 31 July. Ridge View, 29 to 31 July. Helix and Tembusu, 30 July to 2 August.
+              Temasek Hall, 2 to 5 August.
+            </li>
+          </ul>
+          <p>Society and interest group camps, such as the Economics Camp (29 June to 1 July) and the music groups&apos; programmes (18 to 19 July), have their own sign-ups.</p>
+        </Prose>
+      </Section>
+
+      <Section name="First steps" width="narrow">
+        <Prose>
+          <p>NUSSU&apos;s checklist for incoming freshmen in 2026, in order.</p>
+          <ol>
+            <li>Start with the NUS Year One website and the First Year Guide.</li>
+            <li>Register as a student, which puts you in one of 16 colleges, faculties and schools, and complete the medical check-up registration.</li>
+            <li>Find your faculty and societies, join your cohort chats and sign up for camps.</li>
+            <li>Join RAG &amp; Flag through a faculty or hostel.</li>
+            <li>Apply for on-campus accommodation, choosing among four housing models. The 2026 Round 1 window was 8 to 16 June and Round 2 was 17 June to 2 July.</li>
+            <li>Check the financial support schemes on the NUSSU Resources page.</li>
+            <li>Finish the compulsory T.H.E. courses: THE1001 A Culture of Respect and Consent, THE1002 Student Essentials and THE1008 Applied Generative AI.</li>
+            <li>Come to Student Life Fair and Supernova in your first weeks, and message @mynussu on Instagram if you are stuck.</li>
+          </ol>
+        </Prose>
+      </Section>
+
       <Section id="timeline" name="Timeline" width="narrow">
         <Prose>
           <ol>

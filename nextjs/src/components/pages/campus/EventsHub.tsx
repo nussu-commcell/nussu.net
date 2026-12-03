@@ -94,6 +94,7 @@ export function EventsHub() {
     event("NUSSU Student Life Fair 2026", "2026-08-12", "2026-08-13", "UTown, NUS", `${SITE_URL}/work/student-life-fair`),
     event("Supernova: Rising Star 2026", "2026-08-14", undefined, "UTown Green, NUS", `${SITE_URL}/work/supernova`),
     event("NUS Open House 2026", "2026-03-07", undefined, "University Town, NUS", `${SITE_URL}/events`),
+    event("OVERDRIVE 2027", "2027-03-22", "2027-03-23", "Central Library Forum, NUS", `${SITE_URL}/clubs/cultural-activities`),
   ];
   return (
     <Page laptop current="/campus-life">
@@ -120,10 +121,39 @@ export function EventsHub() {
             { label: "Student Life Fair", value: "12 and 13 August 2026, UTown" },
             { label: "Supernova", value: "14 August 2026, UTown Green" },
             { label: "Union Camp", value: "11 to 13 July 2026, across campus, the same dates as 2025" },
-            { label: "SPARKFEST", value: "2 September 2026, Town Plaza, UTown" },
-            { label: "HallowNUS", value: "30 October 2026, Town Plaza" },
+            { label: "Back to School", value: "2 September 2026, 11am to 4pm, Town Plaza, UTown, run by NUSSU Welfare Projects" },
+            { label: "SPARKFEST", value: "2 September 2026, 10:30am to 6pm, Town Plaza, UTown, run by BizCom" },
+            { label: "HallowNUS", value: "30 October 2026, 5pm to 9pm, Town Plaza, the first campus-wide Halloween at NUS" },
           ]}
         />
+      </Section>
+
+      <Section name="Year by year" width="narrow">
+        <Prose>
+          <p>The dates NUSSU has announced for its biggest events in recent years.</p>
+          <ul>
+            <li>
+              Union Camp: Camp Elementa ran from 12 to 15 July 2024 over four days and two nights, and Camp Fortuna from 11 to 13 July 2025 over three days
+              and two nights. Fees were $60 with accommodation and $55 without in both years. The 2025 sign-ups closed on 12 June, five days early, because
+              of demand.
+            </li>
+            <li>Student Life Fair: 11 and 12 August 2022, 17 and 18 August 2023, 14 to 16 August 2024, 13 and 14 August 2025 and 12 and 13 August 2026.</li>
+            <li>
+              Supernova at UTown Green: 16 August 2024, 15 August 2025 and 14 August 2026. Groups audition for the stage, and 15 finalists performed in
+              both 2025 and 2026.
+            </li>
+            <li>Valentine&apos;s Day by Special Projects: 11 February 2025. Movie Under the Stars: 4 April 2025.</li>
+          </ul>
+        </Prose>
+      </Section>
+
+      <Section name="Coming up" width="narrow">
+        <Prose>
+          <p>
+            OVERDRIVE 2027, the <Link href="/clubs/cultural-activities">Cultural Activities Club</Link>&apos;s annual day-to-night arts carnival,
+            is on 22 and 23 March 2027 at the Central Library Forum under the theme Intertidal. The 2026 edition ran on 11 March 2026.
+          </p>
+        </Prose>
       </Section>
 
       <Section name="Charity totals" width="narrow">

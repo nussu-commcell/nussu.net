@@ -75,14 +75,14 @@ export function CommitteePage({ committee: c }: { committee: Committee }) {
       {c.activity && c.activity.length > 0 && (
         <Section name="Recent activity">
           <Prose>
-            <p>From NUSSU&apos;s weekly emails, 2024 to 2026. The dates link to the issue that carries each item.</p>
+            <p>From NUSSU&apos;s weekly emails and official channels, 2024 to 2026. Dates link to the weekly issue that carries an item; other items name the NUSSU channel and date.</p>
             <ul>
               {c.activity.map((a) => (
                 <li key={a.text}>
                   {a.text}{" "}
                   <span>
                     (
-                    {a.codes.map((code, i) => {
+                    {a.codes?.map((code, i) => {
                       const post = posts.find((p) => p.code === code);
                       const label = post ? post.date : code;
                       return (
@@ -92,6 +92,8 @@ export function CommitteePage({ committee: c }: { committee: Committee }) {
                         </span>
                       );
                     })}
+                    {a.codes && a.via ? "; " : null}
+                    {a.via}
                     )
                   </span>
                 </li>

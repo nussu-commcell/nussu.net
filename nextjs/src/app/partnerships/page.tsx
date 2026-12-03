@@ -49,6 +49,7 @@ export default function PartnershipsPage() {
           <Paras
             items={[
               "The NUSSU Business Committee, BizCom, engages sponsors to provide freebies and hosts online giveaways for students. It sits under the External Cell, led by the Vice-President (External). See [BizCom](/committees/bizcom).",
+              "BizCom runs perk series each term, such as Back to Sem, Mid-Term Perks, Perk Me Up and Exam and Summer editions, with giveaways and promo codes from partner brands, listed at bit.ly/nusperks. It also runs sponsor events: SPARKFEST on 2 September 2026 at UTown Town Plaza, and an Outreach Day on 15 April 2026. NUSSU states on each post that partner names and logos do not imply NUS or NUSSU endorsement. BizCom is recruiting corporate partnership and publicity roles until 10 December 2026.",
             ]}
           />
         </Prose>

@@ -541,3 +541,35 @@ Contradictions found
 - The Students' Fund is no longer described as purely need-based (Mar 2026).
 
 Questions still open after this pass: Q1 history, Q4 Union Camp 2026 dates, Q6, Q7, Q14, Q18 oversight of The Ridge and VPC (only Edward's answer), 48th Exco names, Freshman Welfare Gift dates, exact nomination dates for 2026 elections.
+
+## 15. Telegram and Instagram pass (added 3 Dec 2026)
+
+Full record: `telegram-facts.md` (23 Telegram chats and channels, and NUSSU's Instagram explainer of 8 Aug 2026). Source form
+below is "Instagram @mynussu 8 Aug 2026" or "Telegram <chat> <date>".
+
+New or confirmed
+- Official wording: NUSSU is a student-run institution representing "over 30,000" full-time NUS undergraduates, doing Events,
+  Advocacy and Governance. Instagram @mynussu 8 Aug 2026.
+- Structure: the Council is Exco plus the 14 Constituent Clubs (10 faculty, 4 non-faculty, each under a Management Committee)
+  plus the Associate Bodies from the hostels. The club President and up to three others per Management Committee are Council
+  Representatives. Eight constitutional positions are elected by the Council from the Exco Representatives. The 47th chart
+  names seven cells: Internal, External, Student Life, Student Welfare, Secretariat, Financial, Comms. Instagram @mynussu 8 Aug 2026.
+- Exco Representatives are chosen through the faculty and non-faculty clubs, whose own election posts offer "NUSSU Exco Rep"
+  as a role. Telegram NUS Sports Club 12 Aug 2026; Instagram @mynussu 8 Aug 2026.
+- Open calls on 3 Dec 2026: Student Life Cell 26/27 until 13 Dec 2026, BizCom until 10 Dec 2026. Telegram Student Life Cell 23 Nov
+  2026; Telegram BizCom 24 Nov 2026.
+- Union Camp fees and terms for 2024 and 2025; Student Life Fair 2022 to 2026 dates; Supernova 2023 to 2026; The Ridge issues and
+  workshops; BizCom perk series and SPARKFEST (2 Sep 2026); ISR programme list; HallowNUS (30 Oct 2026); Welfare Back to School
+  (2 Sep 2026); CAC Creators' Grant (up to the lower of 100% of budget or $1,000); OVERDRIVE 2027 (22 to 23 Mar 2027).
+  See telegram-facts sections 3 to 13.
+- Open question 20 (is theridge.sg active) is answered: yes, an issue went online on 23 Aug 2026.
+- Open question 17 (handles) narrowed: Instagram @nussciclub, @nuscdeclub, @nussportsclub, @nuscac, @overdrive_nuscac, @nussuisr,
+  @nussupernova, @official_ifg; Telegram @NUSSUBIZCOM.
+
+Contradictions
+- "Vice President (Student Life)" (Instagram, 47th chart) against "Student Life Secretary" (nussu.net/about, 46th Exco chat).
+  New pages use the Instagram wording. NUSSU should confirm and correct the About page.
+- Student Life Fair 2025: Telegram gives 13 to 14 Aug in three chats, Edward's answer (section 12) says 13 to 15 Aug.
+- Sharing Session of 12 Aug 2026: 7pm at the NUSSU Clubroom (Instagram) against 7:30pm at MPR5 (Student Life Cell channel).
+- Cell lists differ across sources (section 11 against the 47th chart). Use the 47th chart.
+- The "Medicine and Nursing 24" Telegram chat is not the NUS club and was not used.

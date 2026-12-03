@@ -39,16 +39,28 @@ const faq = faqEntries([
   },
   {
     q: "How is the Executive Committee chosen?",
-    a: "Within the Union, not by a vote of all students. Constitutional office holders are elected by the Union Council, which is made up of representatives of the constituent clubs. An Exco is made up of the constitutional position holders, the Exco representatives elected by each faculty and non-faculty club, co-opted members recruited by application, and the members of NUSSU committees. Elections for student representative roles run from August to September, with nominations through the clubs. Students at large do not vote. See [Clubs](/clubs).",
+    a: "Within the Union, not by a vote of all students. Each faculty club and non-faculty club runs elections for its own management committee and for its NUSSU Exco Representative. The Council then elects eight of the Exco Representatives to the constitutional positions. Exco members also include co-opted students recruited by application and the members of NUSSU committees. Students at large do not vote. See [Clubs](/clubs).",
   },
   { q: "Who leads the committees?", a: "The Executive Committee, led by the President. Names and mailboxes are on the [About page](/about) and change each year. The Communications Director oversees The Ridge and the Videography & Photography Committee." },
   { q: "How do I join one?", a: "Follow the committee on Instagram for its call, and see [Get involved](/get-involved) for every way into NUSSU." },
 ]);
 
 const cells = [
-  "The Welfare Cell plans welfare projects: [NUSSU Student Welfare](/committees/student-welfare).",
+  "The Student Welfare Cell plans welfare projects: [NUSSU Student Welfare](/committees/student-welfare).",
   "The Student Life Cell runs the biggest events: [NUSSU Student Life](/committees/student-life) and [Special Projects](/committees/special-projects).",
   "The External Cell, led by the Vice-President (External), works with sponsors and partners: [NUSSU Business Committee](/committees/bizcom), [ARCEU](/committees/arceu) and the [Global Relations Unit](/committees/global-relations).",
+  "The Internal, Secretariat, Financial and Comms cells support the Union's own work. The Communications Director oversees [The Ridge](/committees/the-ridge) and the Videography & Photography Committee.",
+];
+
+const positions = [
+  "President",
+  "Vice President (Internal)",
+  "Vice President (External)",
+  "Vice President (Student Life)",
+  "General Secretary",
+  "Communications Secretary",
+  "Financial Secretary",
+  "Student Welfare Secretary",
 ];
 
 const committeeList = committees.filter((c) => c.kind === "NUSSU committee");
@@ -119,9 +131,24 @@ export default function CommitteesPage() {
         </Prose>
       </Section>
 
+      <Section name="Council" width="narrow">
+        <Prose>
+          <Paras
+            items={[
+              "NUSSU is a student-run institution that represents over 30,000 full-time NUS undergraduates. It takes the student voice to the University Administration on university-related matters, and says its work falls into three parts: Events, Advocacy and Governance.",
+              "The NUSSU Council is the Union's top governing authority. It is made up of representatives of the NUSSU Executive Committee (Exco) and the 14 constituent clubs, and it works with the associate bodies from the hostels. Each club is overseen by a management committee. The club's President and up to three other committee members serve as Council Representatives. See [Clubs](/clubs).",
+            ]}
+          />
+        </Prose>
+      </Section>
+
       <Section name="Cells">
         <Prose>
-          <Paras items={["The President’s message on the About page groups the committees into three cells. Committee members are students."]} />
+          <Paras
+            items={[
+              "The 47th Council is organised into seven cells: Internal, External, Student Life, Student Welfare, Secretariat, Financial and Comms. Committee members are students. The committees and units sit in them like this.",
+            ]}
+          />
           <Bullets items={cells} />
         </Prose>
       </Section>
@@ -130,8 +157,20 @@ export default function CommitteesPage() {
         <Prose>
           <Paras
             items={[
-              "The 47th Executive Committee has a President, a Vice-President (Internal), a Vice-President (External), a General Secretary, a Financial Secretary, a Communications Secretary, a Student Life Secretary and a Student Welfare Secretary. Names and mailboxes are on the [About page](/about) and change each year.",
-              "The Executive Committee is selected within the Union, not by a vote of all students. Constitutional office holders are elected by the Union Council. Beyond them, the Exco includes the constitutional position holders, the Exco representatives elected by each faculty and non-faculty club, co-opted members recruited by application, and the members of NUSSU committees. Elections for student representative roles run from August to September, with nominations through the clubs. Students at large do not vote. The Communications Director oversees The Ridge and the Videography & Photography Committee, and BizCom sits under the External Cell.",
+              "Eight Exco Representatives are elected by the Council to the constitutional positions. They are the President, the Vice Presidents for Internal, External and Student Life, the General Secretary, the Communications Secretary, the Financial Secretary and the Student Welfare Secretary. Names and mailboxes are on the [About page](/about) and change each year. The About page lists the Student Life office as Student Life Secretary.",
+              "Every other Exco Representative serves the undergraduates in their portfolio, and acts as the link between their constituent club and NUSSU Exco. BizCom sits under the External Cell.",
+            ]}
+          />
+          <Bullets items={positions} />
+        </Prose>
+      </Section>
+
+      <Section name="Elections">
+        <Prose>
+          <Paras
+            items={[
+              "Exco Representatives are chosen through the faculty clubs and the non-faculty clubs, not by a vote of all students. In August 2026 NUSSU told students to look at their club pages for the Exco Representative elections. A club such as the Students' Sports Club opened nominations for its management committee and for its NUSSU Exco Rep at the same time, with separate forms and a Welcome Tea, then ran a second round and co-option days in September. Beyond the elected representatives, the Exco includes co-opted students recruited by application and the members of NUSSU committees.",
+              "NUSSU held a Sharing Session & Coffee Chat in Yusof Ishak House on 12 August 2026 to explain the roles and how the elections work.",
             ]}
           />
         </Prose>
@@ -141,7 +180,7 @@ export default function CommitteesPage() {
         <Prose>
           <Paras
             items={[
-              "The Student Life Cell recruited for Union Camp and Supernova in January 2026 through an application form. Other committees announce through Instagram: @nussuwelfare, @nusstudentlife, @nussubizcom and @nussutheridge. The External Cell recruits heads and executives each autumn, and ISR recruits each August. See [Get involved](/get-involved).",
+              "The Student Life Cell is recruiting for 2026/27 until 13 December 2026, on a rolling basis, and BizCom until 10 December 2026. Other committees announce through Instagram: @nussuwelfare, @nusstudentlife, @nussubizcom, @nussuisr and @nussutheridge. ISR recruits each August and The Ridge in August as well. The official channels are @mynussu on Instagram and t.me/nushappenings on Telegram. See [Get involved](/get-involved).",
             ]}
           />
         </Prose>

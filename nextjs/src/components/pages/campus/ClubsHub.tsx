@@ -27,6 +27,10 @@ const faq: FaqEntry[] = [
   },
   { q: "Am I already in a club?", a: "Yes. Every full-time undergraduate belongs to the constituent club of their faculty." },
   { q: "Where do I sign up?", a: "On NUSync's club sign-up page." },
+  {
+    q: "Who speaks for my club at NUSSU?",
+    a: "The club's President and up to three other management committee members sit on the NUSSU Council. Each club also elects Exco Representatives, who serve the undergraduates in their portfolio and link the club to the Executive Committee.",
+  },
   { q: "How do I start a club?", a: "A University society needs approval from the NUS President." },
 ];
 
@@ -74,9 +78,10 @@ export function ClubsHub() {
             </li>
           </ul>
           <p>
-            NUSSU has 14 constituent clubs. Every full-time undergraduate belongs to the one for their faculty, so you are already a
-            member of one of these clubs. Each is run by a management committee that its members elect, and each sends representatives to
-            the NUSSU Council, which is how your faculty&apos;s voice reaches the Union.
+            NUSSU has 14 constituent clubs, 10 faculty clubs and 4 non-faculty clubs, and each is overseen by a management committee.
+            Every full-time undergraduate belongs to the one for their faculty, so you are already a member of one of these clubs.
+            The club&apos;s President and up to three other committee members serve as NUSSU Council Representatives, which is how your
+            faculty&apos;s voice reaches the Union.
           </p>
         </Prose>
       </Section>
@@ -108,6 +113,18 @@ export function ClubsHub() {
             <EntityCard key={c.slug} href={`/clubs/${c.slug}`} title={c.name} text={`For ${c.serves}.`} mark={c.short} tag="Open club" />
           ))}
         </CardGrid>
+      </Section>
+
+      <Section name="Exco reps">
+        <Prose>
+          <p>
+            Each faculty club and non-faculty club also takes part in electing the Exco Representatives who serve in NUSSU&apos;s Executive
+            Committee. They represent the undergraduates in their portfolio and act as the link between their club and the Exco. Eight
+            of them are elected by the NUSSU Council as the constitutional office holders. The elections run on each club&apos;s own pages
+            in August and September. In 2026 the Students&apos; Sports Club, for example, opened nominations for its management committee and
+            its NUSSU Exco Rep together, with separate forms and a Welcome Tea. See <Link href="/committees">Committees</Link>.
+          </p>
+        </Prose>
       </Section>
 
       <Section name="How to join">

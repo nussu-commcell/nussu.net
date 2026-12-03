@@ -33,8 +33,11 @@ export type Committee = {
   faq: { q: string; a: string }[];
   /** Logo file in /public/framer (the committee's Instagram picture, as on the About page). Null for units without one. */
   logo: string | null;
-  /** Dated items from the weekly emails: the text and the issue codes (DDMMYY) that carry it. */
-  activity?: { text: string; codes: string[] }[];
+  /**
+   * Dated items. `codes` are weekly email issue codes (DDMMYY) that carry the item; `via` is an official NUSSU
+   * Telegram or Instagram source in the form "Telegram <chat>, <date>" (public posts only, no private chat text).
+   */
+  activity?: { text: string; codes?: string[]; via?: string }[];
   sources: string[];
   todo: string[];
   seo: { title: string; description: string };
@@ -53,6 +56,7 @@ export const EVENT_LINES: Record<string, { label: string; text: string }> = {
 };
 
 const ABOUT = "https://nussu.net/about";
+const TG = "Telegram";
 const bc = (code: string) => `https://nussuwebsite-broadcast.netlify.app/${code}`;
 
 export const committees: Committee[] = [
@@ -86,6 +90,13 @@ export const committees: Committee[] = [
       },
     ],
     events: ["exam-welfare-pack", "freshman-welfare-gift"],
+    activity: [
+      { text: "Exam Perk-Me-Ups at the NUSSU Students' Lounge on Level 4 of Yusof Ishak House, with coffee, tea, Milo and snacks, on 21 and 23 April 2026.", via: `${TG} NUSSU Student Welfare, 21 and 23 Apr 2026` },
+      { text: "The annual Back to School event on 2 September 2026, 11am to 4pm at UTown Town Plaza, with booths from clubs and NUS offices such as the University Health Centre. Earlier editions ran on 30 August 2024 and 25 August 2025.", via: `${TG} NUSSU Student Welfare, 30 Aug 2026` },
+      { text: "Exam welfare packs for the November 2026 exams held cleansers, a microfibre cloth, a notepad, drinks, snacks and sweets. Each faculty posted its own collection dates and venues.", via: `${TG} NUSSU Student Welfare, 11 Nov 2026` },
+      { text: "Welfare Projects also ran a skincare giveaway with Anua on Instagram, open to NUS students until 23 September 2026.", via: `${TG} NUSSU Student Welfare, 11 Sep 2026` },
+      { text: "The 48th Welfare Exco recruited until 25 October 2026, using NUSSU's shared Exco form with the Student Welfare Cell as the choice.", via: `${TG} NUSSU Student Welfare, 17 Oct 2026` },
+    ],
     links: [
       { label: "Instagram @nussuwelfare", url: "https://www.instagram.com/nussuwelfare/" },
       { label: "Student Welfare Secretary", url: "mailto:nussu.studentwelfaresec@u.nus.edu" },
@@ -99,8 +110,8 @@ export const committees: Committee[] = [
       { q: "Where do I find help beyond NUSSU?", a: "The [Student Support](/student-support) guide lists funds, health and counselling services across NUS." },
     ],
     logo: "x9aOPvXkt69JUgIFEksI7Ffl31k.jpg",
-    sources: [ABOUT, "https://nussu.net/work/exam-welfare-pack", "https://nussu.net/work/freshman-welfare-gift", "https://nussu.net/yih-reopening"],
-    todo: ["Recruitment dates and roles", "2026/27 pack dates"],
+    sources: [ABOUT, "https://nussu.net/work/exam-welfare-pack", "https://nussu.net/work/freshman-welfare-gift", "https://nussu.net/yih-reopening", "Telegram NUSSU Student Welfare, 21 Apr to 11 Nov 2026"],
+    todo: ["2026/27 pack dates"],
     seo: {
       title: "NUSSU Student Welfare",
       description: "NUSSU Student Welfare runs the Exam Welfare Pack, the Freshman Welfare Gift and wellbeing projects for NUS undergraduates.",
@@ -116,9 +127,9 @@ export const committees: Committee[] = [
     kind: "NUSSU committee",
     serves: "Freshmen and undergraduates across NUS",
     cell: "Student Life Cell",
-    led: "Student Life Secretary",
+    led: "Vice-President (Student Life)",
     intro:
-      "NUSSU Student Life is the committee behind the biggest events of the NUS year. It sits under the Student Life Cell and is led by the Student Life Secretary.",
+      "NUSSU Student Life is the committee behind the biggest events of the NUS year. It sits under the Student Life Cell and is led by the Vice-President (Student Life), listed on the About page as the Student Life Secretary.",
     facts: [
       {
         text: "The President's message says the Student Life Cell recruits for Union Camp and Supernova, some of the largest interfaculty events in NUS.",
@@ -134,11 +145,19 @@ export const committees: Committee[] = [
       },
     ],
     events: ["union-camp", "supernova", "student-life-fair", "rag-flag"],
+    activity: [
+      { text: "Union Camp 2024 (Camp Elementa) ran from 12 to 15 July 2024 over four days and two nights, with a beach day at Sentosa. Fees were $60 with accommodation and $55 without.", via: `${TG} NUSSU Union Camp '24, 27 May 2024` },
+      { text: "Union Camp 2025 (Camp Fortuna) ran from 11 to 13 July 2025, three days and two nights at NUS, at $60 with an overnight stay and $55 without. Sign-ups closed on 12 June 2025, five days early, because of demand.", via: `${TG} NUSSU Union Camp '25, 18 May and 12 Jun 2025` },
+      { text: "Student Life Fair ran on 11 and 12 August 2022, 17 and 18 August 2023, 14 to 16 August 2024, 13 and 14 August 2025 and 12 and 13 August 2026. The 2024 fair had close to 200 CCAs, and NUSSU gave out free welfare packs in 2023, 2024 and 2026.", via: `${TG} NUSSU Student Life Fair channel, 2022 to 2024, and Student Life Cell, 12 Aug 2026` },
+      { text: "Supernova ran at UTown Green on 16 August 2024, 15 August 2025 and 14 August 2026, with 15 finalists chosen after live auditions in both 2025 and 2026. In 2026 the Inter-faculty Games opening was part of the evening.", via: `${TG} NUS Supernova, 2024 to 2026` },
+      { text: "Special Projects ran Valentine's Day on 11 February 2025, Movie Under the Stars on 4 April 2025 and HallowNUS, NUS's first campus-wide Halloween celebration, on 30 October 2026 at Town Plaza.", via: `${TG} NUSSU Student Life Cell, 24 to 30 Oct 2026` },
+      { text: "Student Life Cell 26/27 recruitment is open until 13 December 2026, on a rolling basis, through the link on @nusstudentlife.", via: `${TG} NUSSU Student Life Cell, 23 Nov 2026` },
+    ],
     links: [
       { label: "Instagram @nusstudentlife", url: "https://www.instagram.com/nusstudentlife/" },
-      { label: "Student Life Secretary", url: "mailto:studentlifesec@u.nus.edu" },
+      { label: "Vice-President (Student Life)", url: "mailto:studentlifesec@u.nus.edu" },
     ],
-    join: "Recruitment for Union Camp and Supernova runs each year. For the 47th term it opened through a form linked on the About page. Follow @nusstudentlife on Instagram for the next call.",
+    join: "Student Life Cell 26/27 recruitment is open until 13 December 2026, on a rolling basis, with a form and a roles list on @nusstudentlife. Recruitment for Union Camp and Supernova runs each year.",
     keyword: { primary: "nus student life", volume: 40 },
     related: ["student-welfare", "bizcom", "the-ridge"],
     faq: [
@@ -148,7 +167,7 @@ export const committees: Committee[] = [
     ],
     logo: "qEdNPUSHEnVKEKPUAIEP9OsiyHw.jpg",
     sources: [ABOUT, "https://osa.nus.edu.sg/naa/naa-recipients/", "https://nussu.net/yih-reopening", "https://nussu.net/work/union-camp"],
-    todo: ["48th term recruitment dates", "Committee sizes"],
+    todo: ["Committee sizes", "Union Camp 2026 dates in Telegram (the site uses the same dates as 2025)"],
     seo: {
       title: "NUSSU Student Life",
       description: "NUSSU Student Life plans Union Camp, Supernova, the Student Life Fair and RAG & Flag, the biggest events of the NUS year.",
@@ -172,11 +191,20 @@ export const committees: Committee[] = [
       { text: "The External Cell is led by the Vice-President (External). NUSSU has confirmed that BizCom sits under the External Cell.", source: ABOUT },
     ],
     events: [],
+    activity: [
+      { text: "NUSSU calls BizCom the sponsorship wing of @mynussu. It posts perk series each term, such as Back to Sem, Mid-Term Perks, Perk Me Up, an Exam Edition and a Summer Edition, with giveaways and promo codes for NUS students.", via: `${TG} NUSSU Official Channel, 24 Apr 2025` },
+      { text: "The perks list is at bit.ly/nusperks and BizCom posts on Telegram at @NUSSUBIZCOM. Every post says partner names and logos do not imply NUS or NUSSU endorsement.", via: `${TG} NUSSU BizCom, 2025 to 2026` },
+      { text: "Outreach Day ran on 15 April 2026 at UTown, with free bubble tea for a short survey.", via: `${TG} NUSSU BizCom, 14 Apr 2026` },
+      { text: "SPARKFEST opened the 2026 academic year on 2 September 2026, 10:30am to 6pm at UTown Town Plaza, with deals, giveaways and sponsor booths.", via: `${TG} NUSSU BizCom, 26 Aug 2026` },
+      { text: "BizCom recruits Secretary-Treasurer, Corporate Partnership Head, Publicity Head and Strategic Relations Head, plus executives, until 10 December 2026 on a rolling basis.", via: `${TG} NUSSU BizCom, 24 Nov 2026` },
+    ],
     links: [
       { label: "Instagram @nussubizcom", url: "https://www.instagram.com/nussubizcom/" },
+      { label: "Telegram @NUSSUBIZCOM", url: "https://t.me/NUSSUBIZCOM" },
+      { label: "Student perks", url: "https://bit.ly/nusperks" },
       { label: "Vice-President (External)", url: "mailto:vicepresident.ext@u.nus.edu" },
     ],
-    join: "Follow @nussubizcom on Instagram for giveaways and calls for new members.",
+    join: "BizCom is recruiting until 10 December 2026, on a rolling basis, for main committee and sub-committee roles. Follow @nussubizcom on Instagram and Telegram for giveaways and calls.",
     keyword: { primary: "nus bizcom", volume: 10 },
     related: ["student-welfare", "student-life", "the-ridge"],
     faq: [
@@ -185,8 +213,8 @@ export const committees: Committee[] = [
       { q: "How can a business work with NUSSU?", a: "Read [Partnerships](/partnerships) and write to the Vice-President (External)." },
     ],
     logo: "IfmlJ0FkDelq2z4qiFxkjNbCfE.jpg",
-    sources: [ABOUT],
-    todo: ["Current sponsors and how a business can partner (no rate card until NUSSU supplies one)", "Recruitment window"],
+    sources: [ABOUT, "Telegram NUSSU BizCom, Nov 2024 to Nov 2026", "Telegram NUSSU Official Channel, 24 Apr 2025"],
+    todo: ["How a business can partner (no rate card until NUSSU supplies one)"],
     seo: {
       title: "NUSSU Business Committee",
       description: "The NUSSU Business Committee, BizCom, works with sponsors to bring freebies and perks to NUS students.",
@@ -223,17 +251,23 @@ export const committees: Committee[] = [
       { text: "NUSSU has confirmed that the Communications Director oversees The Ridge.", source: ABOUT },
     ],
     events: [],
+    activity: [
+      { text: "The Ridge calls itself the largest student-run publication in NUS and puts out two free magazines a year. Copies are at Central Library Level 1, CLB Level 1 and the NUSSU Student Lounge in Yusof Ishak House.", via: `${TG} NUSSU The Ridge, 24 Jul 2026` },
+      { text: "The spring magazine In Transit launched online in March 2025 with a print booth on 12 March 2025. The AY25/26 fall magazine, Ta Da-Da!, came out in April 2026, and the issue Yeast went online at theridge.sg on 23 August 2026.", via: `${TG} NUSSU The Ridge, Mar 2025 to Aug 2026` },
+      { text: "It ran an Adobe Illustrator workshop on 18 March 2026 at the NUSSU Student Lounge, and opened feature-writing and Illustrator workshops to all NUS students in autumn 2025.", via: `${TG} NUSSU The Ridge, 2 Mar 2026 and 5 Oct 2025` },
+      { text: "Applications for AY26/27 closed on 28 August 2026 for writers, designers, marketers and website managers, after an extension. The Ridge ran booths at the Student Life Fair in 2023, 2025 and 2026.", via: `${TG} NUSSU The Ridge, 10 to 28 Aug 2026` },
+    ],
     links: [
       { label: "Website theridge.sg", url: "https://theridge.sg/" },
       { label: "Instagram @nussutheridge", url: "https://www.instagram.com/nussutheridge/" },
       { label: "Past issues on Issuu", url: "https://issuu.com/nussutheridge" },
     ],
-    join: "Follow @nussutheridge on Instagram for calls for writers, editors and designers.",
+    join: "Applications for AY26/27 closed on 28 August 2026. Follow @nussutheridge on Instagram and the magazine's Telegram channel for the next call for writers, designers, marketers and website managers.",
     keyword: { primary: "the ridge nus", volume: 880 },
     related: ["student-life", "student-welfare", "bizcom"],
     faq: [
       { q: "What is The Ridge?", a: "The Ridge is the student publication under NUSSU, a student life magazine since AY23/24." },
-      { q: "Where can I read it?", a: "Past issues are on [Issuu](https://issuu.com/nussutheridge)." },
+      { q: "Where can I read it?", a: "Issues go online at [theridge.sg](https://theridge.sg/) and past issues are on [Issuu](https://issuu.com/nussutheridge). Free print copies are at Central Library Level 1, CLB Level 1 and the NUSSU Student Lounge." },
       { q: "Who can take part?", a: "NUS students who read and write about student life. See [Get involved](/get-involved) for other ways in." },
     ],
     logo: "UK3ntgyQzsfw1odDoLboyuauIKM.jpg",
@@ -242,8 +276,9 @@ export const committees: Committee[] = [
       "https://theridge.sg/?p=45383",
       "https://issuu.com/nussutheridge",
       ABOUT,
+      "Telegram NUSSU The Ridge, Feb 2025 to Aug 2026",
     ],
-    todo: ["Current editorial team and issue (nothing newer than AY23/24 found)", "Whether theridge.sg is still active"],
+    todo: ["Current editorial team"],
     seo: {
       title: "NUSSU The Ridge",
       description: "The Ridge is the NUSSU student life magazine. Find past issues, and how to write, edit or design for it.",
@@ -288,8 +323,11 @@ export const committees: Committee[] = [
         codes: ["270125", "170325", "280126", "230326"],
       },
       { text: "The Buddy Programme took sign-ups in 2024, 2025 (to 14 July) and 2026 (to 11 July).", codes: ["080724", "090625", "150626"] },
+      { text: "Buddy Programme events in the 2026 term: an Amazing Race on Saturday 12 September 2026, 10am to 2:30pm, and the Buddy Boo-tique Halloween craft event on 31 October 2026 at the Stephen Riady Centre. Both are for matched buddies.", via: `${TG} NUSSU ISR Channel, 3 Sep and 21 Oct 2026` },
+      { text: "Picnic Day ran on 22 March 2026 at Marina Barrage, 3:30pm to 6:30pm, as the second Culture Connect event of the year, and the Global Cultural Festival on 26 March 2026 ran from 10am to 4pm at UTown Town Plaza.", via: `${TG} NUSSU ISR Channel, 9 and 23 Mar 2026` },
+      { text: "ISR recruits project, welfare and publicity executives each August. AY26/27 applications closed on 26 August 2026 and were open to local and international full-time undergraduates.", via: `${TG} NUSSU ISR Channel, 12 to 23 Aug 2026` },
     ],
-    sources: [ABOUT, ...[ "040324", "250324", "010424", "080424", "270125", "170325", "280126", "230326", "080724", "090625", "150626"].map(bc)],
+    sources: [ABOUT, ...[ "040324", "250324", "010424", "080424", "270125", "170325", "280126", "230326", "080724", "090625", "150626"].map(bc), "Telegram NUSSU ISR Channel, Aug 2024 to Oct 2026"],
     todo: ["Which cell ISR sits under"],
     seo: {
       title: "NUSSU International Students' Relations",
@@ -497,8 +535,10 @@ export const committees: Committee[] = [
         text: "Events: Valentine's Day 2025, Movie Under the Stars (2025, March and April 2026) and HallowNUS (planned for 30 October 2026).",
         codes: ["100225", "020425", "160326", "130426", "261026"],
       },
+      { text: "Valentine's Day 2025 ran from 6pm to 9:30pm at UTown Foyer, with a photobooth, crafts and treats. Movie Under the Stars on 4 April 2025 ran from 5pm to 9:30pm at UTown Green and UTown Foyer.", via: `${TG} NUSSU Student Life Fair channel, 11 Feb 2025, and NUSSU BizCom, 4 Apr 2025` },
+      { text: "HallowNUS on Friday 30 October 2026, 5pm to 9pm at Town Plaza, had food booths, escape rooms, live performances, a photobooth, trick-or-treat prizes and a lucky draw, with NUS CCAs taking part.", via: `${TG} NUSSU Official Channel, 24 to 30 Oct 2026` },
     ],
-    sources: [ABOUT, ...["040126", "120126", "140126", "100225", "020425", "160326", "130426", "261026"].map(bc)],
+    sources: [ABOUT, ...["040126", "120126", "140126", "100225", "020425", "160326", "130426", "261026"].map(bc), "Telegram NUSSU Official Channel, Oct 2026"],
     todo: ["Instagram handle"],
     seo: {
       title: "NUSSU Special Projects",

@@ -98,6 +98,29 @@ export default function WelfarePage() {
         </Prose>
       </Section>
 
+      <Section name="Recent packs">
+        <Prose>
+          <p>
+            For the November 2026 exams, the pack held cleansers, a microfibre cloth, a notepad, drinks, snacks and sweets. Each faculty posted
+            its own collection dates and venues, and some, such as the Science Club, asked students to show a matriculation card. Earlier in 2026,
+            Welfare Projects ran Exam Perk-Me-Ups at the NUSSU Students&rsquo; Lounge on Level 4 of Yusof Ishak House, with coffee, tea, Milo and
+            snacks, on 21 and 23 April.
+          </p>
+        </Prose>
+      </Section>
+
+      <Section name="Back to School">
+        <Prose>
+          <p>
+            Welfare Projects opens the year with an annual Back to School event at UTown Town Plaza. The 2026 edition was on 2 September, from 11am to
+            4pm, with booths from clubs and NUS offices such as the University Health Centre, NUS Mixed Martial Arts and NUS Bakers &amp; Cooks. The 2025
+            edition on 25 August ran from 2pm to 6pm with free treats and a Freshman Welfare Shirt, and the 2024 edition came with Wellness Workshops.
+            At Student Life Fair 2026, a free NUSSU welfare pack was given out at the Stephen Riady Centre on 13 August.
+          </p>
+          <p>Welfare Projects recruits each August for its internal and external main committee and sub-committee roles. Follow @nussuwelfare for the call.</p>
+        </Prose>
+      </Section>
+
       <Section name="Freshman gift">
         <Prose>
           <p>

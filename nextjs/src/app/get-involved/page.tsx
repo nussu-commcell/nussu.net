@@ -35,13 +35,13 @@ const ways = [
     href: "/committees",
     title: "Committees",
     mark: "Committees",
-    text: "NUSSU's committees take new members each year. The Student Life Cell recruited for Union Camp and Supernova in January 2026. Follow @nusstudentlife for the next call.",
+    text: "NUSSU's committees take new members each year. The Student Life Cell is recruiting for 2026/27 until 13 December 2026, and BizCom until 10 December 2026. Both work on a rolling basis.",
   },
   {
     href: "/work/union-camp",
     title: "Union Camp",
     mark: "Union Camp",
-    text: "One of the largest inter-faculty camps at NUS, held from 11 to 13 July in 2025 and 2026. NUSSU calls for an organising committee to plan the camp for incoming freshmen.",
+    text: "One of the largest inter-faculty camps at NUS, held from 11 to 13 July in 2025 and 2026. NUSSU calls for an organising committee and for group leaders, and in 2025 sign-ups closed early because so many freshmen joined.",
   },
   {
     href: "/clubs",
@@ -70,7 +70,8 @@ const ways = [
 ];
 
 const faq = faqEntries([
-  { q: "Where do I hear about recruitment?", a: "Each committee announces its calls on Instagram: @nussuwelfare, @nusstudentlife, @nussubizcom and @nussutheridge. See [Committees](/committees)." },
+  { q: "Where do I hear about recruitment?", a: "Each committee announces its calls on Instagram: @nussuwelfare, @nusstudentlife, @nussubizcom, @nussuisr and @nussutheridge. NUSSU's main accounts are @mynussu on Instagram and t.me/nushappenings on Telegram. See [Committees](/committees)." },
+  { q: "How do I become an Exco Representative?", a: "Through your faculty club or non-faculty club. Each club runs nominations and elections for its management committee and its NUSSU Exco Rep, usually in August and September. Watch your club's channels, and see [Committees](/committees)." },
   { q: "Who can join NUSSU?", a: "Union membership is for full-time undergraduates under NUS Regulation 9. See the [FAQ](/faq) for how membership works." },
   { q: "Is there a paid role?", a: "Yes. The NUSSU Tourist Taskforce hires Student Associates, a paid role. See the [Campus guide](/campus-guide)." },
   { q: "How do I start my own project?", a: "Student groups can apply for Council Funding and Space Credits. See [Funding](/funding)." },
@@ -94,6 +95,28 @@ export default function GetInvolvedPage() {
             <EntityCard key={w.href} href={w.href} title={w.title} text={w.text} mark={w.mark} />
           ))}
         </CardGrid>
+      </Section>
+
+      <Section name="Open now" width="narrow">
+        <Prose>
+          <Paras
+            items={[
+              "Student Life Cell 26/27 recruitment closes on 13 December 2026 at 23:59. The roles list and the form are on @nusstudentlife on Instagram. BizCom's main committee roles (Secretary-Treasurer, Corporate Partnership Head, Publicity Head and Strategic Relations Head) and its executive roles close on 10 December 2026 at 23:59. Both read applications as they arrive, so apply early.",
+              "Other teams have their own windows, most of them in August: ISR (International Students' Relations) and The Ridge, which close at the end of August, and the Student Welfare Cell, whose Exco applications closed on 25 October 2026. See [Committees](/committees).",
+            ]}
+          />
+        </Prose>
+      </Section>
+
+      <Section name="Exco reps" width="narrow">
+        <Prose>
+          <Paras
+            items={[
+              "Each faculty club and non-faculty club sends Exco Representatives to NUSSU. They serve the undergraduates in their portfolio and link their club to the Exco. The elections run through your own club's pages and channels in August and September: the Students' Sports Club, for example, opened nominations for its management committee and for its NUSSU Exco Rep together on 12 August 2026.",
+              "NUSSU holds a Sharing Session & Coffee Chat each August to explain the roles and how the elections work. The 2026 session was on 12 August in Yusof Ishak House. See [Clubs](/clubs) for the 14 constituent clubs.",
+            ]}
+          />
+        </Prose>
       </Section>
 
       <Section name="Paid role" width="narrow">

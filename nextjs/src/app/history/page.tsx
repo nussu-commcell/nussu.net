@@ -19,6 +19,7 @@ export const metadata: Metadata = pageMetadata({
 });
 
 const sources = [
+  "NUSSU's own explainer of its work and structure: [Instagram @mynussu, 8 August 2026](https://www.instagram.com/p/Dbxs9_bCby-/)",
   "University of Malaya formation date: [New Straits Times](https://www.pressreader.com/malaysia/new-straits-times/20180829/282823602044214) and [NLB BiblioAsia](https://biblioasia.nlb.gov.sg/vol-22/issue-1/apr-jun-2026/the-university-of-malaya-in-singapore)",
   "First secretary-general of UMSU: [James Puthucheary](https://www.jamesputhucheary.org/1949-2/)",
   "Early years: [Yeo Kim Wah, Student Politics in University of Malaya, 1949-51](https://www.cambridge.org/core/journals/journal-of-southeast-asian-studies/article/student-politics-in-university-of-malaya-194951/5034ADFD9E27572BF7214B62AB4849B6)",
@@ -129,7 +130,7 @@ export default function HistoryPage() {
               "Each Executive Committee (Exco) serves a term and sets a vision for it. Huang Ziwei was the 45th President, and the term ended on 30 September 2024 under the visions IncludiNUS and EnrichiNUS. Sean Pang Kai Xiong was the 46th President, with the vision \"For Students, By Students\" and three pillars: Student Welfare, Internships & Career, and Student Life. Stephen Chen Zhi Peng is the 47th President, with the vision \"A Union with You and I\": United, Needs-focused and Inclusive.",
               "The 46th term ran cells for the Presidency, Student Life, Welfare, Communications, Internal affairs, Relations (renamed External by 2025), the Secretariat and Finance, which included NUSSU Venture Enterprise.",
               "Policy wins reported to students include an enhanced S/U option for the AY2025/26 intake, proposed to the University on 28 October 2024, lower minimart prices on essentials (August 2026), wider University Health Scheme cover in exam periods and \"spent records\" for minor disciplinary offences (September 2026).",
-              "An Exco is made up of the constitutional position holders, the Exco representatives elected by each faculty and non-faculty club, co-opted members recruited by application, and the members of NUSSU committees. Students at large do not vote. See the [FAQ](/faq).",
+              "An Exco is made up of the constitutional position holders, the Exco Representatives elected through each faculty and non-faculty club, co-opted members recruited by application, and the members of NUSSU committees. The Council elects eight of the Exco Representatives to the constitutional positions: President, three Vice Presidents (Internal, External and Student Life), General Secretary, Communications Secretary, Financial Secretary and Student Welfare Secretary. Students at large do not vote. See the [FAQ](/faq) and [Committees](/committees).",
             ]}
           />
         </Prose>
@@ -139,7 +140,8 @@ export default function HistoryPage() {
         <Prose>
           <Paras
             items={[
-              "NUSSU represents every full-time undergraduate, runs the biggest student events at NUS, offers funds and services to students and student groups, and sits in Yusof Ishak House. It has 14 constituent clubs and 15 associate bodies: six halls, four Houses and five colleges. See the [About page](/about) and the [FAQ](/faq).",
+              "NUSSU calls itself a student-run institution that represents over 30,000 full-time NUS undergraduates. In its own words it does three things: Events, through flagship initiatives, student workshops and partnerships; Advocacy, through policy reform, mental health support, campus upgrades, financial management and welfare; and Governance, through oversight of orientation programmes, sponsorship guidelines, financial accountability and disciplinary proceedings.",
+              "The NUSSU Council is the top governing authority. It brings together the Executive Committee, the 14 constituent clubs (10 faculty clubs and 4 non-faculty clubs) and the associate bodies from the hostels: six halls, four Houses and five colleges. NUSSU sits in Yusof Ishak House and offers funds and services to students and student groups. See the [About page](/about), [Committees](/committees) and the [FAQ](/faq).",
             ]}
           />
         </Prose>

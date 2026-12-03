@@ -23,11 +23,11 @@ const groups: { name: string; items: Qa[] }[] = [
     items: [
       {
         q: "What is NUSSU?",
-        a: "NUSSU is the National University of Singapore Students' Union. It is a student-run organisation that represents NUS undergraduates and organises student life on campus. NUSSU describes itself as autonomous from the university administration in operations and budget, and as the bridge between students and the University's senior management.",
+        a: "NUSSU is the National University of Singapore Students' Union. It is a student-run institution that represents over 30,000 full-time NUS undergraduates and organises student life on campus. NUSSU describes itself as autonomous from the university administration in operations and budget, and as the bridge between students and the University's senior management.",
       },
       {
         q: "What does NUSSU do?",
-        a: "It runs the flagship events of NUS: RAG & Flag, Union Camp, Student Life Fair and Supernova. It runs welfare projects such as the Exam Welfare Pack and the Freshman Welfare Gift. It offers funds to students and student groups, and it speaks for students to the University. See the [About page](/about).",
+        a: "NUSSU describes three parts to its work. Events: flagship initiatives such as RAG & Flag, Union Camp, Student Life Fair and Supernova, plus student workshops and partnerships. Advocacy: policy reform, mental health support, campus upgrades, financial management and welfare, including the Exam Welfare Pack and the Freshman Welfare Gift. Governance: oversight of orientation programmes, sponsorship guidelines, financial accountability and disciplinary proceedings. It also offers funds to students and student groups. See the [About page](/about).",
       },
       {
         q: "What are NUSSU's vision and mission?",
@@ -62,15 +62,15 @@ const groups: { name: string; items: Qa[] }[] = [
     items: [
       {
         q: "How is NUSSU run?",
-        a: "By the Union Council. It includes representatives elected by each constituent club and an Executive Committee led by the President. Each constituent club has an elected management committee.",
+        a: "By the NUSSU Council, the Union's top governing authority. It is made up of representatives of the Executive Committee and the 14 constituent clubs (10 faculty clubs and 4 non-faculty clubs), and it works with the associate bodies from the hostels. Each club has a management committee. The club's President and up to three other committee members serve as Council Representatives.",
       },
       {
         q: "Who is on the Executive Committee?",
-        a: "The 47th Executive Committee has a President, two Vice-Presidents (Internal and External), a General Secretary, a Financial Secretary, a Communications Secretary, a Student Life Secretary and a Student Welfare Secretary. Names and mailboxes are on the [About page](/about).",
+        a: "The Council elects eight Exco Representatives to the constitutional positions: President, Vice President (Internal), Vice President (External), Vice President (Student Life), General Secretary, Communications Secretary, Financial Secretary and Student Welfare Secretary. Names and mailboxes are on the [About page](/about), which lists the Student Life office as Student Life Secretary. See [Committees](/committees).",
       },
       {
         q: "How is the Executive Committee chosen?",
-        a: "Within the Union, not by a vote of all students. Constitutional office holders are elected by the Union Council, which is made up of representatives of the constituent clubs. An Exco is made up of the constitutional position holders, the Exco representatives elected by each faculty and non-faculty club, co-opted members recruited by application, and the members of NUSSU committees. Elections for student representative roles run from August to September, with nominations through the clubs. Students at large do not vote.",
+        a: "Within the Union, not by a vote of all students. Constitutional office holders are elected by the Union Council, which is made up of representatives of the constituent clubs. An Exco is made up of the constitutional position holders, the Exco Representatives elected through each faculty and non-faculty club (they represent the undergraduates in their portfolio and link their club to the Exco), co-opted members recruited by application, and the members of NUSSU committees. Elections for student representative roles run from August to September, with nominations through the clubs. Students at large do not vote.",
       },
       {
         q: "Who are the halls, Houses and colleges in NUSSU?",

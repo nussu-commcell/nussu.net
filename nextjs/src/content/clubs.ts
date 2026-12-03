@@ -48,6 +48,14 @@ export const clubs: Club[] = [
       {
         "text": "Past FASS Club freshman projects were Arts Camp, Arts O'Week and Arts Rag (the FASS version of RAG & Flag), with Arts Flag. These come from 2014 to 2022 sources.",
         "source": "https://www.nus-cnm.com/post/nus-fass-freshmen-orientation-programme-2022"
+      },
+      {
+        "text": "Arts RAG Exposure Camp in 2023 was a four-day orientation camp for FASS freshmen, with summer sign-ups for dance, costume and float committees.",
+        "source": "Telegram Arts Rag 2023 Announcements, 17 May to 26 Jun 2023"
+      },
+      {
+        "text": "In 2026 Arts Orientation Week ran from 20 to 23 July, FASS RAG sign-ups ran from 18 June to 10 July and Arts RAG & Flag held open dance classes from 29 June to 1 July at the UTown Dance Studio.",
+        "source": "Telegram NUSSU Freshman Orientation Programme 2026, 17 Jun 2026, and NUSSU Official Channel, 26 Jun 2026"
       }
     ],
     "flagship": [],
@@ -59,6 +67,10 @@ export const clubs: Club[] = [
       {
         "label": "NUSync page",
         "url": "https://nusync.nus.edu.sg/FASSClub/club_signup"
+      },
+      {
+        "label": "Linktree",
+        "url": "https://linktr.ee/fassclub"
       }
     ],
     "join": "FASS students are members automatically. To get updates and event news, follow the club through its website. Committee roles open each year.",
@@ -78,7 +90,8 @@ export const clubs: Club[] = [
       "https://fass.nus.edu.sg/student-societies",
       "https://fass.nus.edu.sg/?p=23744",
       "https://nussu.net/about",
-      "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf"
+      "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf",
+      "Telegram NUSSU Freshman Orientation Programme 2026, Jun to Jul 2026"
     ],
     "verified": false,
     "seo": {
@@ -106,6 +119,10 @@ export const clubs: Club[] = [
       {
         "text": "The 2026 Bizad Charity Run is the 16th. Its beneficiaries are the NUSBSA Bursary, the Student Experience Fund and Youth Guidance Outreach Services.",
         "source": "https://www.nus.edu.sg/alumnet/events/results/nus-bizad-charity-run-2026"
+      },
+      {
+        "text": "NUS Business Orientation Week 2026 ran from 20 to 23 July, and business RAG sign-ups ran from 15 to 28 June.",
+        "source": "Telegram NUSSU Freshman Orientation Programme 2026, 17 Jun and 5 Jul 2026"
       }
     ],
     "flagship": [
@@ -141,7 +158,8 @@ export const clubs: Club[] = [
       "https://www.nus.edu.sg/alumnet/events/results/nus-bizad-charity-run-2026",
       "https://osa.nus.edu.sg/freshman-orientation-programme/",
       "https://nussu.net/about",
-      "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf"
+      "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf",
+      "Telegram NUSSU Freshman Orientation Programme 2026, Jun to Jul 2026"
     ],
     "verified": false,
     "seo": {
@@ -173,6 +191,14 @@ export const clubs: Club[] = [
       {
         "text": "A 2026 SoC slide deck lists events of the 28th committee: COMaraderie, Career Launchpad, E-Sports Night, exam welfare pack distribution, night cycling, an archery fun shoot and Computing Club merchandise.",
         "source": "https://www.comp.nus.edu.sg/wp-content/uploads/2026/07/Academic-Day-Sharing-2026.pdf"
+      },
+      {
+        "text": "In 2026 the club's channel promoted Freshman Social Camp (16 to 19 June), Freshmen Orientation Week (21 to 24 July) and a Freshman Finale Camp, each with recruitment for group leaders.",
+        "source": "Telegram NUS Students' Computing Club Announcement Channel, 17 May to 10 Jul 2026"
+      },
+      {
+        "text": "SoC Flag 2026 sold club merchandise for the Community Chest (NCSS), took a booth at the Flag Carnival at 111 Somerset on 3 and 4 July and held an internal carnival at UTown on 8 August 2026. The club also hosted a World Cup watch party in July 2026.",
+        "source": "Telegram NUS Students' Computing Club Announcement Channel, 6 Jul to 11 Aug 2026"
       }
     ],
     "flagship": [
@@ -221,7 +247,8 @@ export const clubs: Club[] = [
       "https://osa.nus.edu.sg/event/meliorum-2024-by-nus-computing-club",
       "https://www.comp.nus.edu.sg/wp-content/uploads/2026/07/Academic-Day-Sharing-2026.pdf",
       "https://nussu.net/about",
-      "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf"
+      "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf",
+      "Telegram NUS Students' Computing Club Announcement Channel, Mar to Aug 2026"
     ],
     "verified": false,
     "seo": {
@@ -249,6 +276,10 @@ export const clubs: Club[] = [
       {
         "text": "The faculty site lists the annual NUSMU Exchange with the dental faculty of the University of Malaya, and student attendance at the APDSA Congress.",
         "source": "https://www.dentistry.nus.edu.sg/ug/campus-life/"
+      },
+      {
+        "text": "Faculty of Dentistry RAG sign-ups for 2026 ran from 15 to 26 June.",
+        "source": "Telegram NUSSU Freshman Orientation Programme 2026, 17 Jun 2026"
       }
     ],
     "flagship": [
@@ -275,7 +306,8 @@ export const clubs: Club[] = [
       "https://www.dentistry.nus.edu.sg/TEST/Education/Dental_Club.html",
       "https://www.dentistry.nus.edu.sg/ug/campus-life/",
       "https://nussu.net/about",
-      "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf"
+      "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf",
+      "Telegram NUSSU Freshman Orientation Programme 2026, 17 Jun 2026"
     ],
     "verified": false,
     "seo": {
@@ -311,6 +343,10 @@ export const clubs: Club[] = [
       {
         "text": "The Law Club Management Committee (LCMC) has Arts, Events, Internal Affairs, Publicity, Sports and Welfare sections.",
         "source": "https://nuslawclub.com"
+      },
+      {
+        "text": "Faculty of Law RAG sign-ups for 2026 ran from 12 to 20 June.",
+        "source": "Telegram NUSSU Freshman Orientation Programme 2026, 17 Jun 2026"
       }
     ],
     "flagship": [
@@ -355,7 +391,8 @@ export const clubs: Club[] = [
       "https://law.nus.edu.sg/student-life-support/?p=13",
       "https://pbg.nuslawclub.com/",
       "https://nussu.net/about",
-      "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf"
+      "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf",
+      "Telegram NUSSU Freshman Orientation Programme 2026, 17 Jun 2026"
     ],
     "verified": false,
     "seo": {
@@ -387,6 +424,10 @@ export const clubs: Club[] = [
       {
         "text": "The NUS Nursing Sub-Club has an Events committee and a Welfare-Logistics committee.",
         "source": "https://medicine.nus.edu.sg/nursing/?p=25713"
+      },
+      {
+        "text": "NUSSU's FOP channel listed Yong Loo Lin School of Medicine RAG sign-ups from 8 June to 2 July 2026, and Flag events including a Flag Day (3 June to 21 July), an Autism Experiential Camp and a Social Leisure Day.",
+        "source": "Telegram NUSSU Freshman Orientation Programme 2026, 17 and 20 Jun 2026"
       }
     ],
     "flagship": [],
@@ -413,7 +454,8 @@ export const clubs: Club[] = [
       "https://medicine.nus.edu.sg/nursing/?p=25713",
       "https://nusmedsoc.com/welfare",
       "https://nussu.net/about",
-      "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf"
+      "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf",
+      "Telegram NUSSU Freshman Orientation Programme 2026, Jun 2026"
     ],
     "verified": false,
     "seo": {
@@ -457,6 +499,22 @@ export const clubs: Club[] = [
       {
         "text": "The club distributes the Exam Welfare Pack each semester before finals, made with NUSSU and sponsors.",
         "source": "https://www.nussciencelife.com/welfare"
+      },
+      {
+        "text": "Science Orientation Week 2026 ran from 21 to 24 July, in person, for about $65.",
+        "source": "Telegram NUSSU Official Channel, 18 Jun 2026"
+      },
+      {
+        "text": "Horrifying Hex-periments, the club's Halloween event, ran on 27 to 29 October 2026 at the LT27 foyer, with booths from its subcommittees and academic societies.",
+        "source": "Telegram NUS Science Club, 20 to 29 Oct 2026"
+      },
+      {
+        "text": "The 47th Management Committee filled its first three roles through internal elections on 21 September 2026, livestreamed on YouTube, and opened a second co-option round in November. Subcommittee recruitment ran in rounds in October, for roles such as Alumni Relations, Communications, Sports, Welfare, Science Volunteer Corps, SOW, Flag and SCAMP.",
+        "source": "Telegram NUS Science Club, 21 Sep to Nov 2026"
+      },
+      {
+        "text": "The club held an Alumni-Student Networking Evening on 21 October 2026 and collected Exam Welfare Packs outside the LT27 foyer until 12 November 2026, with a matriculation card.",
+        "source": "Telegram NUS Science Club, 6 Oct and 11 Nov 2026"
       }
     ],
     "flagship": [
@@ -518,7 +576,8 @@ export const clubs: Club[] = [
       "https://www.science.nus.edu.sg/event/science-club-stepup-charity-run-walk-flag/",
       "https://osa.nus.edu.sg/freshman-orientation-programme/",
       "https://nussu.net/about",
-      "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf"
+      "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf",
+      "Telegram NUS Science Club, Sep to Nov 2026"
     ],
     "verified": false,
     "seo": {
@@ -562,6 +621,14 @@ export const clubs: Club[] = [
       {
         "text": "Sub-clubs on the CDE site: the Materials Science and Engineering Club, the Civil Engineering Club, the Engineering Science Programme sub-club, the Electrical & Computer Engineering Club and an Industrial Design Club.",
         "source": "https://cde.nus.edu.sg/student-life/cde_club"
+      },
+      {
+        "text": "CDE Camp 2026 ran from 29 June to 1 July at $50, and CDE Orientation Week from 20 to 23 July 2026.",
+        "source": "Telegram NUSSU Official Channel, 17 Jun 2026, and NUSSU Freshman Orientation Programme 2026, 5 Jul 2026"
+      },
+      {
+        "text": "The club's fourth management committee was voted in on NUSync from 1 to 3 September 2025, and the Annual General Meeting on 10 September 2025 needed 50 members for quorum.",
+        "source": "Telegram 3rd CDE Club, 31 Aug to 10 Sep 2025"
       }
     ],
     "flagship": [
@@ -578,6 +645,10 @@ export const clubs: Club[] = [
       {
         "label": "CDE Club page",
         "url": "https://cde.nus.edu.sg/student-life/cde_club"
+      },
+      {
+        "label": "Instagram @nuscdeclub",
+        "url": "https://www.instagram.com/nuscdeclub/"
       }
     ],
     "join": "CDE students are members automatically. Sub-clubs and committees recruit separately. The CDE Office of Student Life is at cde.student.life@nus.edu.sg (this is the faculty office, not the club).",
@@ -600,7 +671,8 @@ export const clubs: Club[] = [
       "https://osa.nus.edu.sg/event/cde-club-international-relations-exposure-weekend",
       "https://cde.nus.edu.sg/?p=1972",
       "https://nussu.net/about",
-      "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf"
+      "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf",
+      "Telegram NUSSU Freshman Orientation Programme 2026, 5 Jul 2026"
     ],
     "verified": false,
     "seo": {
@@ -693,6 +765,14 @@ export const clubs: Club[] = [
       {
         "text": "Interest groups listed by the college include NUSC Ultimate, Volleyball, Track, Netball, Touch Rugby, Mandopop, Philosophy Club, NUSCinema, Salam and NUSCamera.",
         "source": "https://nuscollege.nus.edu.sg/college-life/student-life"
+      },
+      {
+        "text": "NUS College Onboarding and Welcome (NOW!) Orientation Week 2026 ran from 27 to 31 July.",
+        "source": "Telegram NUSSU Freshman Orientation Programme 2026, 5 Jul 2026"
+      },
+      {
+        "text": "The fifth NUS College Club opened committee recruitment in September 2026, and NUSC welfare ran Exam Welfare Pack rounds with NUSSU in November 2026.",
+        "source": "Telegram NUS College Club welfare channel, Sep and Nov 2026"
       }
     ],
     "flagship": [
@@ -724,7 +804,8 @@ export const clubs: Club[] = [
       "https://nuscollege.nus.edu.sg/college-life/student-life",
       "https://news.nus.edu.sg/at-nus-college-wednesdays-are-for-community/",
       "https://nussu.net/about",
-      "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf"
+      "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf",
+      "Telegram NUSSU Freshman Orientation Programme 2026, 5 Jul 2026"
     ],
     "verified": false,
     "seo": {
@@ -756,6 +837,18 @@ export const clubs: Club[] = [
       {
         "text": "OSA says the club has 18 member groups and five signature events. The page does not list them, and Sports Club Day 2024 grouped the groups into land, indoor, water and martial arts.",
         "source": "https://osa.nus.edu.sg/experience-communities/sports"
+      },
+      {
+        "text": "The 47th Management Committee has seven cells: Presidential, Secretariat, Finance, Marketing, Publicity, Welfare and Projects. Nominations for it and for the club's NUSSU Exco Rep ran from 12 to 18 August 2026, with a Welcome Tea on 15 August, a second round on 24 to 26 August and co-option days in September.",
+        "source": "Telegram NUS Sports Club, 12 Aug to 12 Sep 2026"
+      },
+      {
+        "text": "In 2026 the club's channel covered the Inter-Faculty Games (captains, volunteers and a closing ceremony), NUS Biathlon on 30 May at Sentosa, SunNUS at Siloso Beach with a Team Sports Series and SplashOut water activities, NUS Sports Camp for freshmen, RunNUS on 19 September at UTown with a new 2 km fun run, and BoulderActive on 9 to 11 October.",
+        "source": "Telegram NUS Sports Club, 6 Apr to 20 Jul 2026"
+      },
+      {
+        "text": "At Student Life Fair 2026 the club promoted 56 TeamNUS sports booths on 12 and 13 August.",
+        "source": "Telegram NUS Sports Club, 6 Aug 2026"
       }
     ],
     "flagship": [
@@ -784,6 +877,10 @@ export const clubs: Club[] = [
       {
         "label": "Instagram @official_ifg",
         "url": "https://www.instagram.com/official_ifg/"
+      },
+      {
+        "label": "Instagram @nussportsclub",
+        "url": "https://www.instagram.com/nussportsclub/"
       }
     ],
     "join": "Membership is optional. Watch NUSync for organising committee recruitment each year.",
@@ -804,7 +901,8 @@ export const clubs: Club[] = [
       "https://osa.nus.edu.sg/event/inter-faculty-games-2024",
       "https://temasek.nus.edu.sg/event/ihg/",
       "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf",
-      "https://nussu.net/about"
+      "https://nussu.net/about",
+      "Telegram NUS Sports Club, Apr to Sep 2026"
     ],
     "verified": false,
     "seo": {
@@ -832,6 +930,22 @@ export const clubs: Club[] = [
       {
         "text": "CAC leads OVERDRIVE, one of 28 programmes in the NUS Arts Festival in the year OSA reported.",
         "source": "https://osa.nus.edu.sg/stories/overdrive-2026"
+      },
+      {
+        "text": "CAC describes itself as a non-faculty club under NUSSU that bridges the arts among students of varying interests and expertise. Its flagship events are Supernova and OVERDRIVE, and it is building an on-campus arts website called Artcyclopedia.",
+        "source": "Telegram NUS Students' Cultural Activities Club (CAC), 16 Aug 2026"
+      },
+      {
+        "text": "OVERDRIVE 2026 ran on 11 March 2026 at the Central Library Forum, 3pm to 10pm, under the theme Drifting Through Dimensions. OVERDRIVE 2027, titled Intertidal, is on 22 and 23 March 2027, with open calls to performers (to 5 November 2026) and to visual and literary artists (to 1 December 2026).",
+        "source": "Telegram NUS Students' Cultural Activities Club (CAC), 8 Jan to 24 Nov 2026"
+      },
+      {
+        "text": "The CAC Creators' Grant funds NUS undergraduate arts groups with up to 100% of the proposed budget or $1,000, whichever is lower, plus publicity and space. Round 1 for events ending by 14 March 2027 closed on 31 October 2026.",
+        "source": "Telegram NUS Students' Cultural Activities Club (CAC), 29 Sep 2026"
+      },
+      {
+        "text": "CAC runs beginner arts workshops in its clubroom at Yusof Ishak House (YIH 04-01), including stop motion animation on 28 January 2026 and linocut printmaking on 18 March 2026.",
+        "source": "Telegram NUS Students' Cultural Activities Club (CAC), Jan to Mar 2026"
       }
     ],
     "flagship": [
@@ -881,7 +995,8 @@ export const clubs: Club[] = [
       "https://osa.nus.edu.sg/event/supernova-rising-star-2026",
       "https://osa.nus.edu.sg/stories/overdrive-2026",
       "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf",
-      "https://nussu.net/about"
+      "https://nussu.net/about",
+      "Telegram NUS Students' Cultural Activities Club (CAC), 2023 to 2026"
     ],
     "verified": false,
     "seo": {
@@ -917,6 +1032,18 @@ export const clubs: Club[] = [
       {
         "text": "Its Community Carnival presented 13 projects in January 2025 and 8 booths in January 2026.",
         "source": "https://nussuwebsite-broadcast.netlify.app/270125"
+      },
+      {
+        "text": "In June and July 2026 the club recruited project directors for regular volunteering programmes including Project Dayspring, BHID, SO-NUS, Project SilverLight, Project In My Heart, Project heART, MINDSville@Napiri and Project A.C.E.",
+        "source": "Telegram NUS CSC, 19 Jun to 4 Jul 2026"
+      },
+      {
+        "text": "Its 2026 special projects included Project WAO VII, with migrant workers on 28 June and 12 July, and Paint-A-Home XXVI. Exploratory programmes included Project GEM and Helping Hands SG, and the LEAP initiative Techtonic teaches seniors digital skills.",
+        "source": "Telegram NUS CSC, 20 Jun to 7 Jul 2026"
+      },
+      {
+        "text": "The club marked its 24th anniversary in June 2026 and opened nominations for the Colours Award in July 2026.",
+        "source": "Telegram NUS CSC, 29 Jun and 6 Jul 2026"
       }
     ],
     "flagship": [
@@ -959,7 +1086,8 @@ export const clubs: Club[] = [
     "sources": [
       "https://osa.nus.edu.sg/story/nus-students-community-service-club-brightens-lives-during-the-festive-season",
       "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf",
-      "https://nussu.net/about"
+      "https://nussu.net/about",
+      "Telegram NUS CSC, Jun to Jul 2026"
     ],
     "verified": false,
     "seo": {
@@ -995,6 +1123,10 @@ export const clubs: Club[] = [
       {
         "text": "Statute 5 allows only NUSPA to make pronouncements on matters of a political nature.",
         "source": "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Statute05.pdf"
+      },
+      {
+        "text": "The Singapore Model Cabinet, run by the Students' Political Association, took sign-ups to 29 June 2026 for sessions on 4, 11 and 12 July at UTown. It is open to students from universities, junior colleges, polytechnics and ITEs.",
+        "source": "Telegram NUSSU Official Channel, 26 Jun 2026"
       }
     ],
     "flagship": [
@@ -1034,7 +1166,8 @@ export const clubs: Club[] = [
       "https://nus.campuslabs.com/engage/organization/nuspa",
       "https://theridge.sg/?p=1575",
       "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf",
-      "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Statute05.pdf"
+      "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Statute05.pdf",
+      "Telegram NUSSU Official Channel, 26 Jun 2026"
     ],
     "verified": false,
     "seo": {
