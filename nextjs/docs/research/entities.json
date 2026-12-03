@@ -1,0 +1,1707 @@
+[
+ {
+  "hub": "clubs",
+  "kind": "constituent club",
+  "slug": "arts-and-social-sciences",
+  "name": "Students' Arts & Social Sciences Club",
+  "short": "FASS Club",
+  "serves": "undergraduates in the Faculty of Arts and Social Sciences (FASS)",
+  "kw": [
+   "fass club nus",
+   0
+  ],
+  "intro": "The Students' Arts & Social Sciences Club, known as the FASS Club, is the NUSSU constituent club for FASS students. If you study in FASS, you are already a member.",
+  "join": "FASS students are members automatically. To get updates and event news, follow the club through its website. Committee roles open each year.",
+  "todo": [
+   "Flagship events and orientation camp name",
+   "Instagram and Telegram handles",
+   "How to apply for the management committee"
+  ],
+  "related": [
+   "business",
+   "science",
+   "political-association"
+  ],
+  "events": [
+   "work/student-life-fair"
+  ],
+  "srcs": [
+   "https://fass.nus.edu.sg/student-societies",
+   "https://fass.nus.edu.sg/?p=23744",
+   "https://nussu.net/about",
+   "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf"
+  ],
+  "facts": [
+   {
+    "text": "The club says it champions student welfare, the FASS identity, and learning and personal growth.",
+    "source": "https://fass.nus.edu.sg/student-societies"
+   },
+   {
+    "text": "Its welfare work covers events and programmes meant to improve the FASS student experience.",
+    "source": "https://fass.nus.edu.sg/student-societies"
+   },
+   {
+    "text": "FASS Club members helped run the FASS@CHS Open House in 2023, together with FASS student ambassadors and 18 other FASS student societies.",
+    "source": "https://fass.nus.edu.sg/?p=23744"
+   }
+  ],
+  "flagship": [],
+  "links": [
+   {
+    "text": "Club website (as listed by FASS): fassclub.org",
+    "source": "https://fass.nus.edu.sg/student-societies"
+   }
+  ]
+ },
+ {
+  "hub": "clubs",
+  "kind": "constituent club",
+  "slug": "business",
+  "name": "Students' Business Club",
+  "short": "Business Club (Bizad Club)",
+  "serves": "undergraduates at NUS Business School",
+  "kw": [
+   "nus business club",
+   10
+  ],
+  "intro": "The Students' Business Club is the NUSSU constituent club for Business School students. Members of NUS Business School belong to it automatically.",
+  "join": "Business School students are members automatically. Ask the club how to join a committee or subcommittee.",
+  "todo": [
+   "Confirm the club is the organiser of NUS Business Camp and the Pre-RAG Camp",
+   "Instagram and Telegram",
+   "Bizad Charity Run dates and charity beneficiary",
+   "Other flagship events"
+  ],
+  "related": [
+   "computing",
+   "arts-and-social-sciences",
+   "law"
+  ],
+  "events": [
+   "work/rag-flag"
+  ],
+  "srcs": [
+   "https://www.nus.edu.sg/alumnet/events/results/nus-bizad-charity-run-2026",
+   "https://osa.nus.edu.sg/freshman-orientation-programme/",
+   "https://nussu.net/about",
+   "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf"
+  ],
+  "facts": [
+   {
+    "text": "The club, also called the NUS Bizad Club, is listed as co-running the annual Bizad Charity Run with the NUS Business School Alumni Association.",
+    "source": "https://www.nus.edu.sg/alumnet/events/results/nus-bizad-charity-run-2026"
+   },
+   {
+    "text": "The 2026 Freshman Orientation Programme lists an NUS Business Camp (NBC) that aims to build the Bizad spirit among freshmen, and a Business Pre-RAG Camp. The listing does not name the organiser here.",
+    "source": "https://osa.nus.edu.sg/freshman-orientation-programme/"
+   }
+  ],
+  "flagship": [
+   {
+    "text": "Bizad Charity Run, with the NUS Business School Alumni Association",
+    "source": "https://www.nus.edu.sg/alumnet/events/results/nus-bizad-charity-run-2026"
+   }
+  ],
+  "links": []
+ },
+ {
+  "hub": "clubs",
+  "kind": "constituent club",
+  "slug": "computing",
+  "name": "Students' Computing Club",
+  "short": "Computing Club",
+  "serves": "undergraduates in the NUS School of Computing",
+  "kw": [
+   "nus computing club",
+   70
+  ],
+  "intro": "The Students' Computing Club is the student body of the School of Computing (SoC) and a NUSSU constituent club. SoC undergraduates are members automatically.",
+  "join": "SoC undergraduates are members automatically. The club's Telegram channel has posted subcommittee recruitment for publicity, welfare and academic liaison roles.",
+  "todo": [
+   "Confirm whether the club organises the School of Computing Freshmen Finale Camp (4 to 6 August 2026)",
+   "LifeHack hackathon: confirm the organiser",
+   "Current committee number and contact email"
+  ],
+  "related": [
+   "business",
+   "design-and-engineering",
+   "science"
+  ],
+  "events": [
+   "work/student-life-fair"
+  ],
+  "srcs": [
+   "https://www.comp.nus.edu.sg/studentlife/clubs",
+   "https://osa.nus.edu.sg/event/meliorum-2024-by-nus-computing-club",
+   "https://www.comp.nus.edu.sg/wp-content/uploads/2026/07/Academic-Day-Sharing-2026.pdf",
+   "https://nussu.net/about",
+   "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf"
+  ],
+  "facts": [
+   {
+    "text": "The School of Computing describes the club's mission as supporting all undergraduates during their time at SoC: enhancing welfare, providing leadership opportunities and linking students with the IT industry.",
+    "source": "https://www.comp.nus.edu.sg/studentlife/clubs"
+   },
+   {
+    "text": "It runs the Cyber-Gaming Festival, a national electronic gaming competition, and PoolFest, a recreational event for all NUS students.",
+    "source": "https://www.comp.nus.edu.sg/studentlife/clubs"
+   },
+   {
+    "text": "The club ran Meliorum in 2024, listed on the NUS OSA event pages.",
+    "source": "https://osa.nus.edu.sg/event/meliorum-2024-by-nus-computing-club"
+   },
+   {
+    "text": "A 2026 SoC slide deck lists events of the 28th committee: COMaraderie, Career Launchpad, E-Sports Night, exam welfare pack distribution, night cycling, an archery fun shoot and Computing Club merchandise.",
+    "source": "https://www.comp.nus.edu.sg/wp-content/uploads/2026/07/Academic-Day-Sharing-2026.pdf"
+   }
+  ],
+  "flagship": [
+   {
+    "text": "Cyber-Gaming Festival",
+    "source": "https://www.comp.nus.edu.sg/studentlife/clubs"
+   },
+   {
+    "text": "PoolFest",
+    "source": "https://www.comp.nus.edu.sg/studentlife/clubs"
+   },
+   {
+    "text": "Meliorum (2024 edition)",
+    "source": "https://osa.nus.edu.sg/event/meliorum-2024-by-nus-computing-club"
+   }
+  ],
+  "links": [
+   {
+    "text": "Instagram: https://www.instagram.com/NUSComputingClub/",
+    "source": "https://www.comp.nus.edu.sg/studentlife/clubs"
+   },
+   {
+    "text": "Telegram announcements: https://t.me/nuscomputingclub",
+    "source": "https://www.comp.nus.edu.sg/studentlife/clubs"
+   }
+  ]
+ },
+ {
+  "hub": "clubs",
+  "kind": "constituent club",
+  "slug": "science",
+  "name": "Students' Science Club",
+  "short": "Science Club",
+  "serves": "undergraduates in the NUS Faculty of Science",
+  "kw": [
+   "nus science club",
+   30
+  ],
+  "intro": "The Students' Science Club is the NUSSU constituent club for Faculty of Science students. If you study science, you are a member.",
+  "join": "Science students are members automatically. Orientation and committee sign-ups are announced through the faculty and the club's channels.",
+  "todo": [
+   "2026 Science Orientation Week dates",
+   "Confirm Instagram handle (NUS Science pages mention @nusscienceverse, which may belong to the faculty)",
+   "How to apply for the committee"
+  ],
+  "related": [
+   "computing",
+   "design-and-engineering",
+   "medicine-and-nursing"
+  ],
+  "events": [
+   "work/rag-flag"
+  ],
+  "srcs": [
+   "https://www.science.nus.edu.sg/event/nus-students-science-club-science-orientation-week/",
+   "https://www.science.nus.edu.sg/event/nus-students-science-club-science-freshmen-induction-sci-fi/",
+   "https://www.science.nus.edu.sg/event/science-club-stepup-charity-run-walk-flag/",
+   "https://osa.nus.edu.sg/freshman-orientation-programme/",
+   "https://nussu.net/about",
+   "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf"
+  ],
+  "facts": [
+   {
+    "text": "The Faculty of Science lists the club as the organiser of Science Orientation Week (SOW). The 2023 edition ran from 25 to 28 July and was described as the faculty's largest orientation camp.",
+    "source": "https://www.science.nus.edu.sg/event/nus-students-science-club-science-orientation-week/"
+   },
+   {
+    "text": "The club also lists SCI-FI (Science Freshmen Induction), which in 2023 ran on 7 and 8 August for freshmen who missed earlier orientation projects.",
+    "source": "https://www.science.nus.edu.sg/event/nus-students-science-club-science-freshmen-induction-sci-fi/"
+   },
+   {
+    "text": "The club has run the STEPUP! Charity Run-Walk as part of Flag.",
+    "source": "https://www.science.nus.edu.sg/event/science-club-stepup-charity-run-walk-flag/"
+   },
+   {
+    "text": "In the 2026 programme, OSA lists the Science Faculty Induction (SCI-FI) Camp from 3 to 6 August 2026.",
+    "source": "https://osa.nus.edu.sg/freshman-orientation-programme/"
+   }
+  ],
+  "flagship": [
+   {
+    "text": "Science Orientation Week",
+    "source": "https://www.science.nus.edu.sg/event/nus-students-science-club-science-orientation-week/"
+   },
+   {
+    "text": "SCI-FI camp",
+    "source": "https://www.science.nus.edu.sg/event/nus-students-science-club-science-freshmen-induction-sci-fi/"
+   },
+   {
+    "text": "STEPUP! Charity Run-Walk (Flag)",
+    "source": "https://www.science.nus.edu.sg/event/science-club-stepup-charity-run-walk-flag/"
+   }
+  ],
+  "links": [
+   {
+    "text": "Telegram channel: https://t.me/NUSScienceClub (listed in search results, verify)",
+    "source": "https://www.science.nus.edu.sg/event/nus-students-science-club-science-freshmen-induction-sci-fi/"
+   }
+  ]
+ },
+ {
+  "hub": "clubs",
+  "kind": "constituent club",
+  "slug": "law",
+  "name": "Law Club",
+  "short": "NUS Law Club",
+  "serves": "students of the NUS Faculty of Law, including Masters, exchange and JD students at some events",
+  "kw": [
+   "nus law club",
+   30
+  ],
+  "intro": "The Law Club is the NUSSU constituent club of the Faculty of Law. Its own site says its events and initiatives often reach Masters, exchange and JD students as well as undergraduates.",
+  "join": "Law students are members automatically. See the club website for current events and committee information.",
+  "todo": [
+   "Current subsidiary clubs",
+   "Law Camp 2026 dates and organiser (the programme lists a Law Camp)",
+   "Law Careers Fair current edition",
+   "Instagram"
+  ],
+  "related": [
+   "business",
+   "arts-and-social-sciences",
+   "political-association"
+  ],
+  "events": [
+   "work/student-life-fair"
+  ],
+  "srcs": [
+   "https://nuslawclub.com",
+   "https://law.nus.edu.sg/student-life-support/?p=13",
+   "https://pbg.nuslawclub.com/",
+   "https://nussu.net/about",
+   "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf"
+  ],
+  "facts": [
+   {
+    "text": "The Faculty's student life page lists the NUS Law Club with the Mooting & Debating Club, Justified and the Environmental Law Students Association.",
+    "source": "https://law.nus.edu.sg/student-life-support/?p=13"
+   },
+   {
+    "text": "A 2020 faculty brochure says the club's management committee and six subsidiary clubs run events all year, from the Law Careers Fair to Open Day, freshmen orientation and social events. This is six years old, so confirm it is current.",
+    "source": "https://law.nus.edu.sg/student-life-support/?p=13"
+   },
+   {
+    "text": "A Pro Bono Week site (2023 edition) is hosted under the club's domain.",
+    "source": "https://pbg.nuslawclub.com/"
+   }
+  ],
+  "flagship": [
+   {
+    "text": "Pro Bono Week (2023 edition)",
+    "source": "https://pbg.nuslawclub.com/"
+   }
+  ],
+  "links": [
+   {
+    "text": "Club website: https://nuslawclub.com",
+    "source": "https://nuslawclub.com"
+   }
+  ]
+ },
+ {
+  "hub": "clubs",
+  "kind": "constituent club",
+  "slug": "medicine-and-nursing",
+  "name": "Medicine & Nursing Club",
+  "short": "MedNurse Club",
+  "serves": "Medicine and Nursing students at the Yong Loo Lin School of Medicine",
+  "kw": [
+   "nus medical club",
+   0
+  ],
+  "intro": "The Medicine & Nursing Club, also known as the Students' Medical Club or MedNurse Club, represents Medicine and Nursing students at the Yong Loo Lin School of Medicine and in NUSSU.",
+  "join": "Medicine and Nursing students are members automatically. Contact the club through Instagram.",
+  "todo": [
+   "Confirm the legal name (NUSSU lists Medicine & Nursing Club; Regulation 9 lists Students' Medical Club)",
+   "Flagship events",
+   "Whether the contact email is current"
+  ],
+  "related": [
+   "dental",
+   "science",
+   "nus-college"
+  ],
+  "events": [
+   "work/exam-welfare-pack"
+  ],
+  "srcs": [
+   "https://medicine.nus.edu.sg/nursing/?p=25713",
+   "https://nusmedsoc.com/welfare",
+   "https://nussu.net/about",
+   "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf"
+  ],
+  "facts": [
+   {
+    "text": "NUS Nursing describes the club as representing both Medicine and Nursing students at the school and the Union, organising signature student life events and leading faculty-wide initiatives on student interests and concerns.",
+    "source": "https://medicine.nus.edu.sg/nursing/?p=25713"
+   },
+   {
+    "text": "NUSMedSoc's welfare directorate distributes welfare packs to students in collaboration with NUSSU and the MedNurse Club.",
+    "source": "https://nusmedsoc.com/welfare"
+   },
+   {
+    "text": "NUS Nursing students also have a Nursing Sub-Club, which runs a freshmen orientation camp in late June.",
+    "source": "https://medicine.nus.edu.sg/nursing/?p=25713"
+   }
+  ],
+  "flagship": [],
+  "links": [
+   {
+    "text": "Instagram: https://www.instagram.com/mednurseclub/",
+    "source": "https://medicine.nus.edu.sg/nursing/?p=25713"
+   },
+   {
+    "text": "Club president email (as listed by NUS Nursing): president.medicalclub@gmail.com",
+    "source": "https://medicine.nus.edu.sg/nursing/?p=25713"
+   }
+  ]
+ },
+ {
+  "hub": "clubs",
+  "kind": "constituent club",
+  "slug": "dental",
+  "name": "Dental Club",
+  "short": "Dental Club",
+  "serves": "students of the NUS Faculty of Dentistry",
+  "kw": [
+   "nus dental club",
+   0
+  ],
+  "intro": "The Dental Club is the NUSSU constituent club of the Faculty of Dentistry. Dentistry students are members automatically.",
+  "join": "Dentistry students are members automatically.",
+  "todo": [
+   "The faculty pages used here are older and partly test pages, so confirm every line with the club",
+   "Instagram and contact",
+   "Current flagship events"
+  ],
+  "related": [
+   "medicine-and-nursing",
+   "science",
+   "law"
+  ],
+  "events": [
+   "work/rag-flag"
+  ],
+  "srcs": [
+   "https://www.dentistry.nus.edu.sg/TEST/Education/Dental_Club.html",
+   "https://www.dentistry.nus.edu.sg/ug/campus-life/",
+   "https://nussu.net/about",
+   "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf"
+  ],
+  "facts": [
+   {
+    "text": "The faculty lists Dental Club under Education, next to the Dental Society.",
+    "source": "https://www.dentistry.nus.edu.sg/TEST/Education/Dental_Club.html"
+   },
+   {
+    "text": "Its outreach work includes oral health screenings for adults in the community and for migrant workers, according to the faculty site.",
+    "source": "https://www.dentistry.nus.edu.sg/TEST/Education/Dental_Club.html"
+   },
+   {
+    "text": "The club's welfare team runs Angel and Mortal, where students anonymously write encouraging notes to a classmate.",
+    "source": "https://www.dentistry.nus.edu.sg/TEST/Education/Dental_Club.html"
+   },
+   {
+    "text": "The faculty site lists the annual NUSMU Exchange with the dental faculty of the University of Malaya, and student attendance at the APDSA Congress.",
+    "source": "https://www.dentistry.nus.edu.sg/ug/campus-life/"
+   }
+  ],
+  "flagship": [
+   {
+    "text": "NUSMU Exchange (with University of Malaya)",
+    "source": "https://www.dentistry.nus.edu.sg/ug/campus-life/"
+   }
+  ],
+  "links": []
+ },
+ {
+  "hub": "clubs",
+  "kind": "constituent club",
+  "slug": "design-and-engineering",
+  "name": "College of Design and Engineering Club",
+  "short": "CDE Club",
+  "serves": "students of the NUS College of Design and Engineering (CDE)",
+  "kw": [
+   "nus cde club",
+   320
+  ],
+  "intro": "The College of Design and Engineering Club, or CDE Club, is the NUSSU constituent club for CDE students: architecture, design, industrial design, engineering and the built environment.",
+  "join": "CDE students are members automatically. Sub-clubs and committees recruit separately. The CDE Office of Student Life is at cde.student.life@nus.edu.sg (this is the faculty office, not the club).",
+  "todo": [
+   "Club Instagram and Telegram",
+   "CDE Day 2026 date",
+   "Confirm CDE Club is the name NUSSU uses (NUSSU lists 'College of Design and Engineering Club')",
+   "The search result shows 'Design and Environment' in old names, so confirm no legacy name needs a redirect"
+  ],
+  "related": [
+   "computing",
+   "science",
+   "business"
+  ],
+  "events": [
+   "work/union-camp"
+  ],
+  "srcs": [
+   "https://cde.nus.edu.sg/?p=2411",
+   "https://cde.nus.edu.sg/?p=2441",
+   "https://cde.nus.edu.sg/?p=60992",
+   "https://osa.nus.edu.sg/event/cde-club-international-relations-exposure-weekend",
+   "https://cde.nus.edu.sg/?p=1972",
+   "https://nussu.net/about",
+   "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf"
+  ],
+  "facts": [
+   {
+    "text": "The CDE site says the club acts as a central hub for engagement, leadership and community-building across CDE's disciplines.",
+    "source": "https://cde.nus.edu.sg/?p=2411"
+   },
+   {
+    "text": "CDE Day is the club's flagship. A report on the fifth edition says over 900 people attended.",
+    "source": "https://cde.nus.edu.sg/?p=60992"
+   },
+   {
+    "text": "The CDE site lists sub-clubs under the CDE Club umbrella, including the Biomedical Engineering Club, the Building & Estate Management Society and the Chemical Engineering Students' Society, with Engin Club on the club page.",
+    "source": "https://cde.nus.edu.sg/?p=2441"
+   },
+   {
+    "text": "The club ran an International Relations Exposure Weekend, supported by NUS OSA and free to attend.",
+    "source": "https://osa.nus.edu.sg/event/cde-club-international-relations-exposure-weekend"
+   },
+   {
+    "text": "CDE's student life space, CDE To-Gather, is at TechnoEdge Level 3.",
+    "source": "https://cde.nus.edu.sg/?p=1972"
+   }
+  ],
+  "flagship": [
+   {
+    "text": "CDE Day",
+    "source": "https://cde.nus.edu.sg/?p=60992"
+   },
+   {
+    "text": "International Relations Exposure Weekend",
+    "source": "https://osa.nus.edu.sg/event/cde-club-international-relations-exposure-weekend"
+   }
+  ],
+  "links": [
+   {
+    "text": "CDE Club page: https://cde.nus.edu.sg/student-life/cde_club",
+    "source": "https://cde.nus.edu.sg/?p=2411"
+   }
+  ]
+ },
+ {
+  "hub": "clubs",
+  "kind": "constituent club",
+  "slug": "nus-college",
+  "name": "NUS College Club",
+  "short": "NUS College Club",
+  "serves": "students of NUS College",
+  "kw": [
+   "nus college club",
+   0
+  ],
+  "intro": "The NUS College Club is the NUSSU constituent club for NUS College (NUSC) students.",
+  "join": "NUS College students are members automatically. The college's onboarding programme, NOW!, welcomes new and senior students to its events.",
+  "todo": [
+   "Flagship events and orientation",
+   "Instagram",
+   "Confirm how the NUS College Club relates to the college's own student committees"
+  ],
+  "related": [
+   "arts-and-social-sciences",
+   "science",
+   "medicine-and-nursing"
+  ],
+  "events": [
+   "work/union-camp"
+  ],
+  "srcs": [
+   "https://nuscollege.nus.edu.sg/college-life/student-life",
+   "https://news.nus.edu.sg/at-nus-college-wednesdays-are-for-community/",
+   "https://nussu.net/about",
+   "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf"
+  ],
+  "facts": [
+   {
+    "text": "NUS College describes its student club as steered by a management committee, with Cultural Arts and Sports Directorates that organise activities, alongside student-initiated events.",
+    "source": "https://nuscollege.nus.edu.sg/college-life/student-life"
+   },
+   {
+    "text": "'Wednesdays at NUSC' consolidates student and staff-led events into a regular weekly schedule.",
+    "source": "https://news.nus.edu.sg/at-nus-college-wednesdays-are-for-community/"
+   },
+   {
+    "text": "NUSC sports clubs listed by the college include Touch Rugby, Track, Ultimate and Volleyball.",
+    "source": "https://nuscollege.nus.edu.sg/college-life/student-life"
+   }
+  ],
+  "flagship": [
+   {
+    "text": "Wednesdays at NUSC",
+    "source": "https://news.nus.edu.sg/at-nus-college-wednesdays-are-for-community/"
+   }
+  ],
+  "links": [
+   {
+    "text": "NUS College student life: https://nuscollege.nus.edu.sg/college-life/student-life",
+    "source": "https://nuscollege.nus.edu.sg/college-life/student-life"
+   }
+  ]
+ },
+ {
+  "hub": "clubs",
+  "kind": "constituent club",
+  "slug": "conservatory",
+  "name": "YST Conservatory Club",
+  "short": "Conservatory Club",
+  "serves": "students of the Yong Siew Toh Conservatory of Music",
+  "kw": [
+   "yst conservatory club",
+   0
+  ],
+  "intro": "The YST Conservatory Club is the NUSSU constituent club for students of the Yong Siew Toh Conservatory of Music.",
+  "join": "Conservatory students are members automatically.",
+  "todo": [
+   "The search found no page for the club itself, so ask NUSSU or the Conservatory for its description, events, contacts and socials",
+   "Whether the Conservatory programmes above involve the club"
+  ],
+  "related": [
+   "cultural-activities",
+   "arts-and-social-sciences",
+   "nus-college"
+  ],
+  "events": [
+   "work/supernova"
+  ],
+  "srcs": [
+   "https://nussu.net/about",
+   "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf",
+   "https://www.ystmusic.nus.edu.sg/event/soundbites-090326"
+  ],
+  "facts": [
+   {
+    "text": "NUSSU lists the YST Conservatory Club as a constituent club, and Regulation 9 lists a Students' Conservatory Club.",
+    "source": "https://nussu.net/about"
+   },
+   {
+    "text": "The Conservatory runs student-facing music programmes of its own, such as Soundbites, where students programme their own concerts, and Wednesday Noon Recitals. These are Conservatory programmes, not club events.",
+    "source": "https://www.ystmusic.nus.edu.sg/event/soundbites-090326"
+   }
+  ],
+  "flagship": [],
+  "links": []
+ },
+ {
+  "hub": "clubs",
+  "kind": "constituent club",
+  "slug": "sports",
+  "name": "Students' Sports Club",
+  "short": "Sports Club",
+  "serves": "all NUS students who play, organise or support sport (membership is optional)",
+  "kw": [
+   "nus sports club",
+   70
+  ],
+  "intro": "The Students' Sports Club is a NUSSU constituent club open to any student. It is best known as the organiser of the Inter-Faculty Games.",
+  "join": "Membership is optional. Watch NUSync for organising committee recruitment each year.",
+  "todo": [
+   "2026 IFG dates and sports list",
+   "Club Instagram",
+   "Relationship to Inter-College Games"
+  ],
+  "related": [
+   "cultural-activities",
+   "community-service",
+   "political-association"
+  ],
+  "events": [
+   "work/student-life-fair"
+  ],
+  "srcs": [
+   "https://osa.nus.edu.sg/event/inter-faculty-games-ifg/",
+   "https://osa.nus.edu.sg/event/inter-faculty-games-2024",
+   "https://temasek.nus.edu.sg/event/ihg/",
+   "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf",
+   "https://nussu.net/about"
+  ],
+  "facts": [
+   {
+    "text": "OSA lists the Students' Sports Club as organiser of the Inter-Faculty Games (IFG), with OSA as supporter.",
+    "source": "https://osa.nus.edu.sg/event/inter-faculty-games-ifg/"
+   },
+   {
+    "text": "An IFG organising committee recruited on NUSync for the 2025 edition.",
+    "source": "https://osa.nus.edu.sg/event/inter-faculty-games-ifg/"
+   },
+   {
+    "text": "A search summary reports the 2026 IFG runs over five weeks and 20 sports. Verify on the OSA page.",
+    "source": "https://osa.nus.edu.sg/event/inter-faculty-games-2024"
+   },
+   {
+    "text": "The Inter-Hall Games are run by the six halls, not by the club.",
+    "source": "https://temasek.nus.edu.sg/event/ihg/"
+   },
+   {
+    "text": "Regulation 9 makes Sports Club membership optional.",
+    "source": "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf"
+   }
+  ],
+  "flagship": [
+   {
+    "text": "Inter-Faculty Games (IFG)",
+    "source": "https://osa.nus.edu.sg/event/inter-faculty-games-ifg/"
+   }
+  ],
+  "links": [
+   {
+    "text": "OSA IFG page: https://osa.nus.edu.sg/event/inter-faculty-games-ifg/",
+    "source": "https://osa.nus.edu.sg/event/inter-faculty-games-ifg/"
+   }
+  ]
+ },
+ {
+  "hub": "clubs",
+  "kind": "constituent club",
+  "slug": "cultural-activities",
+  "name": "Cultural Activities Club",
+  "short": "CAC",
+  "serves": "all NUS students interested in arts and culture (membership is optional)",
+  "kw": [
+   "nus cultural activities club",
+   0
+  ],
+  "intro": "The Cultural Activities Club (CAC) is a NUSSU constituent club for arts and culture. It co-produces Supernova with NUSSU.",
+  "join": "Membership is optional. CAC and the Student Life Cell recruit for Supernova each year.",
+  "todo": [
+   "Confirm CAC's own Instagram handle",
+   "Current committee and contact email"
+  ],
+  "related": [
+   "sports",
+   "conservatory",
+   "community-service"
+  ],
+  "events": [
+   "work/supernova"
+  ],
+  "srcs": [
+   "https://nus.campuslabs.com/engage/organization/nus-students-cultural-activities-club",
+   "https://osa.nus.edu.sg/event/supernova-rising-star-2025/",
+   "https://osa.nus.edu.sg/event/supernova-rising-star-2026",
+   "https://osa.nus.edu.sg/stories/overdrive-2026",
+   "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf",
+   "https://nussu.net/about"
+  ],
+  "facts": [
+   {
+    "text": "OSA describes CAC as a non-faculty club under NUSSU dedicated to promoting arts and culture on campus.",
+    "source": "https://nus.campuslabs.com/engage/organization/nus-students-cultural-activities-club"
+   },
+   {
+    "text": "Supernova: Rising Star is co-produced by OSA, University Campus Infrastructure, NUSSU and CAC. The 2026 edition was held at Town Green, UTown.",
+    "source": "https://osa.nus.edu.sg/event/supernova-rising-star-2026"
+   },
+   {
+    "text": "CAC leads OVERDRIVE, one of 28 programmes in the NUS Arts Festival in the year OSA reported.",
+    "source": "https://osa.nus.edu.sg/stories/overdrive-2026"
+   }
+  ],
+  "flagship": [
+   {
+    "text": "Supernova: Rising Star (with NUSSU)",
+    "source": "https://osa.nus.edu.sg/event/supernova-rising-star-2026"
+   },
+   {
+    "text": "OVERDRIVE, part of the NUS Arts Festival",
+    "source": "https://osa.nus.edu.sg/stories/overdrive-2026"
+   }
+  ],
+  "links": [
+   {
+    "text": "Telegram: https://t.me/nuscac (from search results, verify)",
+    "source": "https://osa.nus.edu.sg/stories/overdrive-2026"
+   },
+   {
+    "text": "Instagram handles seen on CAC posts: @overdrive_nuscac (OVERDRIVE), @nussupernova (Supernova)",
+    "source": "https://osa.nus.edu.sg/stories/overdrive-2026"
+   }
+  ]
+ },
+ {
+  "hub": "clubs",
+  "kind": "constituent club",
+  "slug": "community-service",
+  "name": "Students' Community Service Club",
+  "short": "CSC",
+  "serves": "all NUS students who want to volunteer (membership is optional)",
+  "kw": [
+   "nus community service club",
+   30
+  ],
+  "intro": "The Students' Community Service Club (CSC) is the NUSSU constituent club for volunteering. It runs regular programmes and special projects with the community.",
+  "join": "Membership is optional. Volunteer programmes recruit each semester.",
+  "todo": [
+   "Which listed projects run today (the OSA story is undated in the search results)",
+   "Instagram and sign-up link"
+  ],
+  "related": [
+   "sports",
+   "cultural-activities",
+   "political-association"
+  ],
+  "events": [
+   "work/rag-flag"
+  ],
+  "srcs": [
+   "https://osa.nus.edu.sg/story/nus-students-community-service-club-brightens-lives-during-the-festive-season",
+   "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf",
+   "https://nussu.net/about"
+  ],
+  "facts": [
+   {
+    "text": "OSA reported 13 Regular Volunteering Programmes, two Special Projects and one Exploratory Programme in one festive period.",
+    "source": "https://osa.nus.edu.sg/story/nus-students-community-service-club-brightens-lives-during-the-festive-season"
+   },
+   {
+    "text": "Projects named by OSA include Havenue (with patients at HCA Hospice), Grant-A-Wish (a Christmas project for young community members), CSC Day, Paint-A-Home, We Are One (the first NUS project for migrant workers), Project T.H.E.S. and the L-derly Befrienders.",
+    "source": "https://osa.nus.edu.sg/story/nus-students-community-service-club-brightens-lives-during-the-festive-season"
+   },
+   {
+    "text": "OSA also describes CSC's annual Colours Awards for outstanding volunteers.",
+    "source": "https://osa.nus.edu.sg/story/nus-students-community-service-club-brightens-lives-during-the-festive-season"
+   }
+  ],
+  "flagship": [
+   {
+    "text": "Paint-A-Home",
+    "source": "https://osa.nus.edu.sg/story/nus-students-community-service-club-brightens-lives-during-the-festive-season"
+   },
+   {
+    "text": "Havenue and Grant-A-Wish (festive season)",
+    "source": "https://osa.nus.edu.sg/story/nus-students-community-service-club-brightens-lives-during-the-festive-season"
+   },
+   {
+    "text": "Colours Awards",
+    "source": "https://osa.nus.edu.sg/story/nus-students-community-service-club-brightens-lives-during-the-festive-season"
+   }
+  ],
+  "links": []
+ },
+ {
+  "hub": "clubs",
+  "kind": "constituent club",
+  "slug": "political-association",
+  "name": "Students' Political Association",
+  "short": "NUSPA",
+  "serves": "NUS undergraduates who are Singapore citizens (membership is optional)",
+  "kw": [
+   "nus political association",
+   10
+  ],
+  "intro": "The Students' Political Association (NUSPA) runs political events for NUS undergraduates. Under NUS rules it is the only constituent body that may speak on political matters.",
+  "join": "Open to NUS undergraduates who are Singapore citizens. Follow its Telegram channel for events and recruitment.",
+  "todo": [
+   "Current events and dates",
+   "Instagram",
+   "Whether the contact email is current"
+  ],
+  "related": [
+   "law",
+   "arts-and-social-sciences",
+   "community-service"
+  ],
+  "events": [
+   "work/student-life-fair"
+  ],
+  "srcs": [
+   "https://nus.campuslabs.com/engage/organization/nuspa",
+   "https://theridge.sg/?p=1575",
+   "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf",
+   "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Statute05.pdf"
+  ],
+  "facts": [
+   {
+    "text": "NUSPA describes itself as a non-partisan group founded in 1976.",
+    "source": "https://nus.campuslabs.com/engage/organization/nuspa"
+   },
+   {
+    "text": "Recurring events named in its materials include the Kent Ridge Ministerial Forum, the ASEAN Forum, the Top Guns Forum, the Chancellor's Challenge Shield and a debate series.",
+    "source": "https://nus.campuslabs.com/engage/organization/nuspa"
+   },
+   {
+    "text": "It publishes The Convergence, and runs ReadNUS with NUS Libraries.",
+    "source": "https://nus.campuslabs.com/engage/organization/nuspa"
+   },
+   {
+    "text": "Membership is confined to Union members who are Singapore citizens.",
+    "source": "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf"
+   },
+   {
+    "text": "Statute 5 allows only NUSPA to make pronouncements on matters of a political nature.",
+    "source": "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Statute05.pdf"
+   }
+  ],
+  "flagship": [
+   {
+    "text": "Kent Ridge Ministerial Forum",
+    "source": "https://nus.campuslabs.com/engage/organization/nuspa"
+   },
+   {
+    "text": "Top Guns Forum",
+    "source": "https://theridge.sg/?p=1575"
+   }
+  ],
+  "links": [
+   {
+    "text": "Contact email (as listed on NUSync): nuspa.president@u.nus.edu",
+    "source": "https://nus.campuslabs.com/engage/organization/nuspa"
+   },
+   {
+    "text": "Telegram: https://t.me/nuspasg",
+    "source": "https://t.me/s/nuspasg"
+   }
+  ]
+ },
+ {
+  "hub": "halls",
+  "kind": "hall of residence",
+  "slug": "eusoff",
+  "name": "Eusoff Hall",
+  "short": "EH",
+  "serves": "residents of Eusoff Hall",
+  "kw": [
+   "eusoff hall",
+   5400
+  ],
+  "intro": "Eusoff Hall (EH) is one of the six NUS halls of residence and a NUSSU associate body.",
+  "join": "Apply through the NUS hostel application run by OSA. See the Hostels guide.",
+  "todo": [
+   "Location on campus and facilities",
+   "Signature events and orientation camp name",
+   "Room rates (OSA rates page)"
+  ],
+  "related": [
+   "kent-ridge",
+   "king-edward-vii",
+   "raffles"
+  ],
+  "events": [
+   "work/rag-flag"
+  ],
+  "srcs": [
+   "https://osa.nus.edu.sg/accommodation/hostel-options/",
+   "https://eusoff.nus.edu.sg/",
+   "https://nus.edu.sg/osa/eusoffhall",
+   "https://nussu.net/about"
+  ],
+  "facts": [
+   {
+    "text": "EH describes itself as a progressive residence offering inclusive, stimulating and purposeful living-cum-learning programmes, with intentional engagement in co-curricular activities.",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   },
+   {
+    "text": "Like the other halls, it has a compulsory meal plan, optional academic programmes, single and double rooms, common toilets and air-con or non air-con rooms.",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   },
+   {
+    "text": "Eusoff Hall has an IHG co-convening committee.",
+    "source": "https://eusoff.nus.edu.sg/"
+   }
+  ],
+  "flagship": [
+   {
+    "text": "Inter-Hall Games",
+    "source": "https://eusoff.nus.edu.sg/"
+   }
+  ],
+  "links": [
+   {
+    "text": "OSA hall page: https://nus.edu.sg/osa/eusoffhall",
+    "source": "https://nus.edu.sg/osa/eusoffhall"
+   },
+   {
+    "text": "Hall website: https://eusoff.nus.edu.sg/",
+    "source": "https://eusoff.nus.edu.sg/"
+   },
+   {
+    "text": "Instagram: https://www.instagram.com/eusoff_hall/",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   },
+   {
+    "text": "Facebook: https://www.facebook.com/EusoffHall",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   },
+   {
+    "text": "Virtual tour: https://www.nus.edu.sg/oam/virtual-tour/eusoff-hall/",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   }
+  ]
+ },
+ {
+  "hub": "halls",
+  "kind": "hall of residence",
+  "slug": "kent-ridge",
+  "name": "Kent Ridge Hall",
+  "short": "KRH",
+  "serves": "residents of Kent Ridge Hall",
+  "kw": [
+   "nus kent ridge hall",
+   5400
+  ],
+  "intro": "Kent Ridge Hall (KRH) is one of the six NUS halls of residence and a NUSSU associate body.",
+  "join": "Apply through the NUS hostel application run by OSA.",
+  "todo": [
+   "Location and facilities",
+   "Signature events",
+   "Check that 'Kent Ridge Hall' searches mean the NUS hall and not the area (the term 'kent ridge' alone is 18,100)"
+  ],
+  "related": [
+   "eusoff",
+   "sheares",
+   "temasek"
+  ],
+  "events": [
+   "work/rag-flag"
+  ],
+  "srcs": [
+   "https://osa.nus.edu.sg/accommodation/hostel-options/",
+   "https://www.nus.edu.sg/osa/kentridgehall/home",
+   "https://nussu.net/about"
+  ],
+  "facts": [
+   {
+    "text": "KRH strives to give a first-class, well-rounded university living experience, with opportunities in performing arts, sports and committees.",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   },
+   {
+    "text": "The hall shares the standard hall features: compulsory meal plan, optional academic programmes, single and double rooms.",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   }
+  ],
+  "flagship": [],
+  "links": [
+   {
+    "text": "OSA hall page: https://www.nus.edu.sg/osa/kentridgehall/home",
+    "source": "https://www.nus.edu.sg/osa/kentridgehall/home"
+   },
+   {
+    "text": "Instagram: https://www.instagram.com/kr_nus/",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   },
+   {
+    "text": "Facebook: https://www.facebook.com/KentRidgeHall/",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   },
+   {
+    "text": "Virtual tour: https://www.nus.edu.sg/oam/virtual-tour/kent-ridge-hall/",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   }
+  ]
+ },
+ {
+  "hub": "halls",
+  "kind": "hall of residence",
+  "slug": "king-edward-vii",
+  "name": "King Edward VII Hall",
+  "short": "KEVII",
+  "serves": "residents of King Edward VII Hall",
+  "kw": [
+   "king edward vii hall",
+   2900
+  ],
+  "intro": "King Edward VII Hall (KEVII) is one of the six NUS halls of residence and a NUSSU associate body.",
+  "join": "Apply through the NUS hostel application run by OSA.",
+  "todo": [
+   "Hall website and socials",
+   "Location and facilities",
+   "Signature events",
+   "IHG convening history"
+  ],
+  "related": [
+   "eusoff",
+   "temasek",
+   "raffles"
+  ],
+  "events": [
+   "work/rag-flag"
+  ],
+  "srcs": [
+   "https://osa.nus.edu.sg/accommodation/hostel-options/",
+   "https://nussu.net/about"
+  ],
+  "facts": [
+   {
+    "text": "OSA describes a century-old tradition and a strong commitment to individual effectiveness within a living-learning community.",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   },
+   {
+    "text": "Out-of-classroom activities named by OSA: theatre arts, culture, music, sports, photo-journalism, community engagement and leadership.",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   }
+  ],
+  "flagship": [],
+  "links": []
+ },
+ {
+  "hub": "halls",
+  "kind": "hall of residence",
+  "slug": "raffles",
+  "name": "Raffles Hall",
+  "short": "RH",
+  "serves": "residents of Raffles Hall",
+  "kw": [
+   "nus raffles hall",
+   1900
+  ],
+  "intro": "Raffles Hall (RH) is one of the six NUS halls of residence and a NUSSU associate body.",
+  "join": "Apply through the NUS hostel application run by OSA.",
+  "todo": [
+   "Hall website and socials",
+   "Signature events",
+   "Facilities"
+  ],
+  "related": [
+   "eusoff",
+   "sheares",
+   "king-edward-vii"
+  ],
+  "events": [
+   "work/rag-flag"
+  ],
+  "srcs": [
+   "https://osa.nus.edu.sg/accommodation/hostel-options/",
+   "https://nussu.net/about"
+  ],
+  "facts": [
+   {
+    "text": "OSA says Raffles Hall was established in 1958, with strong alumni relations and a traditional culture of excellence.",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   },
+   {
+    "text": "OSA describes it as the largest and most centrally located hall on the Kent Ridge campus.",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   }
+  ],
+  "flagship": [],
+  "links": []
+ },
+ {
+  "hub": "halls",
+  "kind": "hall of residence",
+  "slug": "sheares",
+  "name": "Sheares Hall",
+  "short": "SH",
+  "serves": "residents of Sheares Hall",
+  "kw": [
+   "sheares hall",
+   5400
+  ],
+  "intro": "Sheares Hall (SH) is one of the six NUS halls of residence and a NUSSU associate body.",
+  "join": "Apply through the NUS hostel application run by OSA.",
+  "todo": [
+   "Hall website and socials",
+   "Signature events",
+   "Facilities"
+  ],
+  "related": [
+   "kent-ridge",
+   "raffles",
+   "temasek"
+  ],
+  "events": [
+   "work/rag-flag"
+  ],
+  "srcs": [
+   "https://osa.nus.edu.sg/accommodation/hostel-options/",
+   "https://nussu.net/about"
+  ],
+  "facts": [
+   {
+    "text": "OSA says Sheares Hall was founded in 1952 and has an alumni network that set up the first hall-based bursary at NUS.",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   },
+   {
+    "text": "Residents take part in cultural, sports, committee and community activities.",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   }
+  ],
+  "flagship": [],
+  "links": []
+ },
+ {
+  "hub": "halls",
+  "kind": "hall of residence",
+  "slug": "temasek",
+  "name": "Temasek Hall",
+  "short": "TH",
+  "serves": "residents of Temasek Hall",
+  "kw": [
+   "nus temasek hall",
+   140
+  ],
+  "intro": "Temasek Hall (TH) is one of the six NUS halls of residence and a NUSSU associate body.",
+  "join": "Apply through the NUS hostel application run by OSA.",
+  "todo": [
+   "Socials",
+   "Facilities"
+  ],
+  "related": [
+   "kent-ridge",
+   "sheares",
+   "king-edward-vii"
+  ],
+  "events": [
+   "work/rag-flag"
+  ],
+  "srcs": [
+   "https://osa.nus.edu.sg/accommodation/hostel-options/",
+   "https://osa.nus.edu.sg/freshman-orientation-programme/",
+   "https://temasek.nus.edu.sg/event/ihg/",
+   "https://temasek.nus.edu.sg/",
+   "https://nussu.net/about"
+  ],
+  "facts": [
+   {
+    "text": "OSA says Temasek Hall prides itself on sports excellence, including its results in the Inter-Hall Games, and calls itself a Hall of Opportunities across sports, performing arts, leadership and committees.",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   },
+   {
+    "text": "The 2026 Temasek Hall Orientation Camp ran from 2 to 5 August, a three-day camp for freshmen.",
+    "source": "https://osa.nus.edu.sg/freshman-orientation-programme/"
+   },
+   {
+    "text": "The hall's website has an IHG event page.",
+    "source": "https://temasek.nus.edu.sg/event/ihg/"
+   }
+  ],
+  "flagship": [
+   {
+    "text": "Temasek Hall Orientation Camp",
+    "source": "https://osa.nus.edu.sg/freshman-orientation-programme/"
+   },
+   {
+    "text": "Inter-Hall Games",
+    "source": "https://temasek.nus.edu.sg/event/ihg/"
+   }
+  ],
+  "links": [
+   {
+    "text": "Hall website: https://temasek.nus.edu.sg/",
+    "source": "https://temasek.nus.edu.sg/"
+   }
+  ]
+ },
+ {
+  "hub": "colleges",
+  "kind": "residential college",
+  "slug": "capt",
+  "name": "College of Alice & Peter Tan",
+  "short": "CAPT",
+  "serves": "residents of the College of Alice & Peter Tan",
+  "kw": [
+   "college of alice and peter tan",
+   0
+  ],
+  "intro": "The College of Alice & Peter Tan (CAPT) is a NUS residential college and a NUSSU associate body.",
+  "join": "Apply through the Joint Residential College Admission (JRCA) portal run by OSA; check the current window.",
+  "todo": [
+   "Official college website and socials",
+   "Preferred short name (CAPT is used on the OSA page)",
+   "Signature events"
+  ],
+  "related": [
+   "rc4",
+   "tembusu",
+   "rvrc"
+  ],
+  "events": [
+   "work/rag-flag"
+  ],
+  "srcs": [
+   "https://osa.nus.edu.sg/accommodation/hostel-options/",
+   "https://nussu.net/about"
+  ],
+  "facts": [
+   {
+    "text": "OSA says members live, learn and grow together through classroom activities and field visits with Fellows.",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   },
+   {
+    "text": "The college stresses that active citizenship in an educational institution is about being equipped to take part in society.",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   },
+   {
+    "text": "Residential colleges have a compulsory meal plan and a compulsory academic programme (not required for exchange students).",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   }
+  ],
+  "flagship": [],
+  "links": []
+ },
+ {
+  "hub": "colleges",
+  "kind": "residential college",
+  "slug": "rc4",
+  "name": "Residential College 4",
+  "short": "RC4",
+  "serves": "residents of Residential College 4",
+  "kw": [
+   "nus rc4",
+   140
+  ],
+  "intro": "Residential College 4 (RC4) is a NUS residential college and a NUSSU associate body.",
+  "join": "Apply through the JRCA portal run by OSA.",
+  "todo": [
+   "Official website and socials",
+   "Signature events"
+  ],
+  "related": [
+   "capt",
+   "tembusu",
+   "rvrc"
+  ],
+  "events": [
+   "work/rag-flag"
+  ],
+  "srcs": [
+   "https://osa.nus.edu.sg/accommodation/hostel-options/",
+   "https://nussu.net/about"
+  ],
+  "facts": [
+   {
+    "text": "OSA calls RC4 a safe space where students explore, lead and create their own paths, from arts and sports to startups and community projects.",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   },
+   {
+    "text": "RC4 focuses on systems thinking, to help students understand complex challenges.",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   }
+  ],
+  "flagship": [],
+  "links": []
+ },
+ {
+  "hub": "colleges",
+  "kind": "residential college",
+  "slug": "tembusu",
+  "name": "Tembusu College",
+  "short": "Tembusu",
+  "serves": "residents of Tembusu College",
+  "kw": [
+   "nus tembusu",
+   140
+  ],
+  "intro": "Tembusu College is a NUS residential college and a NUSSU associate body.",
+  "join": "Apply through the JRCA portal run by OSA.",
+  "todo": [
+   "Socials",
+   "Interest group list"
+  ],
+  "related": [
+   "capt",
+   "rc4",
+   "rvrc"
+  ],
+  "events": [
+   "work/rag-flag"
+  ],
+  "srcs": [
+   "https://osa.nus.edu.sg/accommodation/hostel-options/",
+   "https://tembusu.nus.edu.sg/?p=76",
+   "https://osa.nus.edu.sg/freshman-orientation-programme/",
+   "https://nussu.net/about"
+  ],
+  "facts": [
+   {
+    "text": "OSA describes a 21-storey college with a friendly culture, where learning runs through daily life.",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   },
+   {
+    "text": "Student leadership sits with the College Students' Committee, which manages interest groups and events such as Halloween, Arts Week, tShop and Tembusu House Games.",
+    "source": "https://tembusu.nus.edu.sg/?p=76"
+   },
+   {
+    "text": "Tembusu Welcome Week ran from 30 July to 2 August in the 2026 orientation programme.",
+    "source": "https://osa.nus.edu.sg/freshman-orientation-programme/"
+   }
+  ],
+  "flagship": [
+   {
+    "text": "Tembusu Welcome Week",
+    "source": "https://osa.nus.edu.sg/freshman-orientation-programme/"
+   },
+   {
+    "text": "Tembusu House Games",
+    "source": "https://tembusu.nus.edu.sg/?p=76"
+   }
+  ],
+  "links": [
+   {
+    "text": "College website: https://tembusu.nus.edu.sg/",
+    "source": "https://tembusu.nus.edu.sg/?p=76"
+   }
+  ]
+ },
+ {
+  "hub": "colleges",
+  "kind": "residential college",
+  "slug": "rvrc",
+  "name": "Ridge View Residential College",
+  "short": "RVRC",
+  "serves": "residents of Ridge View Residential College",
+  "kw": [
+   "nus rvrc",
+   110
+  ],
+  "intro": "Ridge View Residential College (RVRC) is a NUS residential college and a NUSSU associate body.",
+  "join": "Apply through the JRCA portal run by OSA, including the RVRC programme appeal route if you miss the window.",
+  "todo": [
+   "Official website and socials",
+   "Signature events"
+  ],
+  "related": [
+   "capt",
+   "rc4",
+   "tembusu"
+  ],
+  "events": [
+   "work/rag-flag"
+  ],
+  "srcs": [
+   "https://osa.nus.edu.sg/accommodation/hostel-options/",
+   "https://nussu.net/about"
+  ],
+  "facts": [
+   {
+    "text": "OSA describes it as a residential college in nature, with interconnected buildings in lush grounds that make a close-knit kampong community.",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   },
+   {
+    "text": "RVRC is the only residential college with both single and double rooms, according to OSA.",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   }
+  ],
+  "flagship": [],
+  "links": []
+ },
+ {
+  "hub": "committees",
+  "kind": "NUSSU committee",
+  "slug": "student-welfare",
+  "name": "NUSSU Student Welfare",
+  "short": "Welfare Cell",
+  "serves": "all full-time NUS undergraduates",
+  "kw": [
+   "nussu welfare",
+   10
+  ],
+  "intro": "NUSSU Student Welfare is the committee behind the free packs, workshops and funds that NUSSU gives to students. It sits under the Welfare Cell and is led by the Student Welfare Secretary.",
+  "join": "Follow @nussuwelfare for events and recruitment. TODO: confirm committee recruitment window.",
+  "todo": [
+   "Recruitment dates and roles",
+   "2026/27 pack dates"
+  ],
+  "related": [
+   "student-life",
+   "bizcom",
+   "the-ridge"
+  ],
+  "events": [
+   "work/exam-welfare-pack",
+   "work/freshman-welfare-gift"
+  ],
+  "srcs": [
+   "https://nussu.net/about",
+   "https://nussu.net/work/exam-welfare-pack",
+   "https://nussu.net/work/freshman-welfare-gift",
+   "https://nussu.net/yih-reopening"
+  ],
+  "facts": [
+   {
+    "text": "The President's message names NUSSU Welfare Projects, a subcommittee under the Welfare Cell, which plans activities for physical, mental and social wellbeing, from treasure hunts to midterm welfare and wellness workshops.",
+    "source": "https://nussu.net/about"
+   },
+   {
+    "text": "The Exam Welfare Pack goes to the 10 major faculties for onward distribution, with food, cosmetics and e-vouchers in the edition described.",
+    "source": "https://nussu.net/work/exam-welfare-pack"
+   },
+   {
+    "text": "The Freshman Welfare Gift is a free T-shirt, claimed with an NUS admin card.",
+    "source": "https://nussu.net/work/freshman-welfare-gift"
+   },
+   {
+    "text": "At the YIH reopening, Welfare Cell members ran a booth about ongoing initiatives, with a trivia game.",
+    "source": "https://nussu.net/yih-reopening"
+   }
+  ],
+  "flagship": [
+   {
+    "text": "Exam Welfare Pack",
+    "source": "https://nussu.net/work/exam-welfare-pack"
+   },
+   {
+    "text": "Freshman Welfare Gift",
+    "source": "https://nussu.net/work/freshman-welfare-gift"
+   }
+  ],
+  "links": [
+   {
+    "text": "Instagram: https://www.instagram.com/nussuwelfare/",
+    "source": "https://nussu.net/about"
+   },
+   {
+    "text": "Student Welfare Secretary: nussu.studentwelfaresec@u.nus.edu",
+    "source": "https://nussu.net/about"
+   }
+  ]
+ },
+ {
+  "hub": "committees",
+  "kind": "NUSSU committee",
+  "slug": "student-life",
+  "name": "NUSSU Student Life",
+  "short": "Student Life Cell",
+  "serves": "freshmen and undergraduates across NUS",
+  "kw": [
+   "nus student life",
+   40
+  ],
+  "intro": "NUSSU Student Life is the committee behind the biggest events of the NUS year. It sits under the Student Life Cell and is led by the Student Life Secretary.",
+  "join": "Recruitment for Union Camp and Supernova runs each year. For the 47th term it opened through a form linked on the About page. TODO: link the 48th term form when published.",
+  "todo": [
+   "48th term recruitment dates",
+   "Committee sizes"
+  ],
+  "related": [
+   "student-welfare",
+   "bizcom",
+   "the-ridge"
+  ],
+  "events": [
+   "work/union-camp",
+   "work/supernova",
+   "work/student-life-fair",
+   "work/rag-flag"
+  ],
+  "srcs": [
+   "https://nussu.net/about",
+   "https://osa.nus.edu.sg/naa/naa-recipients/",
+   "https://nussu.net/yih-reopening",
+   "https://nussu.net/work/union-camp"
+  ],
+  "facts": [
+   {
+    "text": "The President's message says the Student Life Cell recruits for Union Camp and Supernova, 'some of the largest interfaculty events in NUS'.",
+    "source": "https://nussu.net/about"
+   },
+   {
+    "text": "NUSSU runs RAG & Flag, the Student Life Fair and the Open House Student Village. OSA's achievement awards list separate NUSSU committees for the freshmen orientation camp, RAG & Flag, the Student Life Fair and Supernova.",
+    "source": "https://osa.nus.edu.sg/naa/naa-recipients/"
+   },
+   {
+    "text": "At the YIH reopening, Student Life Cell members ran a booth to hear what students want from future events.",
+    "source": "https://nussu.net/yih-reopening"
+   }
+  ],
+  "flagship": [
+   {
+    "text": "Union Camp",
+    "source": "https://nussu.net/work/union-camp"
+   },
+   {
+    "text": "Supernova: Rising Star",
+    "source": "https://nussu.net/work/supernova"
+   },
+   {
+    "text": "Student Life Fair",
+    "source": "https://nussu.net/work/student-life-fair"
+   },
+   {
+    "text": "RAG & Flag",
+    "source": "https://osa.nus.edu.sg/event/nussu-rag-and-flag/"
+   }
+  ],
+  "links": [
+   {
+    "text": "Instagram: https://www.instagram.com/nusstudentlife/",
+    "source": "https://nussu.net/about"
+   },
+   {
+    "text": "Student Life Secretary: studentlifesec@u.nus.edu",
+    "source": "https://nussu.net/about"
+   }
+  ]
+ },
+ {
+  "hub": "committees",
+  "kind": "NUSSU committee",
+  "slug": "bizcom",
+  "name": "NUSSU Business Committee",
+  "short": "BizCom",
+  "serves": "NUS undergraduates who want sponsor perks and giveaways",
+  "kw": [
+   "nus bizcom",
+   10
+  ],
+  "intro": "The NUSSU Business Committee, BizCom, works with sponsors to bring freebies and perks to NUS students. It sits under the External Cell.",
+  "join": "Follow @nussubizcom for giveaways. TODO: confirm recruitment dates.",
+  "todo": [
+   "Current sponsors and how a business can partner (rate card: do not invent)",
+   "Recruitment window",
+   "Confirm there is no confusion with other NUS BizCom-style bodies"
+  ],
+  "related": [
+   "student-welfare",
+   "student-life",
+   "the-ridge"
+  ],
+  "events": [],
+  "srcs": [
+   "https://nussu.net/about"
+  ],
+  "facts": [
+   {
+    "text": "The President's message says BizCom engages sponsors to provide freebies and hosts online giveaways.",
+    "source": "https://nussu.net/about"
+   },
+   {
+    "text": "The External Cell is led by the Vice-President (External).",
+    "source": "https://nussu.net/about"
+   }
+  ],
+  "flagship": [],
+  "links": [
+   {
+    "text": "Instagram: https://www.instagram.com/nussubizcom/",
+    "source": "https://nussu.net/about"
+   },
+   {
+    "text": "Vice-President (External): vicepresident.ext@u.nus.edu",
+    "source": "https://nussu.net/about"
+   }
+  ]
+ },
+ {
+  "hub": "committees",
+  "kind": "NUSSU committee",
+  "slug": "the-ridge",
+  "name": "NUSSU The Ridge",
+  "short": "The Ridge",
+  "serves": "NUS students who read and write about student life",
+  "kw": [
+   "the ridge nus",
+   880
+  ],
+  "intro": "The Ridge is the student publication under NUSSU. It describes itself as NUS's largest student-led publication, and in AY23/24 it became a student life magazine.",
+  "join": "Follow @nussutheridge for writer, editor and designer recruitment. TODO: confirm roles and dates.",
+  "todo": [
+   "Current editorial team and issue (the search found nothing newer than AY23/24)",
+   "Whether theridge.sg is still active"
+  ],
+  "related": [
+   "student-life",
+   "student-welfare",
+   "vpc"
+  ],
+  "events": [],
+  "srcs": [
+   "https://theridge.sg/2022/02/06/behind-the-pages-a-look-into-our-student-publications/",
+   "https://theridge.sg/?p=45383",
+   "https://issuu.com/nussutheridge",
+   "https://nussu.net/about"
+  ],
+  "facts": [
+   {
+    "text": "The Ridge says it was started by NUSSU's Publications Secretary as a newspaper-style outlet and later became a magazine.",
+    "source": "https://theridge.sg/2022/02/06/behind-the-pages-a-look-into-our-student-publications/"
+   },
+   {
+    "text": "It rebranded in AY23/24 as a student life magazine, with the first issue produced with NUSSU support.",
+    "source": "https://theridge.sg/?p=45383"
+   },
+   {
+    "text": "The Ridge acknowledges that it relies on NUSSU financially to print copies for campus distribution.",
+    "source": "https://theridge.sg/2022/02/06/behind-the-pages-a-look-into-our-student-publications/"
+   },
+   {
+    "text": "Past issues are on Issuu.",
+    "source": "https://issuu.com/nussutheridge"
+   }
+  ],
+  "flagship": [
+   {
+    "text": "Annual magazine issue",
+    "source": "https://theridge.sg/?p=45383"
+   }
+  ],
+  "links": [
+   {
+    "text": "Website: https://theridge.sg/",
+    "source": "https://theridge.sg/2022/02/06/behind-the-pages-a-look-into-our-student-publications/"
+   },
+   {
+    "text": "Instagram: https://www.instagram.com/nussutheridge/",
+    "source": "https://nussu.net/about"
+   },
+   {
+    "text": "Issuu: https://issuu.com/nussutheridge",
+    "source": "https://issuu.com/nussutheridge"
+   }
+  ]
+ },
+ {
+  "hub": "committees",
+  "kind": "NUSSU committee",
+  "slug": "vpc",
+  "name": "NUSSU Videography & Photography Committee",
+  "short": "VPC",
+  "serves": "NUSSU and its events (TODO: confirm with NUSSU)",
+  "kw": [
+   "nussu vpc",
+   0
+  ],
+  "intro": "The Videography & Photography Committee (VPC) is one of the five committees listed on NUSSU's About page, next to Student Welfare, Student Life, BizCom and The Ridge. The page gives its name and an Instagram link and nothing more yet.",
+  "join": "Follow @nussuvpc. TODO: confirm recruitment.",
+  "todo": [
+   "Everything beyond the name: the search found no description, events or contacts. Ask NUSSU for a two-line description, what it covers, and how to join. Hold this page until then."
+  ],
+  "related": [
+   "the-ridge",
+   "student-life",
+   "student-welfare"
+  ],
+  "events": [],
+  "srcs": [
+   "https://nussu.net/about"
+  ],
+  "facts": [
+   {
+    "text": "NUSSU's About page lists the committee and links to its Instagram account.",
+    "source": "https://nussu.net/about"
+   }
+  ],
+  "flagship": [],
+  "links": [
+   {
+    "text": "Instagram: https://www.instagram.com/nussuvpc/",
+    "source": "https://nussu.net/about"
+   }
+  ]
+ }
+]
