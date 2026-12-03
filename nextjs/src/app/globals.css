@@ -12,7 +12,7 @@
   font-feature-settings: var(--framer-font-open-type-features, normal);
   font-variation-settings: var(--framer-font-variation-axes, normal);
   letter-spacing: var(--framer-letter-spacing);
-  line-height: var(--framer-line-height);
+  line-height: var(--framer-line-height, 1.2em);
   text-align: var(--framer-text-alignment, start);
   color: var(--framer-text-color);
   text-decoration: var(--framer-text-decoration, none);

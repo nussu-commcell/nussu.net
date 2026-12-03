@@ -217,11 +217,8 @@
 
 /* Numbers */
 .numRoot { --num-color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; height: min-content; width: min-content; position: relative; cursor: pointer; }
-.numRoot:hover { --num-color: var(--token-2e55662e-d6bf-4329-b432-3c735e37723b, #111); }
-.numText { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; height: min-content; overflow: hidden; position: relative; width: min-content; z-index: 1; transition: gap 0.3s ease; }
-.numRoot:hover .numText { gap: 0; }
+.numText { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; height: min-content; overflow: hidden; position: relative; width: min-content; z-index: 1; }
 .numAmount { flex: none; height: auto; position: relative; white-space: pre; width: auto; }
-.numAmount p { transition: color 0.3s ease; }
 .numLabel { flex: none; height: 72px; max-width: 87.5px; position: relative; white-space: pre-wrap; width: 126px; word-break: break-word; }
 
 /* Words, vision and mission */

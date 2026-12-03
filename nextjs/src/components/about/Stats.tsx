@@ -1,3 +1,7 @@
+"use client";
+
+import { motion } from "motion/react";
+import { useState } from "react";
 import type { CSSProperties } from "react";
 import { Appear } from "./Appear";
 import { MISSION, STATS, VISION, WORDS } from "./data";
@@ -9,10 +13,22 @@ const center = { "--framer-text-alignment": "center" } as CSSProperties;
 
 /** One number tile ("Numbers" component): hovering turns the number dark and closes the gap to its label. */
 function Stat({ amount, label }: { amount: string; label: string }) {
+  const [hover, setHover] = useState(false);
   return (
     <div className={s.numberBox}>
-      <div className={s.numRoot}>
-        <div className={s.numText}>
+      <div
+        className={s.numRoot}
+        style={{ "--num-color": hover ? "var(--token-2e55662e-d6bf-4329-b432-3c735e37723b, #111)" : undefined } as CSSProperties}
+        onMouseEnter={() => setHover(true)}
+        onMouseLeave={() => setHover(false)}
+      >
+        {/* Framer: colour swaps instantly, the gap to the label moves with the component's spring (500 / 60) */}
+        <motion.div
+          className={s.numText}
+          initial={false}
+          animate={{ gap: hover ? 0 : 16 }}
+          transition={{ type: "spring", stiffness: 500, damping: 60, mass: 1 }}
+        >
           <div className={s.numAmount}>
             <p className="p-19go1jj" style={{ ...center, "--framer-text-color": "var(--num-color)" } as CSSProperties}>
               {amount}
@@ -23,7 +39,7 @@ function Stat({ amount, label }: { amount: string; label: string }) {
               {label}
             </p>
           </div>
-        </div>
+        </motion.div>
       </div>
     </div>
   );
