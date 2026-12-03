@@ -30,6 +30,12 @@ Business School students are members automatically. Ask the club how to join a c
 
 Browse every group on [NUSync's club sign-up page](https://nusync.nus.edu.sg/club_signup), or meet clubs at the [Student Life Fair](/work/student-life-fair).
 
+## Recent activity
+
+From NUSSU's weekly emails, 2024 to 2026 (the date is the email's issue date).
+
+- Bizad Charity Run 2027 is set for 16 January 2027, with early bird sign-ups until 9 October 2026. This confirms the club as the run's organiser. (emails of 14 Sep 2026)
+
 ## Contact
 
 - TODO: add official links and contact once confirmed by the body.
@@ -55,10 +61,11 @@ Back to the [Clubs hub](/clubs) and the [About page](/about).
 - https://osa.nus.edu.sg/freshman-orientation-programme/
 - https://nussu.net/about
 - https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf
+- Broadcast 14 Sep 2026: https://nussuwebsite-broadcast.netlify.app/140926
 
 ## Open items
 
 1. Confirm the club is the organiser of NUS Business Camp and the Pre-RAG Camp
 2. Instagram and Telegram
-3. Bizad Charity Run dates and charity beneficiary
+3. Bizad Charity Run beneficiary (the 2027 run is 16 January 2027 per the 14 Sep 2026 email)
 4. Other flagship events

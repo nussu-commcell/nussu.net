@@ -284,3 +284,43 @@ Extra open questions:
 18. Oversight: which Executive Committee role leads The Ridge and the VPC.
 19. Whether the NUS Business Camp, Pre-RAG Camp and the School of Computing Freshmen Finale Camp are run by the constituent clubs.
 20. Whether theridge.sg is still active (nothing newer than AY23/24 found).
+
+## 11. Facts from the weekly emails (added 3 Dec 2026)
+
+Full record: `nussu-activity.md` (every line cites the issue date) and `broadcasts.json`. Source for each line below is the issue date, as
+`https://nussuwebsite-broadcast.netlify.app/<DDMMYY>`.
+
+Open questions now answered or narrowed:
+
+- Q4 Union Camp: 2024 Camp Elementa ran 12 to 15 Jul 2024 (17 Jun 2024 issue); 2025 Camp Fortuna ran 11 to 13 Jul 2025, 3D2N (21 May 2025). 2026 dates are
+  still not published (8 Jun 2026 issue has sign-ups only). Instagram @nusunioncamp.
+- Q5 Exam Welfare Pack: an "EWP event" with BizCom exam promo codes ran in Nov 2024 (19 Nov 2024); BizCom ran exam welfare perks in Apr and May 2025
+  (7 May 2025). The Freshman Welfare Gift is not mentioned in any email. Still open for 2026/27 dates.
+- Q8 Elections: partly. 46th Exco recruited in phases Oct to Nov 2024 (7 Oct 2024); 48th Exco recruitment closed 1 Nov 2026 (26 Oct 2026); an information
+  session on 12 Aug 2026 covered election processes (10 Aug 2026). No calendar.
+- Q11 Career Fest, Arts Fest, Global Fest: Career Fest is an NUS event (17 Aug 2026 issue, 23 Sep 2026, 200+ employers). The NUS Arts Festival is run by the NUS
+  Centre for the Arts, and OVERDRIVE is a Cultural Activities Club programme in it (9 Mar 2026). "Global Cultural Festival" is a NUSSU ISR event (19 Mar 2025,
+  26 Mar 2026). There is no Global Fest.
+- Q12 Student Life Fair: 2025 dates still not in the emails. 2026: 12 to 13 Aug, Town Plaza and Stephen Riady Centre, 10am to 6pm, 160+ groups (6 Aug 2026).
+- Q13 Funds: the NUSSU Students' Fund (Bursary Awards and Book Grants, up to $1,000) opened Jan 2024 (29 Jan 2024). Other funds not in the emails.
+- Q16 Sub-committees: the Community Service Club's full project list is in `nussu-activity.md`. Not found for other clubs.
+- Q17 Handles: organisation-level handles are in `nussu-activity.md` section 7.
+- Q18 Oversight: partly. In the 46th term BizCom sat in the Relations Cell, renamed External Cell by 2025 (4 Nov 2024, 10 Nov 2025). Who oversees The Ridge and the
+  VPC is still not stated.
+- Q19 Camps run by clubs: Computing Club Freshmen Social Camp and Orientation Week (2026), Medicine & Nursing Club's Camp MedNurse, Science Club's NUS Science Camp, CDE O'Week,
+  FASS Club's Arts RAG Exposure Camp, Sports Club's NUS Sports Camp (12 to 15 Jul 2025). Business Club camp not found.
+- Q20 theridge.sg: The Ridge is still sending email in 2026 (Fall Issue 25 May 2026; recruitment 17 Aug 2026; workshops Oct 2026).
+
+New facts about structure (NUSSU body list beyond the five committees on the About page):
+- Cells in the 46th Exco recruitment: Presidential, Student Life, Welfare, Communications, Internal, Secretariat and Relations (4 Nov 2024).
+- Other bodies sending items: International Students' Relations (ISR), commIT (Committee for Information Technology), ARCEU, NUSSU Venture Enterprise (NVE), Special
+  Projects, Global Relations Unit, Student Support Services. The About page lists none of these.
+- NUSSU Student Associates, branded the NUSSU Tourist Taskforce, hired in Jan, Jun and Jul 2025 (20 Jan 2025).
+- Union Walkabout, 10 Apr 2025 (7 Apr 2025). First External Flag Carnival at 111 Somerset, 3 to 4 Jul 2026 (29 Jun 2026).
+- NUS' first Halloween event, HallowNUS, 30 Oct 2026 (26 Oct 2026).
+
+New open questions:
+
+21. Are ISR, commIT, ARCEU, NVE, Special Projects and the Global Relations Unit committees under the About page's list, or units of a cell? How should the site name them?
+22. Was the Tourist Taskforce a paid role? The emails do not say.
+23. Which cell (Relations in the 46th, External in the 47th) is BizCom's parent today?

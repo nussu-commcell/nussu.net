@@ -27,6 +27,12 @@ FASS students are members automatically. To get updates and event news, follow t
 
 Browse every group on [NUSync's club sign-up page](https://nusync.nus.edu.sg/club_signup), or meet clubs at the [Student Life Fair](/work/student-life-fair).
 
+## Recent activity
+
+From NUSSU's weekly emails, 2024 to 2026 (the date is the email's issue date).
+
+- The club's digest items: a Political Science Honours Thesis Showcase (May 2024), Career Connect Day (8 April 2026, at Central Library) and an Arts RAG Exposure Camp (June 2026) that introduces freshmen to the Arts RAG committees. (emails of 20 May 2024, 6 Apr 2026, 1 Jun 2026)
+
 ## Contact
 
 - Club website (as listed by FASS): fassclub.org
@@ -52,6 +58,9 @@ Back to the [Clubs hub](/clubs) and the [About page](/about).
 - https://fass.nus.edu.sg/?p=23744
 - https://nussu.net/about
 - https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf
+- Broadcast 20 May 2024: https://nussuwebsite-broadcast.netlify.app/200524
+- Broadcast 6 Apr 2026: https://nussuwebsite-broadcast.netlify.app/060426
+- Broadcast 1 Jun 2026: https://nussuwebsite-broadcast.netlify.app/010626
 
 ## Open items
 

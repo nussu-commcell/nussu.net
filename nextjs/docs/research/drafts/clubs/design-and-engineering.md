@@ -34,6 +34,12 @@ CDE students are members automatically. Sub-clubs and committees recruit separat
 
 Browse every group on [NUSync's club sign-up page](https://nusync.nus.edu.sg/club_signup), or meet clubs at the [Student Life Fair](/work/student-life-fair).
 
+## Recent activity
+
+From NUSSU's weekly emails, 2024 to 2026 (the date is the email's issue date).
+
+- CDE O'Week for freshmen was promoted on 29 June 2026. (emails of 29 Jun 2026)
+
 ## Contact
 
 - CDE Club page: https://cde.nus.edu.sg/student-life/cde_club
@@ -62,6 +68,7 @@ Back to the [Clubs hub](/clubs) and the [About page](/about).
 - https://cde.nus.edu.sg/?p=1972
 - https://nussu.net/about
 - https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf
+- Broadcast 29 Jun 2026: https://nussuwebsite-broadcast.netlify.app/290626
 
 ## Open items
 

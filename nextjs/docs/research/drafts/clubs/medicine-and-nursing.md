@@ -27,6 +27,12 @@ Medicine and Nursing students are members automatically. Contact the club throug
 
 Browse every group on [NUSync's club sign-up page](https://nusync.nus.edu.sg/club_signup), or meet clubs at the [Student Life Fair](/work/student-life-fair).
 
+## Recent activity
+
+From NUSSU's weekly emails, 2024 to 2026 (the date is the email's issue date).
+
+- Camp MedNurse, a three-day camp for freshmen, ran on 22 to 24 June (2026 issue). The Project KURA merchandise fundraiser backs an overseas medical mission. (emails of 1 Jun 2026, 20 Sep 2026)
+
 ## Contact
 
 - Instagram: https://www.instagram.com/mednurseclub/
@@ -53,6 +59,8 @@ Back to the [Clubs hub](/clubs) and the [About page](/about).
 - https://nusmedsoc.com/welfare
 - https://nussu.net/about
 - https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf
+- Broadcast 1 Jun 2026: https://nussuwebsite-broadcast.netlify.app/010626
+- Broadcast 20 Sep 2026: https://nussuwebsite-broadcast.netlify.app/200926
 
 ## Open items
 

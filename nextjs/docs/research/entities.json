@@ -51,6 +51,25 @@
     "text": "Club website (as listed by FASS): fassclub.org",
     "source": "https://fass.nus.edu.sg/student-societies"
    }
+  ],
+  "activity": [
+   {
+    "text": "The club's digest items: a Political Science Honours Thesis Showcase (May 2024), Career Connect Day (8 April 2026, at Central Library) and an Arts RAG Exposure Camp (June 2026) that introduces freshmen to the Arts RAG committees.",
+    "broadcasts": [
+     {
+      "date": "20 May 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/200524"
+     },
+     {
+      "date": "6 Apr 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/060426"
+     },
+     {
+      "date": "1 Jun 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/010626"
+     }
+    ]
+   }
   ]
  },
  {
@@ -69,7 +88,7 @@
   "todo": [
    "Confirm the club is the organiser of NUS Business Camp and the Pre-RAG Camp",
    "Instagram and Telegram",
-   "Bizad Charity Run dates and charity beneficiary",
+   "Bizad Charity Run beneficiary (the 2027 run is 16 January 2027 per the 14 Sep 2026 email)",
    "Other flagship events"
   ],
   "related": [
@@ -102,7 +121,18 @@
     "source": "https://www.nus.edu.sg/alumnet/events/results/nus-bizad-charity-run-2026"
    }
   ],
-  "links": []
+  "links": [],
+  "activity": [
+   {
+    "text": "Bizad Charity Run 2027 is set for 16 January 2027, with early bird sign-ups until 9 October 2026. This confirms the club as the run's organiser.",
+    "broadcasts": [
+     {
+      "date": "14 Sep 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/140926"
+     }
+    ]
+   }
+  ]
  },
  {
   "hub": "clubs",
@@ -118,7 +148,7 @@
   "intro": "The Students' Computing Club is the student body of the School of Computing (SoC) and a NUSSU constituent club. SoC undergraduates are members automatically.",
   "join": "SoC undergraduates are members automatically. The club's Telegram channel has posted subcommittee recruitment for publicity, welfare and academic liaison roles.",
   "todo": [
-   "Confirm whether the club organises the School of Computing Freshmen Finale Camp (4 to 6 August 2026)",
+   "Freshmen Finale Camp (4 to 6 August 2026): confirm the organiser. The emails show the club running Freshmen Social Camp (16 to 19 June 2026) and Freshmen Orientation Week (21 to 24 July 2026)",
    "LifeHack hackathon: confirm the organiser",
    "Current committee number and contact email"
   ],
@@ -177,6 +207,21 @@
    {
     "text": "Telegram announcements: https://t.me/nuscomputingclub",
     "source": "https://www.comp.nus.edu.sg/studentlife/clubs"
+   }
+  ],
+  "activity": [
+   {
+    "text": "Freshmen Social Camp ran from 16 to 19 June 2026 and Freshmen Orientation Week from 21 to 24 July 2026, both posted under the Computing Club.",
+    "broadcasts": [
+     {
+      "date": "25 May 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/250526"
+     },
+     {
+      "date": "22 Jun 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/220626"
+     }
+    ]
    }
   ]
  },
@@ -251,6 +296,21 @@
     "text": "Telegram channel: https://t.me/NUSScienceClub (listed in search results, verify)",
     "source": "https://www.science.nus.edu.sg/event/nus-students-science-club-science-freshmen-induction-sci-fi/"
    }
+  ],
+  "activity": [
+   {
+    "text": "Science BASH 2025 'Anástasis' ran on 22 August 2025 at UCC. NUS Science Camp for freshmen was promoted in June 2026.",
+    "broadcasts": [
+     {
+      "date": "18 Aug 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/180825"
+     },
+     {
+      "date": "1 Jun 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/010626"
+     }
+    ]
+   }
   ]
  },
  {
@@ -312,7 +372,8 @@
     "text": "Club website: https://nuslawclub.com",
     "source": "https://nuslawclub.com"
    }
-  ]
+  ],
+  "activity": []
  },
  {
   "hub": "clubs",
@@ -369,6 +430,21 @@
    {
     "text": "Club president email (as listed by NUS Nursing): president.medicalclub@gmail.com",
     "source": "https://medicine.nus.edu.sg/nursing/?p=25713"
+   }
+  ],
+  "activity": [
+   {
+    "text": "Camp MedNurse, a three-day camp for freshmen, ran on 22 to 24 June (2026 issue). The Project KURA merchandise fundraiser backs an overseas medical mission.",
+    "broadcasts": [
+     {
+      "date": "1 Jun 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/010626"
+     },
+     {
+      "date": "20 Sep 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/200926"
+     }
+    ]
    }
   ]
  },
@@ -428,7 +504,8 @@
     "source": "https://www.dentistry.nus.edu.sg/ug/campus-life/"
    }
   ],
-  "links": []
+  "links": [],
+  "activity": []
  },
  {
   "hub": "clubs",
@@ -503,6 +580,17 @@
     "text": "CDE Club page: https://cde.nus.edu.sg/student-life/cde_club",
     "source": "https://cde.nus.edu.sg/?p=2411"
    }
+  ],
+  "activity": [
+   {
+    "text": "CDE O'Week for freshmen was promoted on 29 June 2026.",
+    "broadcasts": [
+     {
+      "date": "29 Jun 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/290626"
+     }
+    ]
+   }
   ]
  },
  {
@@ -562,7 +650,8 @@
     "text": "NUS College student life: https://nuscollege.nus.edu.sg/college-life/student-life",
     "source": "https://nuscollege.nus.edu.sg/college-life/student-life"
    }
-  ]
+  ],
+  "activity": []
  },
  {
   "hub": "clubs",
@@ -605,7 +694,8 @@
    }
   ],
   "flagship": [],
-  "links": []
+  "links": [],
+  "activity": []
  },
  {
   "hub": "clubs",
@@ -622,7 +712,6 @@
   "join": "Membership is optional. Watch NUSync for organising committee recruitment each year.",
   "todo": [
    "2026 IFG dates and sports list",
-   "Club Instagram",
    "Relationship to Inter-College Games"
   ],
   "related": [
@@ -672,6 +761,75 @@
    {
     "text": "OSA IFG page: https://osa.nus.edu.sg/event/inter-faculty-games-ifg/",
     "source": "https://osa.nus.edu.sg/event/inter-faculty-games-ifg/"
+   },
+   {
+    "text": "Instagram: @runnus, @sunnus_official, @nussportscamp, @official_ifg",
+    "source": "broadcast emails"
+   }
+  ],
+  "activity": [
+   {
+    "text": "Sports Club Day 2024 gathered 18 member clubs in four pillars (land, indoor, water, martial arts) on 16 January 2024 at UTown Foyer.",
+    "broadcasts": [
+     {
+      "date": "8 Jan 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/080124"
+     }
+    ]
+   },
+   {
+    "text": "Annual projects named: RunNUS (27 September 2025, 19 September 2026), SunNUS (6 July 2024, 21 June 2025), NUS Biathlon (24 May 2025), Sports Fiesta 2025, Sports Camp (12 to 15 July 2025) and the Interest Development Series.",
+    "broadcasts": [
+     {
+      "date": "4 Aug 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/040825"
+     },
+     {
+      "date": "17 Aug 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/170826"
+     },
+     {
+      "date": "3 Jun 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/030624"
+     },
+     {
+      "date": "14 Apr 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/140425"
+     },
+     {
+      "date": "7 May 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/070525"
+     },
+     {
+      "date": "13 Jan 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/130125"
+     },
+     {
+      "date": "9 Jun 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/090625"
+     },
+     {
+      "date": "20 Jan 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/200125"
+     }
+    ]
+   },
+   {
+    "text": "The club recruited the Inter-Faculty Games organising committee in November and December 2024 and a media team in July 2025.",
+    "broadcasts": [
+     {
+      "date": "11 Nov 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/111124"
+     },
+     {
+      "date": "23 Dec 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/231224"
+     },
+     {
+      "date": "16 Jul 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/160725"
+     }
+    ]
    }
   ]
  },
@@ -741,6 +899,48 @@
     "text": "Instagram handles seen on CAC posts: @overdrive_nuscac (OVERDRIVE), @nussupernova (Supernova)",
     "source": "https://osa.nus.edu.sg/stories/overdrive-2026"
    }
+  ],
+  "activity": [
+   {
+    "text": "The club called itself 'a non-faculty club under NUSSU' when it recruited on 30 September 2024.",
+    "broadcasts": [
+     {
+      "date": "30 Sep 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/300924"
+     }
+    ]
+   },
+   {
+    "text": "OVERDRIVE Arts Carnival ran in 2025 and on 11 March 2026, 3pm onward at the Central Library Forum.",
+    "broadcasts": [
+     {
+      "date": "3 Mar 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/030325"
+     },
+     {
+      "date": "9 Mar 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/090326"
+     }
+    ]
+   },
+   {
+    "text": "A stop-motion animation workshop in January 2025 promised an exhibition of the work at the NUS Arts Festival.",
+    "broadcasts": [
+     {
+      "date": "27 Jan 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/270125"
+     }
+    ]
+   },
+   {
+    "text": "Supernova 2026 auditions closed on 20 March 2026.",
+    "broadcasts": [
+     {
+      "date": "16 Mar 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/160326"
+     }
+    ]
+   }
   ]
  },
  {
@@ -801,7 +1001,78 @@
     "source": "https://osa.nus.edu.sg/story/nus-students-community-service-club-brightens-lives-during-the-festive-season"
    }
   ],
-  "links": []
+  "links": [
+   {
+    "text": "Instagram: https://www.instagram.com/nuscsc",
+    "source": "broadcast emails"
+   },
+   {
+    "text": "Website: https://nus-csc.org/",
+    "source": "broadcast emails"
+   }
+  ],
+  "activity": [
+   {
+    "text": "The club is the digest's most frequent sender: 190 items across 2024 to 2026.",
+    "broadcasts": [
+     {
+      "date": "1 Jan 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/010124"
+     },
+     {
+      "date": "9 Nov 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/091126"
+     }
+    ]
+   },
+   {
+    "text": "It runs regular programmes (MINDSville@Napiri, BHID, Yishun Reading Odyssey, Havenue, T.H.E.Seniors, Dayspring, SO-NUS, Project In My Heart, TEACH!, Silverlight, heART, A.C.E.), special projects (Project C.A.N., Ethelontêr, CSC Day, Grant A Wish, Paint-A-Home, We Are One, R.A.I.S.E.) and exploratory programmes (LEAP, Techtonic, Helping Hands).",
+    "broadcasts": [
+     {
+      "date": "1 Jan 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/010124"
+     },
+     {
+      "date": "4 Jan 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/040126"
+     },
+     {
+      "date": "26 Jan 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/260126"
+     },
+     {
+      "date": "25 May 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/250526"
+     },
+     {
+      "date": "31 Aug 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/310826"
+     }
+    ]
+   },
+   {
+    "text": "Community Carnival presents the projects to students: 13 projects in January 2025 and 8 booths in January 2026.",
+    "broadcasts": [
+     {
+      "date": "27 Jan 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/270125"
+     },
+     {
+      "date": "4 Jan 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/040126"
+     }
+    ]
+   },
+   {
+    "text": "A 25th management committee recruited volunteer managers in November 2026.",
+    "broadcasts": [
+     {
+      "date": "9 Nov 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/091126"
+     }
+    ]
+   }
+  ]
  },
  {
   "hub": "clubs",
@@ -875,6 +1146,70 @@
    {
     "text": "Telegram: https://t.me/nuspasg",
     "source": "https://t.me/s/nuspasg"
+   }
+  ],
+  "activity": [
+   {
+    "text": "Events in the digest: Global Asia Forum (2024, 2025, 2026), Social Policy Forum (2024, 17 June 2025), Top Guns Forum 2024, Singapore Model Cabinet 2024, Dialogues with the Prime Minister (June 2024, January 2025), Kent Ridge Ministerial Forum (2024, 2025) and the Varsity Voices Dialogue (29 July 2026).",
+    "broadcasts": [
+     {
+      "date": "4 Mar 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/040324"
+     },
+     {
+      "date": "25 Mar 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/250324"
+     },
+     {
+      "date": "6 May 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/060524"
+     },
+     {
+      "date": "17 Jun 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/170624"
+     },
+     {
+      "date": "24 Jun 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/240624"
+     },
+     {
+      "date": "29 Jul 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/290724"
+     },
+     {
+      "date": "6 Jan 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/060125"
+     },
+     {
+      "date": "11 Mar 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/110325"
+     },
+     {
+      "date": "9 Jun 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/090625"
+     },
+     {
+      "date": "20 Aug 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/200825"
+     },
+     {
+      "date": "16 Mar 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/160326"
+     },
+     {
+      "date": "13 Jul 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/130726"
+     }
+    ]
+   },
+   {
+    "text": "It recruited its 50th sub-committee in November 2024.",
+    "broadcasts": [
+     {
+      "date": "4 Nov 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/041124"
+     }
+    ]
    }
   ]
  },
@@ -951,7 +1286,8 @@
     "text": "Virtual tour: https://www.nus.edu.sg/oam/virtual-tour/eusoff-hall/",
     "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
    }
-  ]
+  ],
+  "activity": []
  },
  {
   "hub": "halls",
@@ -1012,7 +1348,8 @@
     "text": "Virtual tour: https://www.nus.edu.sg/oam/virtual-tour/kent-ridge-hall/",
     "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
    }
-  ]
+  ],
+  "activity": []
  },
  {
   "hub": "halls",
@@ -1056,7 +1393,47 @@
    }
   ],
   "flagship": [],
-  "links": []
+  "links": [
+   {
+    "text": "Instagram (Dream Composition): https://www.instagram.com/thedreamcomposition",
+    "source": "broadcast emails"
+   }
+  ],
+  "activity": [
+   {
+    "text": "King Edward VII Hall is the most active hall in the digest with 18 items: X26 The Dream Composition finals (2024), Project Sabaidee fundraisers for a nursery in Laos (2024, 2025), Chinese Drama 'Like Shadows' (2025), the Amplitude 2025 choir night, Talent On Call (March 2025) and NUS shirt sales (July 2025).",
+    "broadcasts": [
+     {
+      "date": "1 Jan 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/010124"
+     },
+     {
+      "date": "12 Feb 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/120224"
+     },
+     {
+      "date": "20 Jan 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/200125"
+     },
+     {
+      "date": "27 Jan 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/270125"
+     },
+     {
+      "date": "3 Feb 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/030225"
+     },
+     {
+      "date": "19 Mar 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/190325"
+     },
+     {
+      "date": "7 Jul 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/070725"
+     }
+    ]
+   }
+  ]
  },
  {
   "hub": "halls",
@@ -1099,7 +1476,22 @@
    }
   ],
   "flagship": [],
-  "links": []
+  "links": [],
+  "activity": [
+   {
+    "text": "The Raffles Hall Culture Committee presented the Combined Hall Ensemble Concert in 2025 and plans CHEC 26/27 on 23 October 2026 at UCC Theatre.",
+    "broadcasts": [
+     {
+      "date": "10 Feb 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/100225"
+     },
+     {
+      "date": "5 Oct 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/051026"
+     }
+    ]
+   }
+  ]
  },
  {
   "hub": "halls",
@@ -1142,7 +1534,8 @@
    }
   ],
   "flagship": [],
-  "links": []
+  "links": [],
+  "activity": []
  },
  {
   "hub": "halls",
@@ -1205,6 +1598,17 @@
     "text": "Hall website: https://temasek.nus.edu.sg/",
     "source": "https://temasek.nus.edu.sg/"
    }
+  ],
+  "activity": [
+   {
+    "text": "Temasek Hall's dance production 'The Wish' ran on 11 March 2024.",
+    "broadcasts": [
+     {
+      "date": "11 Mar 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/110324"
+     }
+    ]
+   }
   ]
  },
  {
@@ -1252,7 +1656,8 @@
    }
   ],
   "flagship": [],
-  "links": []
+  "links": [],
+  "activity": []
  },
  {
   "hub": "colleges",
@@ -1294,7 +1699,8 @@
    }
   ],
   "flagship": [],
-  "links": []
+  "links": [],
+  "activity": []
  },
  {
   "hub": "colleges",
@@ -1356,7 +1762,8 @@
     "text": "College website: https://tembusu.nus.edu.sg/",
     "source": "https://tembusu.nus.edu.sg/?p=76"
    }
-  ]
+  ],
+  "activity": []
  },
  {
   "hub": "colleges",
@@ -1398,7 +1805,8 @@
    }
   ],
   "flagship": [],
-  "links": []
+  "links": [],
+  "activity": []
  },
  {
   "hub": "committees",
@@ -1412,9 +1820,9 @@
    10
   ],
   "intro": "NUSSU Student Welfare is the committee behind the free packs, workshops and funds that NUSSU gives to students. It sits under the Welfare Cell and is led by the Student Welfare Secretary.",
-  "join": "Follow @nussuwelfare for events and recruitment. TODO: confirm committee recruitment window.",
+  "join": "Follow @nussuwelfare for events and recruitment. Welfare Projects last recruited main and sub committees in August 2024 (emails of 12 Aug 2024); confirm the next window.",
   "todo": [
-   "Recruitment dates and roles",
+   "Roles for the next Welfare Projects recruitment (last seen August 2024)",
    "2026/27 pack dates"
   ],
   "related": [
@@ -1468,6 +1876,57 @@
    {
     "text": "Student Welfare Secretary: nussu.studentwelfaresec@u.nus.edu",
     "source": "https://nussu.net/about"
+   },
+   {
+    "text": "Telegram: https://t.me/nussuwelfare",
+    "source": "broadcast emails"
+   }
+  ],
+  "activity": [
+   {
+    "text": "The first school-wide treasure hunt, Finders Keepers, ran in January 2024 with clues sent on Telegram at 8am each day.",
+    "broadcasts": [
+     {
+      "date": "22 Jan 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/220124"
+     }
+    ]
+   },
+   {
+    "text": "A Back to School event ran on 30 August 2024, 1 to 5pm at UTown Plaza, with wellness workshops.",
+    "broadcasts": [
+     {
+      "date": "26 Aug 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/260824"
+     }
+    ]
+   },
+   {
+    "text": "Welfare Projects recruited main and sub committee members in August 2024.",
+    "broadcasts": [
+     {
+      "date": "12 Aug 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/120824"
+     }
+    ]
+   },
+   {
+    "text": "The Exam Welfare Pack event of November 2024 came with BizCom exam welfare promo codes.",
+    "broadcasts": [
+     {
+      "date": "19 Nov 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/191124"
+     }
+    ]
+   },
+   {
+    "text": "A Back To School Giveaway ran in September 2026.",
+    "broadcasts": [
+     {
+      "date": "20 Sep 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/200926"
+     }
+    ]
    }
   ]
  },
@@ -1485,7 +1944,7 @@
   "intro": "NUSSU Student Life is the committee behind the biggest events of the NUS year. It sits under the Student Life Cell and is led by the Student Life Secretary.",
   "join": "Recruitment for Union Camp and Supernova runs each year. For the 47th term it opened through a form linked on the About page. TODO: link the 48th term form when published.",
   "todo": [
-   "48th term recruitment dates",
+   "Union Camp 2026 dates (sign-ups opened 8 June 2026 with no dates)",
    "Committee sizes"
   ],
   "related": [
@@ -1545,6 +2004,90 @@
    {
     "text": "Student Life Secretary: studentlifesec@u.nus.edu",
     "source": "https://nussu.net/about"
+   },
+   {
+    "text": "Linktree: https://linktr.ee/nusstudentlife",
+    "source": "broadcast emails"
+   },
+   {
+    "text": "Union Camp Instagram: https://www.instagram.com/nusunioncamp",
+    "source": "broadcast emails"
+   }
+  ],
+  "activity": [
+   {
+    "text": "The Student Life Cell recruited in January 2024 and again from October 2024, when the Deputy Student Life Secretary role covered the Open House Student Village, Student Life Fair, RAG & Flag, Valentine's Day and Supernova.",
+    "broadcasts": [
+     {
+      "date": "15 Jan 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/150124"
+     },
+     {
+      "date": "30 Oct 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/301024"
+     }
+    ]
+   },
+   {
+    "text": "Valentine's Day 2025 was 'Connected Through Threads', on 11 February at UTown Foyer.",
+    "broadcasts": [
+     {
+      "date": "27 Jan 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/270125"
+     },
+     {
+      "date": "10 Feb 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/100225"
+     }
+    ]
+   },
+   {
+    "text": "Movie Under the Stars ran on 4 April 2025, and again in March and April 2026.",
+    "broadcasts": [
+     {
+      "date": "2 Apr 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/020425"
+     },
+     {
+      "date": "16 Mar 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/160326"
+     },
+     {
+      "date": "13 Apr 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/130426"
+     }
+    ]
+   },
+   {
+    "text": "HallowNUS, called NUS' first Halloween event, is set for 30 October 2026, 5 to 9pm at Town Plaza, UTown.",
+    "broadcasts": [
+     {
+      "date": "7 Sep 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/070926"
+     },
+     {
+      "date": "26 Oct 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/261026"
+     }
+    ]
+   },
+   {
+    "text": "The Open House Student Village ran on 8 March 2025, 9am to 6pm, at UTown Town Plaza and the Education Resource Centre.",
+    "broadcasts": [
+     {
+      "date": "3 Mar 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/030325"
+     }
+    ]
+   },
+   {
+    "text": "A directorate called FOCC coordinates all NUS camps.",
+    "broadcasts": [
+     {
+      "date": "7 Oct 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/071024"
+     }
+    ]
    }
   ]
  },
@@ -1594,6 +2137,72 @@
    {
     "text": "Vice-President (External): vicepresident.ext@u.nus.edu",
     "source": "https://nussu.net/about"
+   },
+   {
+    "text": "Telegram: https://t.me/nussubizcom",
+    "source": "broadcast emails"
+   }
+  ],
+  "activity": [
+   {
+    "text": "BizCom posts sponsor perks nearly every week of a break or exam period: promo codes and giveaways from brands, with 31 items in the digest from May 2024 to August 2026.",
+    "broadcasts": [
+     {
+      "date": "20 May 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/200524"
+     },
+     {
+      "date": "27 Jul 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/270726"
+     }
+    ]
+   },
+   {
+    "text": "Examples: CASETiFY (2024), Universal Studios Halloween Horror Nights tickets (October 2024), Charlie Puth concert tickets (December 2024), DBS PayLah! campus cashback (May 2025) and a DBS pop-up across campus (19 to 22 January 2026).",
+    "broadcasts": [
+     {
+      "date": "20 May 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/200524"
+     },
+     {
+      "date": "21 Oct 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/211024"
+     },
+     {
+      "date": "3 Dec 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/031224"
+     },
+     {
+      "date": "7 May 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/070525"
+     },
+     {
+      "date": "12 Jan 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/120126"
+     }
+    ]
+   },
+   {
+    "text": "SPARKFEST 2026 is set for 2 September 2026 at Town Plaza, UTown, with sponsor booths and deals.",
+    "broadcasts": [
+     {
+      "date": "31 Aug 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/310826"
+     }
+    ]
+   },
+   {
+    "text": "In the 46th term BizCom sat in the Relations Cell with the Global Relations Unit, ARCEU and Training & Development. The 2025 recruitment calls this the External Cell.",
+    "broadcasts": [
+     {
+      "date": "4 Nov 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/041124"
+     },
+     {
+      "date": "10 Nov 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/101125"
+     }
+    ]
    }
   ]
  },
@@ -1662,6 +2271,63 @@
    {
     "text": "Issuu: https://issuu.com/nussutheridge",
     "source": "https://issuu.com/nussutheridge"
+   },
+   {
+    "text": "Telegram: https://t.me/nussutheridge",
+    "source": "broadcast emails"
+   }
+  ],
+  "activity": [
+   {
+    "text": "The email promotes The Ridge's articles: a 'delulu' feature (January 2025), a student exchange story, student-run small businesses (February 2025), campus spatial planning, a Tet story from an international student and a film essay (May 2025).",
+    "broadcasts": [
+     {
+      "date": "13 Jan 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/130125"
+     },
+     {
+      "date": "20 Jan 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/200125"
+     },
+     {
+      "date": "3 Feb 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/030225"
+     },
+     {
+      "date": "10 Feb 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/100225"
+     },
+     {
+      "date": "17 Feb 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/170225"
+     },
+     {
+      "date": "12 May 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/120525"
+     }
+    ]
+   },
+   {
+    "text": "The AY25/26 Fall Issue launched on 25 May 2026.",
+    "broadcasts": [
+     {
+      "date": "25 May 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/250526"
+     }
+    ]
+   },
+   {
+    "text": "The Ridge recruited for AY26/27 until 22 August 2026 and ran Adobe Illustrator (10 October) and feature writing (7 October) workshops in October 2026.",
+    "broadcasts": [
+     {
+      "date": "17 Aug 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/170826"
+     },
+     {
+      "date": "5 Oct 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/051026"
+     }
+    ]
    }
   ]
  },
@@ -1701,6 +2367,30 @@
    {
     "text": "Instagram: https://www.instagram.com/nussuvpc/",
     "source": "https://nussu.net/about"
+   },
+   {
+    "text": "Linktree: https://linktr.ee/nussuvpc",
+    "source": "broadcast emails"
+   }
+  ],
+  "activity": [
+   {
+    "text": "The VPC held a Welcome Tea and recruited Exco members on 2 September 2024.",
+    "broadcasts": [
+     {
+      "date": "2 Sep 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/020924"
+     }
+    ]
+   },
+   {
+    "text": "It ran a Chinatown Photowalk on 24 January 2025, 5 to 7pm, with cameras lent to beginners.",
+    "broadcasts": [
+     {
+      "date": "27 Jan 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/270125"
+     }
+    ]
    }
   ]
  }

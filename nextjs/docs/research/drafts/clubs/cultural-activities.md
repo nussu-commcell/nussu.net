@@ -31,6 +31,15 @@ Membership is optional. CAC and the Student Life Cell recruit for Supernova each
 
 Browse every group on [NUSync's club sign-up page](https://nusync.nus.edu.sg/club_signup), or meet clubs at the [Student Life Fair](/work/student-life-fair).
 
+## Recent activity
+
+From NUSSU's weekly emails, 2024 to 2026 (the date is the email's issue date).
+
+- The club called itself 'a non-faculty club under NUSSU' when it recruited on 30 September 2024. (emails of 30 Sep 2024)
+- OVERDRIVE Arts Carnival ran in 2025 and on 11 March 2026, 3pm onward at the Central Library Forum. (emails of 3 Mar 2025, 9 Mar 2026)
+- A stop-motion animation workshop in January 2025 promised an exhibition of the work at the NUS Arts Festival. (emails of 27 Jan 2025)
+- Supernova 2026 auditions closed on 20 March 2026. (emails of 16 Mar 2026)
+
 ## Contact
 
 - Telegram: https://t.me/nuscac (from search results, verify)
@@ -59,6 +68,11 @@ Back to the [Clubs hub](/clubs) and the [About page](/about).
 - https://osa.nus.edu.sg/stories/overdrive-2026
 - https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf
 - https://nussu.net/about
+- Broadcast 30 Sep 2024: https://nussuwebsite-broadcast.netlify.app/300924
+- Broadcast 3 Mar 2025: https://nussuwebsite-broadcast.netlify.app/030325
+- Broadcast 9 Mar 2026: https://nussuwebsite-broadcast.netlify.app/090326
+- Broadcast 27 Jan 2025: https://nussuwebsite-broadcast.netlify.app/270125
+- Broadcast 16 Mar 2026: https://nussuwebsite-broadcast.netlify.app/160326
 
 ## Open items
 

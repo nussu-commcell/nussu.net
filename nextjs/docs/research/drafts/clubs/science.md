@@ -34,6 +34,12 @@ Science students are members automatically. Orientation and committee sign-ups a
 
 Browse every group on [NUSync's club sign-up page](https://nusync.nus.edu.sg/club_signup), or meet clubs at the [Student Life Fair](/work/student-life-fair).
 
+## Recent activity
+
+From NUSSU's weekly emails, 2024 to 2026 (the date is the email's issue date).
+
+- Science BASH 2025 'Anástasis' ran on 22 August 2025 at UCC. NUS Science Camp for freshmen was promoted in June 2026. (emails of 18 Aug 2025, 1 Jun 2026)
+
 ## Contact
 
 - Telegram channel: https://t.me/NUSScienceClub (listed in search results, verify)
@@ -61,6 +67,8 @@ Back to the [Clubs hub](/clubs) and the [About page](/about).
 - https://osa.nus.edu.sg/freshman-orientation-programme/
 - https://nussu.net/about
 - https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf
+- Broadcast 18 Aug 2025: https://nussuwebsite-broadcast.netlify.app/180825
+- Broadcast 1 Jun 2026: https://nussuwebsite-broadcast.netlify.app/010626
 
 ## Open items
 

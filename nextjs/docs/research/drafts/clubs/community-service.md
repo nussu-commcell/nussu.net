@@ -32,8 +32,19 @@ Membership is optional. Volunteer programmes recruit each semester.
 
 Browse every group on [NUSync's club sign-up page](https://nusync.nus.edu.sg/club_signup), or meet clubs at the [Student Life Fair](/work/student-life-fair).
 
+## Recent activity
+
+From NUSSU's weekly emails, 2024 to 2026 (the date is the email's issue date).
+
+- The club is the digest's most frequent sender: 190 items across 2024 to 2026. (emails of 1 Jan 2024, 9 Nov 2026)
+- It runs regular programmes (MINDSville@Napiri, BHID, Yishun Reading Odyssey, Havenue, T.H.E.Seniors, Dayspring, SO-NUS, Project In My Heart, TEACH!, Silverlight, heART, A.C.E.), special projects (Project C.A.N., Ethelontêr, CSC Day, Grant A Wish, Paint-A-Home, We Are One, R.A.I.S.E.) and exploratory programmes (LEAP, Techtonic, Helping Hands). (emails of 1 Jan 2024, 4 Jan 2026, 26 Jan 2026 and others)
+- Community Carnival presents the projects to students: 13 projects in January 2025 and 8 booths in January 2026. (emails of 27 Jan 2025, 4 Jan 2026)
+- A 25th management committee recruited volunteer managers in November 2026. (emails of 9 Nov 2026)
+
 ## Contact
 
+- Instagram: https://www.instagram.com/nuscsc
+- Website: https://nus-csc.org/
 - TODO: add official links and contact once confirmed by the body.
 - NUSSU feedback form: in the footer of every page.
 
@@ -56,6 +67,13 @@ Back to the [Clubs hub](/clubs) and the [About page](/about).
 - https://osa.nus.edu.sg/story/nus-students-community-service-club-brightens-lives-during-the-festive-season
 - https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf
 - https://nussu.net/about
+- Broadcast 1 Jan 2024: https://nussuwebsite-broadcast.netlify.app/010124
+- Broadcast 9 Nov 2026: https://nussuwebsite-broadcast.netlify.app/091126
+- Broadcast 4 Jan 2026: https://nussuwebsite-broadcast.netlify.app/040126
+- Broadcast 26 Jan 2026: https://nussuwebsite-broadcast.netlify.app/260126
+- Broadcast 25 May 2026: https://nussuwebsite-broadcast.netlify.app/250526
+- Broadcast 31 Aug 2026: https://nussuwebsite-broadcast.netlify.app/310826
+- Broadcast 27 Jan 2025: https://nussuwebsite-broadcast.netlify.app/270125
 
 ## Open items
 

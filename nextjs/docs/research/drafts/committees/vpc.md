@@ -24,8 +24,16 @@ Follow @nussuvpc. TODO: confirm recruitment.
 
 To work with NUSSU, see [Get involved](/get-involved).
 
+## Recent activity
+
+From NUSSU's weekly emails, 2024 to 2026 (the date is the email's issue date).
+
+- The VPC held a Welcome Tea and recruited Exco members on 2 September 2024. (emails of 2 Sep 2024)
+- It ran a Chinatown Photowalk on 24 January 2025, 5 to 7pm, with cameras lent to beginners. (emails of 27 Jan 2025)
+
 ## Contact
 
+- Linktree: https://linktr.ee/nussuvpc
 - Instagram: https://www.instagram.com/nussuvpc/
 - NUSSU feedback form: in the footer of every page.
 
@@ -45,6 +53,8 @@ Back to the [Committees hub](/committees) and the [About page](/about).
 ## Sources
 
 - https://nussu.net/about
+- Broadcast 2 Sep 2024: https://nussuwebsite-broadcast.netlify.app/020924
+- Broadcast 27 Jan 2025: https://nussuwebsite-broadcast.netlify.app/270125
 
 ## Open items
 

@@ -26,8 +26,15 @@ Apply through the NUS hostel application run by OSA.
 
 Read the [Hostels guide](/hostels) for how applications work, and visit during [Open House](/open-house).
 
+## Recent activity
+
+From NUSSU's weekly emails, 2024 to 2026 (the date is the email's issue date).
+
+- King Edward VII Hall is the most active hall in the digest with 18 items: X26 The Dream Composition finals (2024), Project Sabaidee fundraisers for a nursery in Laos (2024, 2025), Chinese Drama 'Like Shadows' (2025), the Amplitude 2025 choir night, Talent On Call (March 2025) and NUS shirt sales (July 2025). (emails of 1 Jan 2024, 12 Feb 2024, 20 Jan 2025 and others)
+
 ## Contact
 
+- Instagram (Dream Composition): https://www.instagram.com/thedreamcomposition
 - TODO: add official links and contact once confirmed by the body.
 - NUSSU feedback form: in the footer of every page.
 
@@ -49,6 +56,13 @@ Back to the [Halls hub](/halls) and the [About page](/about).
 
 - https://osa.nus.edu.sg/accommodation/hostel-options/
 - https://nussu.net/about
+- Broadcast 1 Jan 2024: https://nussuwebsite-broadcast.netlify.app/010124
+- Broadcast 12 Feb 2024: https://nussuwebsite-broadcast.netlify.app/120224
+- Broadcast 20 Jan 2025: https://nussuwebsite-broadcast.netlify.app/200125
+- Broadcast 27 Jan 2025: https://nussuwebsite-broadcast.netlify.app/270125
+- Broadcast 3 Feb 2025: https://nussuwebsite-broadcast.netlify.app/030225
+- Broadcast 19 Mar 2025: https://nussuwebsite-broadcast.netlify.app/190325
+- Broadcast 7 Jul 2025: https://nussuwebsite-broadcast.netlify.app/070725
 
 ## Open items
 
