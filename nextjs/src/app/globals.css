@@ -1,0 +1,37 @@
+@import "./fonts.css";
+@import "./tokens.css";
+@import "./presets.css";
+
+/* Framer base: every preset sets --framer-* variables; these rules turn them into real styles,
+   the same way Framer's own runtime CSS does. Apply .p-<id> to a <p>/<h*> and it renders like Framer. */
+[class^="p-"], [class*=" p-"] {
+  font-family: var(--framer-font-family);
+  font-size: var(--framer-font-size);
+  font-style: var(--framer-font-style, normal);
+  font-weight: var(--framer-font-weight);
+  font-feature-settings: var(--framer-font-open-type-features, normal);
+  font-variation-settings: var(--framer-font-variation-axes, normal);
+  letter-spacing: var(--framer-letter-spacing);
+  line-height: var(--framer-line-height);
+  text-align: var(--framer-text-alignment, start);
+  color: var(--framer-text-color);
+  text-decoration: var(--framer-text-decoration, none);
+  text-transform: var(--framer-text-transform, none);
+  margin: 0;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa);
+  color: var(--token-2e55662e-d6bf-4329-b432-3c735e37723b, #111);
+  font-family: "Manrope", "Manrope Placeholder", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+h1, h2, h3, h4, h5, h6, p, figure { margin: 0; }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: none; }
+button { font: inherit; }
+
+/* Breakpoints (Framer): desktop >= 1440, laptop 1280..1439.98, tablet 810..1279.98, phone <= 809.98. */

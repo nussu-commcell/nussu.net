@@ -1,0 +1,14 @@
+/* Framer colour tokens (qa/gen-styles.py). var(--token-<id>, <fallback>) from Framer CSS pastes as-is. */
+:root {
+  --token-2e55662e-d6bf-4329-b432-3c735e37723b: #111;
+  --token-2507b644-ca70-48b4-8a80-9e3124a5c985: #fafafa;
+  --token-0afd1640-42dc-4cc1-b5d4-5e8497504d30: gray;
+  --token-53bffd67-7f50-4dcf-acfc-b8c0ff38d33d: #303030;
+  --token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5: #ef7b00;
+  --token-243b3610-49ae-46b4-a329-e84885c69dde: #333;
+  --token-344c1d07-4a95-4174-b644-c53d4db8840d: #003d7c;
+  --token-b9c8ced6-e84f-416c-9ea3-fa13d9055526: #ffe7eb;
+  --token-4974cc63-f4cc-4716-8755-590f15f8c490: #094f7a;
+  --token-cb372cfe-b445-4515-a5f0-a5267993baa2: #ffdae0;
+  --token-4fb2267f-a4e1-4db2-b2b1-4df9ab8bda4e: #094f7abf;
+}
