@@ -1,0 +1,160 @@
+/* Framer "Project Item" (VQ2LyeFZy). Variant = desktop and tablet; Variant Mobile = phone. */
+.container {
+  flex: none;
+  place-self: start;
+  width: 100%;
+  height: 448px;
+  position: relative;
+}
+.variant {
+  align-items: flex-start;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 10px;
+  height: 100%;
+  width: 100%;
+  justify-content: flex-start;
+  overflow: hidden;
+  padding: 0;
+  position: relative;
+}
+.phone { display: none; }
+.link {
+  flex: 1 0 0;
+  height: 1px;
+  overflow: hidden;
+  position: relative;
+  text-decoration: none;
+  width: 100%;
+  border-radius: 4px;
+  will-change: transform;
+  display: block;
+}
+.image {
+  flex: none;
+  height: 100%;
+  left: 0;
+  overflow: hidden;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+.imgWrap {
+  position: absolute;
+  border-radius: inherit;
+  inset: 0;
+}
+.imgWrap img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  object-position: center;
+  object-fit: cover;
+}
+.overlay {
+  background-color: rgba(0, 0, 0, 0);
+  bottom: 0;
+  flex: none;
+  left: 0;
+  overflow: visible;
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+.content {
+  align-content: flex-start;
+  align-items: flex-start;
+  bottom: 0;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 5px;
+  height: min-content;
+  justify-content: flex-end;
+  left: 50%;
+  min-height: 100px;
+  overflow: hidden;
+  padding: 28px 32px;
+  position: absolute;
+  transform: translateX(-50%);
+  width: 100%;
+  z-index: 2;
+}
+.arrowHolder {
+  align-items: center;
+  display: flex;
+  flex: none;
+  flex-direction: row;
+  gap: 10px;
+  height: 60px;
+  justify-content: center;
+  overflow: visible;
+  padding: 0;
+  position: absolute;
+  width: 60px;
+  z-index: 1;
+  opacity: 0;
+  right: 94px;
+  top: calc(52% - 30px);
+}
+.arrowBox {
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  display: flex;
+  flex: none;
+  flex-direction: row;
+  gap: 10px;
+  height: 60px;
+  justify-content: center;
+  overflow: visible;
+  padding: 0;
+  position: relative;
+  width: 60px;
+}
+.icon {
+  flex: none;
+  height: 32px;
+  position: relative;
+  width: 32px;
+  color: var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, rgb(250, 250, 250));
+}
+.title {
+  flex: none;
+  height: auto;
+  position: relative;
+  white-space: pre;
+  width: auto;
+  z-index: 1;
+  opacity: 0;
+}
+.arrowMobile {
+  align-items: center;
+  display: flex;
+  flex: none;
+  flex-direction: row;
+  gap: 10px;
+  height: 60px;
+  justify-content: center;
+  overflow: visible;
+  padding: 0;
+  position: absolute;
+  right: 25px;
+  top: calc(50% - 30px);
+  width: 60px;
+  z-index: 1;
+}
+.contentMobile .title { opacity: 1; }
+
+@media (min-width: 810px) and (max-width: 1439.98px) {
+  .container { height: 240px; }
+}
+@media (max-width: 809.98px) {
+  .container { align-self: unset; height: 240px; }
+  .desktop { display: none; }
+  .phone { display: flex; }
+}

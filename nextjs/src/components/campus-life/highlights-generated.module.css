@@ -1,0 +1,29 @@
+/* Generated from the Framer CSS of /campus-life (per photo and row, base + tablet + phone). */
+.c1194qf9,.cz3g2jk,.c1o2wies,.cman6g0,.c6t76wp,.czng7is,.c1iwj5tp,.c1dp05pd,.cogl56r,.cf32f7z,.c1k8gub1,.c1hzccvq{flex-flow:row;flex:none;place-content:center flex-start;align-items:center;gap:20px;width:100%;height:min-content;padding:0;display:flex;position:relative;overflow:visible}
+.cpkg2tc,.c1kfvype,.c1205iti,.cvvw5v9,.cmh6ruu,.c14i14v,.c7e16eo,.ci40n0m,.c6294m6,.cj0ok1p{aspect-ratio:.996988;height:var(--framer-aspect-ratio-supported,335px);border-radius:6px;flex:1 0 0;width:1px;position:relative;overflow:visible}
+.c1sevxh1,.c51x0v9,.c16nbar9,.chs0tjw,.c1wlz4ir{aspect-ratio:1.50151;height:var(--framer-aspect-ratio-supported,333px);border-radius:6px;flex:1.5 0 0;width:1px;position:relative;overflow:visible}
+.c10pbc6r,.c1dpbczr{aspect-ratio:1;height:var(--framer-aspect-ratio-supported,333px);border-radius:6px;flex:1 0 0;width:1px;position:relative;overflow:visible}
+.cxonaq7,.cbxwyix,.c1oi0hc3,.c13d1da0{aspect-ratio:1.50151;height:var(--framer-aspect-ratio-supported,334px);border-radius:6px;flex:1.5 0 0;width:1px;position:relative;overflow:visible}
+.c1x7lxcr,.c1j3srqt,.cmjvapf{aspect-ratio:.996988;height:var(--framer-aspect-ratio-supported,334px);border-radius:6px;flex:1 0 0;width:1px;position:relative;overflow:visible}
+.csxpicf,.cxk8lje,.c10jhtl9,.c164p0fx,.c1irdlw,.ca8qgqb,.cn6njs1,.c1qj394w,.c1v77wxo{aspect-ratio:1;height:var(--framer-aspect-ratio-supported,334px);border-radius:6px;flex:1 0 0;width:1px;position:relative;overflow:visible}
+.c1c2xmzb,.cczawox,.c1elau6n{aspect-ratio:1.5045;height:var(--framer-aspect-ratio-supported,333px);border-radius:6px;flex:1.5 0 0;width:1px;position:relative;overflow:visible}
+@media (min-width:810px) and (max-width:1439.98px){
+  .cpkg2tc,.c1kfvype,.c1dpbczr,.c1205iti,.cvvw5v9,.c1irdlw,.ca8qgqb,.cmjvapf,.c14i14v,.c7e16eo,.ci40n0m,.c6294m6{height:var(--framer-aspect-ratio-supported,198px)}
+  .c1sevxh1,.c10pbc6r,.cxonaq7,.c1x7lxcr,.csxpicf,.cxk8lje,.c51x0v9,.c16nbar9,.c10jhtl9,.cbxwyix,.c1j3srqt,.c164p0fx,.chs0tjw,.cmh6ruu,.cn6njs1,.c1qj394w,.c13d1da0,.c1elau6n,.c1wlz4ir,.cj0ok1p,.c1v77wxo{height:var(--framer-aspect-ratio-supported,197px)}
+  .c1c2xmzb,.c1oi0hc3,.cczawox{height:var(--framer-aspect-ratio-supported,196px)}
+}
+@media (max-width:809.98px){
+  .c1194qf9,.cz3g2jk,.c1o2wies,.cman6g0,.c6t76wp,.czng7is,.c1iwj5tp,.c1dp05pd,.cogl56r,.cf32f7z,.c1k8gub1,.c1hzccvq{flex-direction:column;place-self:start;gap:12px}
+  .cpkg2tc{aspect-ratio:unset;flex:none;width:100%;height:152px}
+  .c1sevxh1,.cxonaq7,.c51x0v9,.c16nbar9,.c13d1da0,.cczawox{aspect-ratio:unset;flex:none;width:100%;height:350px}
+  .c10pbc6r,.c1x7lxcr,.csxpicf,.c1kfvype,.cxk8lje,.c1dpbczr,.c1205iti,.c1qj394w,.c7e16eo{height:var(--framer-aspect-ratio-supported,152px);flex:none;width:100%}
+  .c10jhtl9,.c1irdlw,.c6294m6{height:var(--framer-aspect-ratio-supported,152px);flex:none;order:1;width:100%}
+  .c1c2xmzb,.c1elau6n{aspect-ratio:unset;flex:none;order:0;width:100%;height:350px}
+  .cvvw5v9,.c1j3srqt,.cn6njs1,.c1v77wxo{height:var(--framer-aspect-ratio-supported,152px);flex:none;order:2;width:100%}
+  .cbxwyix,.chs0tjw,.c1wlz4ir{aspect-ratio:unset;flex:none;order:1;width:100%;height:350px}
+  .c164p0fx,.ca8qgqb,.cj0ok1p{height:var(--framer-aspect-ratio-supported,152px);flex:none;order:0;width:100%}
+  .c1oi0hc3{aspect-ratio:unset;flex:none;order:2;width:100%;height:350px}
+  .cmh6ruu{height:var(--framer-aspect-ratio-supported,153px);flex:none;order:0;width:100%}
+  .cmjvapf,.c14i14v{height:var(--framer-aspect-ratio-supported,153px);flex:none;width:100%}
+  .ci40n0m{height:var(--framer-aspect-ratio-supported,153px);flex:none;order:2;width:100%}
+}

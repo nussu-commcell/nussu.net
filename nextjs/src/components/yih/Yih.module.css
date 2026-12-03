@@ -1,0 +1,480 @@
+/* YIH Reopening (Framer "Stories" > "Hero"). Class names mirror the Framer layers. */
+/* Framer "Body" of this page: centred column; on phone the Body is a fixed 3087px (3047px here plus the 40px menu trigger). */
+.body {
+  z-index: 3;
+  flex-flow: column;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 0;
+  width: 100%;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+.stories {
+  z-index: 2;
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 0;
+  width: 100%;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+.hero {
+  background-color: var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa);
+  flex-flow: column;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 60px;
+  width: 100%;
+  height: min-content;
+  padding: 120px 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+.row {
+  max-width: 1208px;
+  height: min-content;
+  overflow: clip;
+  flex-flow: row;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 69px;
+  width: 100%;
+  padding: 0;
+  display: flex;
+  position: relative;
+}
+.content {
+  pointer-events: none;
+  z-index: 3;
+  flex-flow: column;
+  flex: 1 0 0;
+  place-content: flex-start center;
+  align-items: flex-start;
+  gap: 29.74px;
+  width: 1px;
+  max-width: 1208px;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+.title {
+  text-wrap: balance;
+  pointer-events: auto;
+  flex: none;
+  width: 960px;
+  max-width: 100%;
+  height: auto;
+  position: relative;
+}
+.dateRow {
+  flex-flow: row;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 14px;
+  width: min-content;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+  -webkit-mask: linear-gradient(96deg, #00000080 0%, #000 100%);
+  mask: linear-gradient(96deg, #00000080 0%, #000 100%);
+}
+.date, .year {
+  pointer-events: auto;
+  white-space: pre;
+  flex: none;
+  width: auto;
+  height: auto;
+  position: relative;
+}
+.date p, .yearText p {
+  margin: 0;
+  font-family: "Manrope", "Manrope Placeholder", sans-serif;
+  font-size: 26px;
+  line-height: 1.5em;
+  color: var(--token-2e55662e-d6bf-4329-b432-3c735e37723b, rgb(17, 17, 17));
+}
+.yearChip {
+  background-color: var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa);
+  will-change: transform;
+  border-radius: 9px;
+  flex-flow: row;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 14.87px;
+  width: min-content;
+  height: min-content;
+  padding: 2.97px 7.44px;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+.yearChip::after {
+  content: "";
+  border: 1.49px solid var(--token-2e55662e-d6bf-4329-b432-3c735e37723b, #111);
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  box-sizing: border-box;
+  left: 0;
+  top: 0;
+  border-radius: inherit;
+  pointer-events: none;
+}
+.yearText { white-space: pre; flex: none; width: auto; height: auto; position: relative; pointer-events: auto; }
+.yearText p { font-size: 18px; font-weight: 600; }
+.address {
+  text-wrap: balance;
+  pointer-events: auto;
+  flex: none;
+  width: 810px;
+  max-width: 100%;
+  height: auto;
+  position: relative;
+}
+.dashed {
+  pointer-events: auto;
+  flex: none;
+  width: 810px;
+  max-width: 100%;
+  height: 2px;
+  position: relative;
+  overflow: hidden;
+}
+.dashed::after {
+  content: "";
+  border-style: dashed;
+  border-color: #161819;
+  border-width: 2.97px 0;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  box-sizing: border-box;
+  left: 0;
+  top: 0;
+  border-radius: inherit;
+  pointer-events: none;
+}
+.buttons {
+  pointer-events: auto;
+  flex-flow: row;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 17.85px;
+  width: min-content;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+.btnBox {
+  flex: none;
+  width: 171px;
+  height: 43px;
+  position: relative;
+}
+.btn {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 10px;
+  justify-content: center;
+  overflow: hidden;
+  padding: 0 13px;
+  position: relative;
+  text-decoration: none;
+  height: 100%;
+  width: 100%;
+  border-radius: 71px;
+}
+.btnSolid {
+  cursor: pointer;
+  background-color: var(--token-344c1d07-4a95-4174-b644-c53d4db8840d, rgb(0, 61, 124));
+}
+.btnOutline::after {
+  content: "";
+  border: 1px solid var(--token-344c1d07-4a95-4174-b644-c53d4db8840d, rgb(0, 61, 124));
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  box-sizing: border-box;
+  left: 0;
+  top: 0;
+  border-radius: inherit;
+  pointer-events: none;
+}
+.btnText {
+  user-select: none;
+  white-space: pre;
+  flex: none;
+  width: auto;
+  height: auto;
+  position: relative;
+}
+.btnText p {
+  margin: 0;
+  font-family: "Geist Mono", monospace;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5em;
+}
+.btnSolid .btnText p { color: var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, rgb(250, 250, 250)); transition: color 0.4s ease; }
+.btnSolid:hover .btnText p { color: rgb(150, 150, 150); }
+.btnOutline .btnText p { color: var(--token-344c1d07-4a95-4174-b644-c53d4db8840d, rgb(0, 61, 124)); }
+.copy {
+  z-index: 3;
+  flex: none;
+  position: absolute;
+  inset: 0;
+}
+.copyButton {
+  border: none;
+  outline: none;
+  resize: none;
+  width: 100%;
+  height: 100%;
+  word-break: break-word;
+  overflow-wrap: break-word;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+  letter-spacing: -0.2px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 102, 255, 0);
+  cursor: pointer;
+  padding: 0;
+  color: rgba(255, 255, 255, 0);
+  font-size: 16px;
+  font-weight: 500;
+  font-family: "Inter Medium", "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  border-radius: 100px;
+}
+.image {
+  flex: none;
+  width: 499px;
+  height: 534px;
+  position: relative;
+  overflow: visible;
+}
+.imgWrap {
+  position: absolute;
+  border-radius: inherit;
+  inset: 0;
+}
+.imgWrap img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  object-position: center;
+  object-fit: cover;
+}
+.activities, .welfare {
+  background-color: var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa);
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 0;
+  width: 100%;
+  max-width: 100%;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+.activitiesInner, .welfareInner {
+  flex-flow: column;
+  flex: none;
+  place-content: flex-start center;
+  align-items: flex-start;
+  gap: 10px;
+  width: 1208px;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+.sectionName {
+  flex-flow: row;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 0;
+  width: 100%;
+  height: min-content;
+  padding: 0 0 20px;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+.sectionTitle {
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-wrap: break-word;
+  flex: 1 0 0;
+  width: 1px;
+  height: auto;
+  position: relative;
+}
+.sectionTitle h2 {
+  margin: 0;
+  font-family: "Manrope", "Manrope Placeholder", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  line-height: 120%;
+  color: var(--token-2e55662e-d6bf-4329-b432-3c735e37723b, rgb(17, 17, 17));
+}
+.list {
+  flex-flow: column;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 60px;
+  width: 100%;
+  max-width: 100%;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+.activity {
+  height: min-content;
+  overflow: clip;
+  flex-flow: column;
+  flex: none;
+  place-content: flex-start center;
+  align-items: flex-start;
+  gap: 10px;
+  width: 100%;
+  padding: 0;
+  display: flex;
+  position: relative;
+}
+.activityHead {
+  height: min-content;
+  overflow: clip;
+  flex-flow: row;
+  flex: none;
+  place-content: center space-between;
+  align-items: center;
+  width: 100%;
+  padding: 0;
+  display: flex;
+  position: relative;
+}
+.activityTitle {
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-wrap: break-word;
+  flex: none;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  position: relative;
+}
+.location {
+  --framer-paragraph-spacing: 0px;
+  white-space: pre-wrap;
+  will-change: transform;
+  word-break: break-word;
+  overflow-wrap: break-word;
+  flex: none;
+  width: auto;
+  max-width: 600px;
+  height: auto;
+  position: relative;
+}
+.desc {
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-wrap: break-word;
+  flex: none;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  position: relative;
+}
+.divider {
+  pointer-events: auto;
+  flex: none;
+  width: 84%;
+  max-width: 100%;
+  height: 2px;
+  position: relative;
+  overflow: hidden;
+}
+.divider::after {
+  content: "";
+  border-style: dashed;
+  border-color: #161819;
+  border-width: 2.97px 0;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  box-sizing: border-box;
+  left: 0;
+  top: 0;
+  border-radius: inherit;
+  pointer-events: none;
+}
+.photo {
+  --framer-aspect-ratio-supported: auto;
+  aspect-ratio: 1.77778;
+  height: var(--framer-aspect-ratio-supported, 679px);
+  flex: none;
+  width: 100%;
+  position: relative;
+  overflow: visible;
+}
+
+@media (min-width: 1280px) and (max-width: 1439.98px) {
+  .photo { height: var(--framer-aspect-ratio-supported, 680px); }
+}
+@media (min-width: 810px) and (max-width: 1279.98px) {
+  .row { flex-direction: column; padding: 57px 0; }
+  .content { flex: none; width: 90%; }
+  .image { width: 710px; height: 788px; }
+  .activitiesInner, .welfareInner { width: 90%; }
+  .activityHead { flex-direction: column; align-content: flex-start; align-items: flex-start; }
+  .photo { height: var(--framer-aspect-ratio-supported, 410px); }
+  /* Framer makes the menu trigger 0 high here (Body is a row); cancel the shell's 40px strip. */
+  .body { margin-bottom: -40px; }
+  }
+@media (max-width: 809.98px) {
+  .body { height: 3047px; }
+  .hero { padding: 51px 0; }
+  .row { flex-direction: column; }
+  .content { flex: none; width: 90%; }
+  .buttons { width: 348px; }
+  .btnBoxFlex { flex: 1 0 0; width: 1px; height: 43px; }
+  .image, .activitiesInner, .welfareInner { width: 90%; }
+  .activityHead { flex-direction: column; align-content: flex-start; align-items: flex-start; }
+  .photo { height: var(--framer-aspect-ratio-supported, 197px); }
+}
