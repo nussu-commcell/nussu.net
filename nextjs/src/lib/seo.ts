@@ -76,9 +76,9 @@ export const SEO: Record<string, SeoEntry> = {
     crumbs: [CAMPUS, { label: "RAG & Flag", href: "/work/rag-flag" }],
   },
   "/work/union-camp": {
-    title: pageTitle("NUS Union Camp 2025"),
+    title: pageTitle("NUS Union Camp 2025 and 2026"),
     description:
-      "NUS Union Camp is one of the largest inter-faculty camps at NUS, run by NUSSU. Union Camp 2025 ran from 11 to 13 July 2025 across campus.",
+      "NUS Union Camp is one of the largest inter-faculty camps at NUS, run by NUSSU. It ran from 11 to 13 July in 2025 and in 2026, across campus.",
     crumbs: [CAMPUS, { label: "Union Camp", href: "/work/union-camp" }],
   },
   "/work/freshman-welfare-gift": {

@@ -30,7 +30,7 @@ const faq: FaqEntry[] = [
   },
   {
     q: "Is the Resilience Fund still open?",
-    a: "The 2026 round covered online courses taken between 1 January and 31 August 2026. Funds reset each academic year, so check the Resources page for the next round.",
+    a: "The 2026 round covered online courses taken between 1 January and 31 August 2026. NUSSU has confirmed that the fund runs again in AY2026/27 at the same time of year, opening in early February. Check the Resources page for the exact dates.",
   },
   {
     q: "Who runs NUSSU welfare?",

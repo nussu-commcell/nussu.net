@@ -36,7 +36,7 @@ const groups: { name: string; items: Qa[] }[] = [
       { q: "Where is NUSSU?", a: `${ADDRESS}. See [Yusof Ishak House](/yusof-ishak-house).` },
       {
         q: "How old is NUSSU?",
-        a: "The site says \"Since 1949\", when the University of Malaya Students' Union began. The union has since been the University of Singapore Students' Union and, today, NUSSU. See the [History](/history).",
+        a: "The site says \"Since 1949\", when the University of Malaya Students' Union began, so it counts 77 years in 2026. The union has since been the University of Singapore Students' Union and, today, NUSSU. See the [History](/history).",
       },
     ],
   },
@@ -68,7 +68,14 @@ const groups: { name: string; items: Qa[] }[] = [
         q: "Who is on the Executive Committee?",
         a: "The 47th Executive Committee has a President, two Vice-Presidents (Internal and External), a General Secretary, a Financial Secretary, a Communications Secretary, a Student Life Secretary and a Student Welfare Secretary. Names and mailboxes are on the [About page](/about).",
       },
-      { q: "Who are the halls and colleges in NUSSU?", a: "Six halls and four residential colleges are associate bodies. See [Halls](/halls) and [Colleges](/colleges)." },
+      {
+        q: "How is the Executive Committee chosen?",
+        a: "Within the Union, not by a vote of all students. Constitutional office holders are elected by the Union Council, which is made up of representatives of the constituent clubs. An Exco is made up of the constitutional position holders, the Exco representatives elected by each faculty and non-faculty club, co-opted members recruited by application, and the members of NUSSU committees. Elections for student representative roles run from August to September, with nominations through the clubs. Students at large do not vote.",
+      },
+      {
+        q: "Who are the halls, Houses and colleges in NUSSU?",
+        a: "Six halls, four Houses and five residential colleges are associate bodies. See [Halls](/halls), [Houses](/houses) and [Colleges](/colleges).",
+      },
       { q: "Can NUSSU talk about politics?", a: "Under NUS Statute 5, only the Students' Political Association may make pronouncements on political matters." },
       {
         q: "Does NUS control NUSSU?",
@@ -89,7 +96,7 @@ const groups: { name: string; items: Qa[] }[] = [
       },
       {
         q: "When can I apply?",
-        a: "Dates reset each year. In 2026, Council Funding and Space Credits were open until 31 August, and the Resilience Fund opened on 2 February. Check the [About page](/about) for the current round.",
+        a: "In 2026, Council Funding and Space Credits were open until 31 August, and the Resilience Fund opened on 2 February. NUSSU has confirmed that the funds run again in AY2026/27 at the same times of year, and confirms each window every term. See [Funding](/funding) for amounts.",
       },
     ],
   },
@@ -98,7 +105,7 @@ const groups: { name: string; items: Qa[] }[] = [
     items: [
       {
         q: "What are the big NUSSU events?",
-        a: "RAG & Flag (since 1958), Union Camp, Student Life Fair and Supernova. See [Campus Life](/campus-life) and the [freshman guide](/freshman-guide).",
+        a: "RAG & Flag (since 1958, with more than S$330,000 raised in 2026, which qualified for the SG Gives Matching Grant), Union Camp, Student Life Fair and Supernova. See [Campus Life](/campus-life) and the [freshman guide](/freshman-guide).",
       },
       {
         q: "Where do I find events during the semester?",

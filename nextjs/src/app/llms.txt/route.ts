@@ -22,7 +22,10 @@ const events: [string, string, string][] = [
 ];
 const guides: [string, string, string][] = [
   ["Yusof Ishak House", "/yusof-ishak-house", "Student guide to YIH, where NUSSU is based."],
-  ["NUS Halls", "/halls", "The halls and residential colleges that are NUSSU associate bodies."],
+  ["NUS Halls", "/halls", "The six halls of residence that are NUSSU associate bodies."],
+  ["NUS Houses", "/houses", "Helix, LightHouse, Pioneer and Valour, the four NUS Houses."],
+  ["NUS Colleges", "/colleges", "The five residential colleges, including Acacia."],
+  ["Committees", "/committees", "NUSSU committees and units: Student Welfare, Student Life, BizCom, The Ridge, ISR, commIT and more."],
   ["Clubs", "/clubs", "CCAs, constituent clubs and how to join."],
   ["Open House", "/open-house", "NUS Open House and the NUSSU Student Village."],
   ["Freshman Guide", "/freshman-guide", "Orientation timeline for new students."],

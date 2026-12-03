@@ -113,12 +113,12 @@ export default function FreshmanGuidePage() {
           </table>
           <p>
             Examples from the 2026 list: the School of Computing Freshmen Finale Camp (4 to 6 August), the Science Faculty Induction (SCI-FI) Camp (3 to 6 August),
-            the <Link href="/halls/temasek">Temasek Hall</Link> Orientation Camp (2 to 5 August), the LightHouse Freshmen Orientation Camp (31 July to 2 August) and{" "}
+            the <Link href="/halls/temasek">Temasek Hall</Link> Orientation Camp (2 to 5 August), the <Link href="/houses/lighthouse">LightHouse</Link> Freshmen Orientation Camp (31 July to 2 August) and{" "}
             <Link href="/colleges/tembusu">Tembusu</Link> Welcome Week (30 July to 2 August).
           </p>
           <p>
             Union Camp, run by NUSSU, is one of the largest inter-faculty camps at NUS and builds friendships between students from different faculties. The 2025
-            camp ran for three days, from 11 to 13 July. See <Link href="/work/union-camp">Union Camp</Link>.
+            camp ran for three days, from 11 to 13 July, and the 2026 camp kept the same dates. See <Link href="/work/union-camp">Union Camp</Link>.
           </p>
         </Prose>
       </Section>
@@ -245,7 +245,8 @@ export default function FreshmanGuidePage() {
         links={[
           { label: "Freshman", href: "/freshman", text: "NUSSU's page for new students" },
           { label: "Halls", href: "/halls", text: "The six halls of residence" },
-          { label: "Residential colleges", href: "/colleges", text: "CAPT, RC4, Tembusu and Ridge View" },
+          { label: "Houses", href: "/houses", text: "Helix, LightHouse, Pioneer and Valour" },
+          { label: "Residential colleges", href: "/colleges", text: "CAPT, RC4, Tembusu, Ridge View and Acacia" },
           { label: "Open House", href: "/open-house", text: "Visit campus before you decide" },
           { label: "Freshman Orientation Programme", href: "/fop", text: "FOP at NUSSU" },
           { label: "Student support", href: "/student-support", text: "Who to turn to when you need help" },

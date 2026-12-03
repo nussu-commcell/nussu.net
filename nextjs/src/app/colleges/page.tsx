@@ -18,13 +18,13 @@ import {
   type FaqEntry,
 } from "@/components/ds";
 import { pageMeta } from "@/components/pages/freshman/meta";
-import { OSA_OPTIONS } from "@/content/halls";
+import { OSA_OPTIONS, plainIntro } from "@/content/halls";
 import { colleges } from "@/content/colleges";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = pageMeta({
   label: "Colleges",
-  description: "The four NUS residential colleges on the NUSSU Council: CAPT, RC4, Tembusu and Ridge View, and how a college differs from a hall.",
+  description: "The five NUS residential colleges on the NUSSU Council: CAPT, RC4, Tembusu, Ridge View and Acacia, and how a college differs from a hall.",
   path: "/colleges",
   eyebrow: "Freshman",
 });
@@ -33,11 +33,11 @@ const crumbs = [{ label: "Home", href: "/" }, { label: "Freshman", href: "/fresh
 
 const faq: FaqEntry[] = [
   { q: "What is the difference between a hall and a college?", a: "Colleges have a compulsory academic programme. Halls have an optional one." },
-  { q: "Are colleges part of NUSSU?", a: "The four colleges here are listed as associate bodies on the NUSSU About page." },
+  { q: "Are colleges part of NUSSU?", a: "Yes. CAPT, RC4, Tembusu and Ridge View are listed as associate bodies on the NUSSU About page, and NUSSU has confirmed Acacia College as the fifth." },
   { q: "Who handles applications?", a: "The NUS Office of Student Affairs (OSA), through the Joint Residential College Admission (JRCA) portal." },
 ];
 
-const text = (s: string) => s.replace(/ and a NUSSU associate body\.$/, ".");
+const text = plainIntro;
 
 export default function CollegesPage() {
   return (
@@ -58,7 +58,7 @@ export default function CollegesPage() {
       <PageIntro
         eyebrow="Freshman"
         title="NUS Colleges"
-        lead="Four residential colleges sit on the NUSSU Council. A college mixes living with a compulsory academic programme."
+        lead="Five residential colleges sit on the NUSSU Council. A college mixes living with a compulsory academic programme."
         breadcrumbs={<Breadcrumbs items={crumbs} />}
         actions={
           <>
@@ -79,7 +79,7 @@ export default function CollegesPage() {
             student residences. Colleges have a compulsory meal plan and a compulsory academic programme, which is not required for exchange students. They also
             run hostel activities and have common and shared toilets. Only Ridge View has both single and double rooms.
           </p>
-          <p>The NUSSU About page lists the four colleges below as associate bodies.</p>
+          <p>The NUSSU About page lists CAPT, RC4, Tembusu and Ridge View as associate bodies, and NUSSU has confirmed Acacia College as the fifth.</p>
         </Prose>
       </Section>
 
@@ -119,6 +119,7 @@ export default function CollegesPage() {
       <RelatedLinks
         links={[
           { label: "Halls", href: "/halls", text: "The six halls of residence" },
+          { label: "Houses", href: "/houses", text: "The four NUS Houses" },
           { label: "Freshman guide", href: "/freshman-guide", text: "Camps and events from June to August" },
           { label: "Open House", href: "/open-house", text: "Meet residents and ask your questions" },
           { label: "About NUSSU", href: "/about", text: "Who the associate bodies are" },

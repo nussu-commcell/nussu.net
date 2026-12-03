@@ -168,7 +168,8 @@ export default function OpenHousePage() {
         links={[
           { label: "Freshman guide", href: "/freshman-guide", text: "Camps and events from June to August" },
           { label: "Halls", href: "/halls", text: "The six halls of residence" },
-          { label: "Residential colleges", href: "/colleges", text: "CAPT, RC4, Tembusu and Ridge View" },
+          { label: "Houses", href: "/houses", text: "Helix, LightHouse, Pioneer and Valour" },
+          { label: "Residential colleges", href: "/colleges", text: "CAPT, RC4, Tembusu, Ridge View and Acacia" },
           { label: "Campus tour", href: "/campus-tour", text: "Visit on another day" },
           { label: "Freshman", href: "/freshman", text: "NUSSU's page for new students" },
         ]}

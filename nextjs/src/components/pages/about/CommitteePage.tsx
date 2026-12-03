@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Page } from "@/components/shell/Page";
 import { FEEDBACK_URL } from "@/components/shell/data";
 import {
@@ -15,6 +16,7 @@ import {
   faqSchema,
 } from "@/components/ds";
 import { EVENT_LINES, relatedCommittees, type Committee } from "@/content/committees";
+import { posts } from "@/content/blog";
 import { workBySlug } from "@/content/work";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import { Rich, faqEntries, plain } from "./rich";
@@ -31,9 +33,11 @@ export function CommitteePage({ committee: c }: { committee: Committee }) {
     { label: c.name },
   ];
   const faq = faqEntries(c.faq);
+  const isUnit = c.kind === "NUSSU unit";
   const info = [
-    { label: "Part of", value: c.cell },
+    ...(c.cell ? [{ label: "Part of", value: c.cell }] : [{ label: "Type", value: isUnit ? "NUSSU unit" : "NUSSU committee" }]),
     ...(c.led ? [{ label: "Led by", value: c.led }] : []),
+    ...(c.overseenBy ? [{ label: "Overseen by", value: c.overseenBy }] : []),
     { label: "For", value: c.serves },
   ];
   const org = {
@@ -51,7 +55,7 @@ export function CommitteePage({ committee: c }: { committee: Committee }) {
     <Page laptop current="/about">
       <JsonLd data={[breadcrumbSchema(crumbs, path), faqSchema(faq), org]} />
 
-      <PageIntro variant="article" eyebrow="Committee" title={c.name} lead={firstSentence(c.intro)} breadcrumbs={<Breadcrumbs items={crumbs} />} />
+      <PageIntro variant="article" eyebrow={isUnit ? "Unit" : "Committee"} title={c.name} lead={firstSentence(c.intro)} breadcrumbs={<Breadcrumbs items={crumbs} />} />
 
       <Section name="Overview" top="none">
         <InfoList items={info} />
@@ -67,6 +71,35 @@ export function CommitteePage({ committee: c }: { committee: Committee }) {
           </p>
         </Prose>
       </Section>
+
+      {c.activity && c.activity.length > 0 && (
+        <Section name="Recent activity">
+          <Prose>
+            <p>From NUSSU&apos;s weekly emails, 2024 to 2026. The dates link to the issue that carries each item.</p>
+            <ul>
+              {c.activity.map((a) => (
+                <li key={a.text}>
+                  {a.text}{" "}
+                  <span>
+                    (
+                    {a.codes.map((code, i) => {
+                      const post = posts.find((p) => p.code === code);
+                      const label = post ? post.date : code;
+                      return (
+                        <span key={code}>
+                          {i > 0 && ", "}
+                          {post ? <Link href={`/blog/${post.slug}`}>{label}</Link> : label}
+                        </span>
+                      );
+                    })}
+                    )
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </Prose>
+        </Section>
+      )}
 
       {c.events.length > 0 && (
         <Section name="Events">
@@ -134,7 +167,7 @@ export function CommitteePage({ committee: c }: { committee: Committee }) {
         bottom="default"
         links={[
           ...siblings.map((s) => ({ label: s.name, href: `/committees/${s.slug}`, text: firstSentence(s.intro) })),
-          { label: "All committees", href: "/committees", text: "The committees and cells that make up NUSSU." },
+          { label: "All committees", href: "/committees", text: "The committees, cells and units that make up NUSSU." },
           { label: "About NUSSU", href: "/about", text: "The Executive Committee, funds and constituent clubs." },
         ]}
       />

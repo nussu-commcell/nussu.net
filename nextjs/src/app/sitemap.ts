@@ -4,6 +4,7 @@ import { clubs } from "@/content/clubs";
 import { colleges } from "@/content/colleges";
 import { committees } from "@/content/committees";
 import { halls } from "@/content/halls";
+import { houses } from "@/content/houses";
 import { work } from "@/content/work";
 import { SITE_URL } from "@/lib/site";
 
@@ -21,6 +22,7 @@ const entries: [string, number][] = [
   // Hubs and guides
   ["/clubs", 0.8],
   ["/halls", 0.8],
+  ["/houses", 0.8],
   ["/colleges", 0.8],
   ["/committees", 0.8],
   ["/events", 0.8],
@@ -45,6 +47,7 @@ const entries: [string, number][] = [
   // Entity pages
   ...clubs.map((c): [string, number] => [`/clubs/${c.slug}`, 0.6]),
   ...halls.map((h): [string, number] => [`/halls/${h.slug}`, 0.6]),
+  ...houses.map((h): [string, number] => [`/houses/${h.slug}`, 0.6]),
   ...colleges.map((c): [string, number] => [`/colleges/${c.slug}`, 0.6]),
   ...committees.map((c): [string, number] => [`/committees/${c.slug}`, 0.6]),
   // Events and posts

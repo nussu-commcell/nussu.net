@@ -41,7 +41,7 @@ const ways = [
     href: "/work/union-camp",
     title: "Union Camp",
     mark: "Union Camp",
-    text: "One of the largest inter-faculty camps at NUS. NUSSU called for its 2025 organising committee to plan the camp for incoming freshmen.",
+    text: "One of the largest inter-faculty camps at NUS, held from 11 to 13 July in 2025 and 2026. NUSSU calls for an organising committee to plan the camp for incoming freshmen.",
   },
   {
     href: "/clubs",
@@ -53,13 +53,13 @@ const ways = [
     href: "/clubs/community-service",
     title: "Volunteering",
     mark: "Volunteer",
-    text: "The Students' Community Service Club runs regular volunteering programmes and special projects. Through RAG & Flag, thousands of students flag for the Community Chest each year.",
+    text: "The Students' Community Service Club runs regular volunteering programmes and special projects. Through RAG & Flag, close to 2,400 students flagged in 2026 for 16 social service agencies.",
   },
   {
     href: "/halls",
-    title: "Halls and colleges",
+    title: "Halls, Houses and colleges",
     mark: "Halls",
-    text: "Halls and colleges run their own committees, camps and games.",
+    text: "Halls, Houses and colleges run their own committees, camps and games.",
   },
   {
     href: "/funding",
@@ -72,6 +72,7 @@ const ways = [
 const faq = faqEntries([
   { q: "Where do I hear about recruitment?", a: "Each committee announces its calls on Instagram: @nussuwelfare, @nusstudentlife, @nussubizcom and @nussutheridge. See [Committees](/committees)." },
   { q: "Who can join NUSSU?", a: "Union membership is for full-time undergraduates under NUS Regulation 9. See the [FAQ](/faq) for how membership works." },
+  { q: "Is there a paid role?", a: "Yes. The NUSSU Tourist Taskforce hires Student Associates, a paid role. See the [Campus guide](/campus-guide)." },
   { q: "How do I start my own project?", a: "Student groups can apply for Council Funding and Space Credits. See [Funding](/funding)." },
 ]);
 
@@ -93,6 +94,16 @@ export default function GetInvolvedPage() {
             <EntityCard key={w.href} href={w.href} title={w.title} text={w.text} mark={w.mark} />
           ))}
         </CardGrid>
+      </Section>
+
+      <Section name="Paid role" width="narrow">
+        <Prose>
+          <Paras
+            items={[
+              "NUSSU also hires Student Associates for its Tourist Taskforce, a paid role at $20 an hour. In January 2025, 40 were deployed for 1,082 hours, and 52 were recruited. They manage crowd flow at busy food courts, bus stops and shuttle buses, check passes at restricted areas and talk to private tour groups about campus policies. NUSSU hired again in June and July 2025. See the [Campus guide](/campus-guide) for the visitor rules.",
+            ]}
+          />
+        </Prose>
       </Section>
 
       <Section name="Contact">

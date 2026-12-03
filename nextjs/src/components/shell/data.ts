@@ -45,6 +45,7 @@ export const NAV_CHILDREN: Record<string, readonly NavChild[]> = {
     { label: "FOP", href: "/fop" },
     { label: "Open House", href: "/open-house" },
     { label: "Halls", href: "/halls" },
+    { label: "Houses", href: "/houses" },
     { label: "Colleges", href: "/colleges" },
   ],
 };

@@ -19,6 +19,7 @@ const crumbs = [{ label: "Home", href: "/" }, { label: "Campus Life", href: "/ca
 const faq: FaqEntry[] = [
   { q: "Where is YIH?", a: "On the Kent Ridge campus at 31 Lower Kent Ridge Road. NUSSU is on Level 4." },
   { q: "Can I walk in as a visitor?", a: "Visitors need a licensed student tour guide. See the Campus Tour page." },
+  { q: "Is the Tourist Taskforce a paid role?", a: "Yes. NUSSU hires Student Associates for its Tourist Taskforce as a paid role." },
   {
     q: "Who can use the shuttle bus in August?",
     a: "From 3 to 21 August 2026, Internal Shuttle Bus access on weekdays from 8am to 2pm is restricted to NUS students, staff and authorised persons.",
@@ -47,7 +48,8 @@ export function CampusGuide() {
         />
         <Prose>
           <p>
-            See the <Link href="/yusof-ishak-house">Yusof Ishak House guide</Link> for what is inside the building.
+            Since the reopening on 15 October 2025, the old NUSSU Computer Lab is the NUSSU Student Lounge, open to all students from 9am to 6pm. See the{" "}
+            <Link href="/yusof-ishak-house">Yusof Ishak House guide</Link> for what is inside the building.
           </p>
         </Prose>
       </Section>
@@ -89,6 +91,15 @@ export function CampusGuide() {
             Visitors may only tour the campus with a licensed student tour guide, either a Student Ambassador or a Student Docent. In 2026
             student-led tours were unavailable on 6 to 8 August and 12 to 14 August. Read the full notice, guidelines and downloads on the{" "}
             <Link href="/campus-tour">Campus Tour page</Link>.
+          </p>
+        </Prose>
+      </Section>
+
+      <Section name="Tourist Taskforce">
+        <Prose>
+          <p>
+            NUSSU runs a Tourist Taskforce of Student Associates, a paid role for current undergraduates at $20 an hour. In January 2025, 40 Student Associates were deployed for 1,082 hours, and 52 were recruited. They manage crowd flow at busy food courts, bus stops
+            and shuttle buses, check passes at restricted areas and talk to private tour groups about campus policies. NUSSU hired again in June and July 2025. In 2026, the visitor rules apply in Semester 1 Weeks 1 to 2 and 7 to 8. See <Link href="/get-involved">Get involved</Link> for other ways to join the team.
           </p>
         </Prose>
       </Section>

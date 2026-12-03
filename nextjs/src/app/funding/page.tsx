@@ -23,7 +23,7 @@ const faq: FaqEntry[] = [
   },
   {
     q: "When does it open?",
-    a: "The 2026 round was open until 31 August 2026. Amounts and dates reset each academic year, so check the Resources page for the next round.",
+    a: "The 2026 round was open until 31 August 2026. NUSSU has confirmed that the funds run again in AY2026/27 at the same times of year: the Resilience Fund opens in early February, and Council Funding and Space Credits stay open until 31 August. Check the Resources page each term for the exact dates.",
   },
   {
     q: "Can I get Adobe Creative Cloud through NUSSU?",
@@ -101,6 +101,17 @@ export default function FundingPage() {
         </Prose>
       </Section>
 
+      <Section name="Amounts">
+        <Prose>
+          <ul>
+            <li>Students&rsquo; Fund: awards of $300 to $1,000. NUSSU gave $90,000 to 226 students in the 45th term and pledged up to $100,000 in the 46th. The per capita income limit rose from $1,000 to $1,100 in April 2025. Applications for AY2025/26 ran from 26 March to 26 April 2026, with tiers based on academic record, extracurricular contribution and need.</li>
+            <li>Resilience Fund: up to $400 for online course certifications. More than 30 students received about $10,000 in the 47th term.</li>
+            <li>Canva: 50 or more Canva Business licences for constituent club leaders from AY2026/27.</li>
+          </ul>
+          <p>The windows differ a little each year, so NUSSU confirms each one every term.</p>
+        </Prose>
+      </Section>
+
       <Section name="Zoom Premium">
         <Prose>
           <p>
@@ -141,6 +152,7 @@ export default function FundingPage() {
 
       <Section name="How to apply">
         <Prose>
+          <p>NUSSU has confirmed that the funds run again in AY2026/27 at the same times of year: the Resilience Fund opens in early February, and Council Funding and Space Credits stay open until 31 August.</p>
           <p>
             Applications run through the forms linked on the{" "}
             <a href="/resources">Resources page</a>. Read each scheme&rsquo;s

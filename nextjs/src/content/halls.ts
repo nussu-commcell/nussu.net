@@ -1,6 +1,6 @@
 // Halls of residence on the NUSSU Council. Facts come from docs/research/entities.json, each with a source URL.
 // Leftover gaps stay in `todo` and are never rendered.
-export type Hub = "halls" | "colleges";
+export type Hub = "halls" | "colleges" | "houses";
 export type Sourced = { text: string; source: string };
 export type Link = { label: string; url: string };
 
@@ -9,7 +9,7 @@ export type Entity = {
   slug: string;
   name: string;
   short: string;
-  kind: "hall of residence" | "residential college";
+  kind: "hall of residence" | "residential college" | "house";
   serves: string;
   intro: string;
   /** What it is and does: specific to this body, one sentence each. */
@@ -28,6 +28,9 @@ export type Entity = {
   seo: { title: string; description: string };
   updated: string;
 };
+
+/** Intro without the closing "and a NUSSU associate body" clause, for cards and short lists. */
+export const plainIntro = (s: string) => s.replace(/ and,? (as confirmed by NUSSU, )?a NUSSU associate body\.$/, ".");
 
 export const OSA_OPTIONS = "https://osa.nus.edu.sg/accommodation/hostel-options/";
 export const NUSSU_ABOUT = "https://nussu.net/about";

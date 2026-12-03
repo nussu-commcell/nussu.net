@@ -24,7 +24,9 @@ const sources = [
   "Early years: [Yeo Kim Wah, Student Politics in University of Malaya, 1949-51](https://www.cambridge.org/core/journals/journal-of-southeast-asian-studies/article/student-politics-in-university-of-malaya-194951/5034ADFD9E27572BF7214B62AB4849B6)",
   "Names and the 1957 welfare week: [NUSSU Rag and Flag on Wikipedia](https://en.wikipedia.org/wiki/NUSSU_Rag_and_Flag)",
   "Orientation: [NUS Office of Student Affairs, orientation history](https://osa.nus.edu.sg/freshman-orientation-programme/history/) and [NUSSU RAG & Flag](https://osa.nus.edu.sg/event/nussu-rag-and-flag/)",
-  "NUS formed in 1980: [NUS About](https://nus.edu.sg/about)",
+  "NUS formed in 1980: [NUS About](https://nus.edu.sg/about) and [NUS Bulletin](https://www.nus.edu.sg/nusbulletin/ay202324/general-information/about-nus/)",
+  "University of Singapore in 1962: [NUS, Founded by the community](https://nus.edu.sg/about/founded-by-the-community). Nanyang University's last convocation: [NUS FASS](https://fass.nus.edu.sg/srn/2022/08/30/30972/)",
+  "RAG & Flag totals: [NUS News, 2022](https://news.nus.edu.sg/colour-and-carnival-energy-nussu-rag--flag-day-returns-in-person-after-a-three-year-hiatus/), [2024](https://news.nus.edu.sg/nus-students-raise-more-than-s212000-for-charities-through-nussu-rag--flag-2024/), [2025](https://news.nus.edu.sg/nus-students-raise-close-to-s260000-for-charities-through-nussu-rag--flag-2025/) and [2026](https://news.nus.edu.sg/nus-students-raise-over-s330000-to-uplift-communities-through-the-68th-rag--flag-day/)",
   "Second female President: [NUS News](https://news.nus.edu.sg/nus-students-union-elects-second-female-president/)",
   "Yusof Ishak House reopening: [NUS News](https://news.nus.edu.sg/yusof-ishak-house-reopens-as-the-epicentre-of-student-life-at-nus/) and [YIH reopening](/yih-reopening)",
 ];
@@ -58,7 +60,7 @@ export default function HistoryPage() {
             items={[
               "The NUS Students' Union traces its roots to 1949, the year the University of Malaya began in Singapore. The University came into being on 8 October 1949, from the merger of the King Edward VII College of Medicine (founded 1905) and Raffles College (founded 1928).",
               "Students formed the University of Malaya Students' Union (UMSU) at once. James Puthucheary was named its first secretary-general on 22 November 1949. Historians have studied the union's early years, for example in Yeo Kim Wah's paper on student politics in the University of Malaya from 1949 to 1951.",
-              "NUSSU's [About page](/about) shows \"Since 1949\" and counts 75 years of history. NUS has a longer story of its own, and this page follows the students' union only.",
+              "NUSSU's [About page](/about) shows \"Since 1949\". Counting from the University of Malaya's opening, the union has 77 years of history in 2026. NUS has a longer story of its own, and this page follows the students' union only.",
             ]}
           />
         </Prose>
@@ -72,7 +74,10 @@ export default function HistoryPage() {
             <li>University of Singapore Students’ Union.</li>
             <li>National University of Singapore Students’ Union (NUSSU).</li>
           </ol>
-          <p>NUS was formed in 1980, when the University of Singapore merged with Nanyang University.</p>
+          <p>
+            The Singapore division of the University of Malaya became the autonomous University of Singapore on 1 January 1962. NUS was formed on 8 August 1980,
+            when the University of Singapore merged with Nanyang University. Nanyang University held its last convocation on 16 August 1980.
+          </p>
         </Prose>
       </Section>
 
@@ -82,6 +87,7 @@ export default function HistoryPage() {
             items={[
               "In 1957 the 9th Student Union Executive Committee, led by President Frederick Samuel, planned the first Students' Welfare Week for November 1957. The patron was Tunku Abdul Rahman, then Prime Minister of the Federation of Malaya. The week included a forum on the student's role in society, a blood donation campaign, a mega concert, a Flag Day and a procession of floats through the city. Flag Day proceeds went to the Singapore Association for the Deaf and Dumb, the Marymount Vocational School for Girls and a Johor project for children.",
               "That grew into NUSSU RAG & Flag, started in 1958 or 1959 depending on the source, and described by NUS as an annual signature orientation event since 1958. It supports the Community Chest. The project split into two events, Flag and Rag, in the 1980s. Rag Day stayed on campus from the 1980s, and in 2007 the Rag procession returned to the city.",
+              "In recent years the totals have grown. RAG & Flag raised close to S$230,000 in 2022, when it returned in person after a three-year hiatus, more than S$212,000 in 2024, close to S$260,000 in 2025 and more than S$330,000 in 2026, the 68th edition. Over 17 years it has raised over S$5.2 million.",
               "Read about the event today on the [RAG & Flag page](/work/rag-flag).",
             ]}
           />
@@ -104,10 +110,26 @@ export default function HistoryPage() {
         <Prose>
           <Bullets
             items={[
+              "1962. The University of Singapore becomes autonomous, on 1 January.",
+              "1980. NUS is formed on 8 August, from the University of Singapore and Nanyang University.",
               "2007. The Rag procession returns to the city.",
+              "2022. RAG & Flag returns in person after a three-year hiatus, raising close to S$230,000.",
               "2020. NUS reports that its students' union elected a second female President.",
               "2025. On 15 October, Yusof Ishak House reopens after a three-year rejuvenation, and NUSSU is based there. NUSSU marks the day with a history exhibit, \"Blueprints of the Union: The People, The Moments, Our Legacy\", that traces the Union's milestones, faces and defining moments through the decades. See the [YIH reopening](/yih-reopening).",
-              "2026. The 47th NUSSU Executive Committee leads RAG & Flag, Union Camp, Student Life Fair and Supernova.",
+              "2026. The 47th NUSSU Executive Committee led RAG & Flag, Union Camp, Student Life Fair and Supernova. RAG & Flag raises more than S$330,000, which qualified for the SG Gives Matching Grant. The 47th term ended after HallowNUS on 30 October 2026, and the 48th Executive Committee has not yet been named.",
+            ]}
+          />
+        </Prose>
+      </Section>
+
+      <Section name="Terms">
+        <Prose>
+          <Paras
+            items={[
+              "Each Executive Committee (Exco) serves a term and sets a vision for it. Huang Ziwei was the 45th President, and the term ended on 30 September 2024 under the visions IncludiNUS and EnrichiNUS. Sean Pang Kai Xiong was the 46th President, with the vision \"For Students, By Students\" and three pillars: Student Welfare, Internships & Career, and Student Life. Stephen Chen Zhi Peng is the 47th President, with the vision \"A Union with You and I\": United, Needs-focused and Inclusive.",
+              "The 46th term ran cells for the Presidency, Student Life, Welfare, Communications, Internal affairs, Relations (renamed External by 2025), the Secretariat and Finance, which included NUSSU Venture Enterprise.",
+              "Policy wins reported to students include an enhanced S/U option for the AY2025/26 intake, proposed to the University on 28 October 2024, lower minimart prices on essentials (August 2026), wider University Health Scheme cover in exam periods and \"spent records\" for minor disciplinary offences (September 2026).",
+              "An Exco is made up of the constitutional position holders, the Exco representatives elected by each faculty and non-faculty club, co-opted members recruited by application, and the members of NUSSU committees. Students at large do not vote. See the [FAQ](/faq).",
             ]}
           />
         </Prose>
@@ -117,7 +139,7 @@ export default function HistoryPage() {
         <Prose>
           <Paras
             items={[
-              "NUSSU represents every full-time undergraduate, runs the biggest student events at NUS, offers funds and services to students and student groups, and sits in Yusof Ishak House. It has 14 constituent clubs and ten associate bodies, six halls and four colleges. See the [About page](/about) and the [FAQ](/faq).",
+              "NUSSU represents every full-time undergraduate, runs the biggest student events at NUS, offers funds and services to students and student groups, and sits in Yusof Ishak House. It has 14 constituent clubs and 15 associate bodies: six halls, four Houses and five colleges. See the [About page](/about) and the [FAQ](/faq).",
             ]}
           />
         </Prose>

@@ -18,7 +18,7 @@ import {
   type FaqEntry,
 } from "@/components/ds";
 import { pageMeta } from "@/components/pages/freshman/meta";
-import { OSA_OPTIONS, halls } from "@/content/halls";
+import { OSA_OPTIONS, halls, plainIntro } from "@/content/halls";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = pageMeta({
@@ -32,13 +32,13 @@ const crumbs = [{ label: "Home", href: "/" }, { label: "Freshman", href: "/fresh
 
 const faq: FaqEntry[] = [
   { q: "How many halls does NUS have?", a: "Six halls of residence: Eusoff, Kent Ridge, King Edward VII, Raffles, Sheares and Temasek." },
-  { q: "Are halls part of NUSSU?", a: "The six halls and four residential colleges are listed on the NUSSU About page as associate bodies." },
+  { q: "Are halls part of NUSSU?", a: "Yes. The six halls are listed on the NUSSU About page as associate bodies, together with residential colleges. NUSSU has also confirmed the four Houses and Acacia College." },
   { q: "Who handles hostel applications?", a: "The NUS Office of Student Affairs (OSA), not NUSSU." },
   { q: "Is a meal plan compulsory?", a: "OSA lists a compulsory meal plan for halls of residence and for residential colleges." },
   { q: "Which hall is best?", a: "That depends on what you want. Compare the pages here, watch each hall's virtual tour and talk to residents at Open House." },
 ];
 
-const text = (s: string) => s.replace(/ and a NUSSU associate body\.$/, ".");
+const text = plainIntro;
 
 export default function HallsPage() {
   return (
@@ -80,8 +80,9 @@ export default function HallsPage() {
             residences. Living on campus puts you close to classes, sports facilities and libraries, in a multinational community.
           </p>
           <p>
-            NUSSU lists ten associate bodies on its About page: the six halls below and four <Link href="/colleges">residential colleges</Link>. Halls compete in the
-            Inter-Hall Games, take part in RAG &amp; Flag and run their own orientation camps.
+            NUS has six halls of residence, four <Link href="/houses">Houses</Link> and five <Link href="/colleges">residential colleges</Link>. All fifteen sit on
+            the NUSSU Council as associate bodies: the About page lists the six halls and four colleges, and NUSSU has confirmed the four Houses and Acacia College.
+            Halls compete in the Inter-Hall Games, take part in RAG &amp; Flag and run their own orientation camps.
           </p>
         </Prose>
       </Section>
@@ -175,7 +176,8 @@ export default function HallsPage() {
 
       <RelatedLinks
         links={[
-          { label: "Residential colleges", href: "/colleges", text: "CAPT, RC4, Tembusu and Ridge View" },
+          { label: "Houses", href: "/houses", text: "Helix, LightHouse, Pioneer and Valour" },
+          { label: "Residential colleges", href: "/colleges", text: "CAPT, RC4, Tembusu, Ridge View and Acacia" },
           { label: "Freshman guide", href: "/freshman-guide", text: "Camps and events from June to August" },
           { label: "Open House", href: "/open-house", text: "Meet residents and ask your questions" },
           { label: "About NUSSU", href: "/about", text: "Who the associate bodies are" },

@@ -173,8 +173,8 @@ export default function StudentSupportPage() {
             </li>
           </ul>
           <p>
-            Dates and amounts reset each academic year. Check the{" "}
-            <a href="/resources">Resources page</a> for the next round, and see{" "}
+            NUSSU has confirmed that these funds run again in AY2026/27 at the same times of year. Check the{" "}
+            <a href="/resources">Resources page</a> for the exact dates, and see{" "}
             <a href="/welfare">Welfare</a> and <a href="/funding">Funding</a>.
           </p>
         </Prose>

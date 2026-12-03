@@ -14,7 +14,8 @@ export const HUB_GUIDES: Record<"/about" | "/freshman" | "/campus-life" | "/reso
     { label: "Freshman guide", href: "/freshman-guide", text: "Your first weeks at NUS" },
     { label: "Open House", href: "/open-house", text: "Visit NUS and meet the Union" },
     { label: "Halls", href: "/halls", text: "The six NUS halls" },
-    { label: "Colleges", href: "/colleges", text: "The four residential colleges" },
+    { label: "Houses", href: "/houses", text: "Helix, LightHouse, Pioneer and Valour" },
+    { label: "Colleges", href: "/colleges", text: "The five residential colleges" },
   ],
   "/campus-life": [
     { label: "Clubs", href: "/clubs", text: "The 14 constituent clubs" },

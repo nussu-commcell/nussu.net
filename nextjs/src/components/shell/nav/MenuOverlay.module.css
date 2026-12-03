@@ -133,20 +133,34 @@
     padding: 150px 0 0;
   }
   .holder {
+    gap: 40px;
     max-width: 730px;
     padding: 0 0 30px;
   }
+  /* The widest label ("YIH Reopening", 379px at 56px) plus the 50px hover slide must fit, or the Feedback link meets it. */
   .left {
-    flex: 1 0 0;
-    max-width: 45%;
+    flex: none;
+    max-width: none;
+    width: 430px;
   }
   .right {
     flex-direction: column;
+    min-width: 0;
   }
   .address {
     flex: none;
     min-width: 200px;
     width: 100%;
+  }
+  /* Feedback link above the address: side by side they need more than the 300px left beside the labels. */
+  .address {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+    justify-content: flex-end;
+  }
+  .contact {
+    padding-bottom: 0;
   }
 }
 
@@ -158,20 +172,32 @@
     padding: 150px 0 0;
   }
   .bp3 .holder {
+    gap: 40px;
     max-width: 730px;
     padding: 0 0 30px;
   }
   .bp3 .left {
-    flex: 1 0 0;
-    max-width: 45%;
+    flex: none;
+    max-width: none;
+    width: 430px;
   }
   .bp3 .right {
     flex-direction: column;
+    min-width: 0;
   }
   .bp3 .address {
     flex: none;
     min-width: 200px;
     width: 100%;
+  }
+  .bp3 .address {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+    justify-content: flex-end;
+  }
+  .bp3 .contact {
+    padding-bottom: 0;
   }
 }
 

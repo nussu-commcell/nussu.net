@@ -50,7 +50,7 @@ const signature: Signature[] = [
   {
     slug: "union-camp",
     title: "Union Camp",
-    tag: "11 to 13 July 2025",
+    tag: "11 to 13 July 2026",
     text: "One of the largest inter-faculty camps at NUS, built to help freshmen make friends across faculties.",
   },
 ];
@@ -89,6 +89,7 @@ const event = (name: string, startDate: string, endDate: string | undefined, pla
 
 export function EventsHub() {
   const schema = [
+    event("NUSSU Union Camp 2026", "2026-07-11", "2026-07-13", "Across NUS campus", `${SITE_URL}/work/union-camp`),
     event("NUSSU RAG Day 2026", "2026-08-08", undefined, "UTown Town Green, NUS", `${SITE_URL}/work/rag-flag`),
     event("NUSSU Student Life Fair 2026", "2026-08-12", "2026-08-13", "UTown, NUS", `${SITE_URL}/work/student-life-fair`),
     event("Supernova: Rising Star 2026", "2026-08-14", undefined, "UTown Green, NUS", `${SITE_URL}/work/supernova`),
@@ -118,9 +119,26 @@ export function EventsHub() {
             { label: "RAG Day", value: "8 August 2026, UTown Town Green" },
             { label: "Student Life Fair", value: "12 and 13 August 2026, UTown" },
             { label: "Supernova", value: "14 August 2026, UTown Green" },
-            { label: "Union Camp", value: "11 to 13 July in 2025, across campus" },
+            { label: "Union Camp", value: "11 to 13 July 2026, across campus, the same dates as 2025" },
+            { label: "SPARKFEST", value: "2 September 2026, Town Plaza, UTown" },
+            { label: "HallowNUS", value: "30 October 2026, Town Plaza" },
           ]}
         />
+      </Section>
+
+      <Section name="Charity totals" width="narrow">
+        <Prose>
+          <p>RAG &amp; Flag has raised more every year since 2024. These are the totals as NUS News published them. The 2026 total qualified for the SG Gives Matching Grant.</p>
+          <ul>
+            <li>2026: more than S$330,000, with close to 2,400 flaggers and more than 2,000 performers.</li>
+            <li>2025: close to S$260,000, with more than 1,500 flaggers and 2,000 performers.</li>
+            <li>2024: more than S$212,000, with about 1,300 flaggers and 1,400 performers.</li>
+            <li>2022: close to S$230,000, when the event returned in person after three years.</li>
+          </ul>
+          <p>
+            Over 17 years, RAG &amp; Flag has raised over S$5.2 million. See <Link href="/work/rag-flag">RAG &amp; Flag</Link> for the beneficiaries and sources.
+          </p>
+        </Prose>
       </Section>
 
       <Section name="Welfare">
@@ -152,6 +170,15 @@ export function EventsHub() {
               Inter-Hall Games, run by the six <Link href="/halls">halls</Link>.
             </li>
           </ul>
+        </Prose>
+      </Section>
+
+      <Section name="Earlier years" width="narrow">
+        <Prose>
+          <p>
+            In 2024, the Student Life Fair ran on 14, 15 and 16 August with 200 or more CCAs, RAG Day was on 10 August and Supernova on 16 August, from 6:15pm to
+            10:30pm. NUSSU gave out more than 15,000 exam welfare packs and coordinated 81 freshmen orientation camps in the 47th term.
+          </p>
         </Prose>
       </Section>
 

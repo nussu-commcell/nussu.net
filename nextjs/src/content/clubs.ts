@@ -44,6 +44,10 @@ export const clubs: Club[] = [
       {
         "text": "FASS Club members helped run the FASS@CHS Open House in 2023, together with FASS student ambassadors and 18 other FASS student societies.",
         "source": "https://fass.nus.edu.sg/?p=23744"
+      },
+      {
+        "text": "Past FASS Club freshman projects were Arts Camp, Arts O'Week and Arts Rag (the FASS version of RAG & Flag), with Arts Flag. These come from 2014 to 2022 sources.",
+        "source": "https://www.nus-cnm.com/post/nus-fass-freshmen-orientation-programme-2022"
       }
     ],
     "flagship": [],
@@ -51,6 +55,10 @@ export const clubs: Club[] = [
       {
         "label": "Club website",
         "url": "https://fassclub.org"
+      },
+      {
+        "label": "NUSync page",
+        "url": "https://nusync.nus.edu.sg/FASSClub/club_signup"
       }
     ],
     "join": "FASS students are members automatically. To get updates and event news, follow the club through its website. Committee roles open each year.",
@@ -92,18 +100,31 @@ export const clubs: Club[] = [
         "source": "https://www.nus.edu.sg/alumnet/events/results/nus-bizad-charity-run-2026"
       },
       {
-        "text": "The 2026 Freshman Orientation Programme lists an NUS Business Camp (NBC) that aims to build the Bizad spirit among freshmen, and a Business Pre-RAG Camp. The listing does not name the organiser here.",
+        "text": "The club runs the NUS Business Camp (NBC), which aims to build the Bizad spirit among freshmen. The 2026 Freshman Orientation Programme also lists a Business Pre-RAG Camp, and the listing does not name its organiser.",
         "source": "https://osa.nus.edu.sg/freshman-orientation-programme/"
+      },
+      {
+        "text": "The 2026 Bizad Charity Run is the 16th. Its beneficiaries are the NUSBSA Bursary, the Student Experience Fund and Youth Guidance Outreach Services.",
+        "source": "https://www.nus.edu.sg/alumnet/events/results/nus-bizad-charity-run-2026"
       }
     ],
     "flagship": [
       {
         "text": "Bizad Charity Run, with the NUS Business School Alumni Association",
         "source": "https://www.nus.edu.sg/alumnet/events/results/nus-bizad-charity-run-2026"
+      },
+      {
+        "text": "NUS Business Camp (NBC)",
+        "source": "https://osa.nus.edu.sg/freshman-orientation-programme/"
       }
     ],
-    "links": [],
-    "join": "Business School students are members automatically. Ask the club how to join a committee or subcommittee.",
+    "links": [
+      {
+        "label": "Bizad Charity Run site",
+        "url": "https://www.bizadcharityrun.com"
+      }
+    ],
+    "join": "Business School students are members automatically. Ask the club how to join a committee or subcommittee, and watch NUSSU's weekly emails for the Bizad Charity Run.",
     "keyword": {
       "primary": "nus business club",
       "volume": 10
@@ -176,6 +197,10 @@ export const clubs: Club[] = [
       {
         "label": "Telegram announcements",
         "url": "https://t.me/nuscomputingclub"
+      },
+      {
+        "label": "Club website",
+        "url": "https://www.nuscomputing.com/"
       }
     ],
     "join": "SoC undergraduates are members automatically. The club's Telegram channel has posted subcommittee recruitment for publicity, welfare and academic liaison roles.",
@@ -278,6 +303,14 @@ export const clubs: Club[] = [
       {
         "text": "A Pro Bono Week site (2023 edition) is hosted under the club's domain.",
         "source": "https://pbg.nuslawclub.com/"
+      },
+      {
+        "text": "The club's own site says it has 8 subsidiary clubs, the Freshmen Orientation Central Committee (FOCC) and interest groups. The subsidiary clubs are not named on the page.",
+        "source": "https://nuslawclub.com"
+      },
+      {
+        "text": "The Law Club Management Committee (LCMC) has Arts, Events, Internal Affairs, Publicity, Sports and Welfare sections.",
+        "source": "https://nuslawclub.com"
       }
     ],
     "flagship": [
@@ -290,6 +323,18 @@ export const clubs: Club[] = [
       {
         "label": "Club website",
         "url": "https://nuslawclub.com"
+      },
+      {
+        "label": "Instagram @nuslawclub",
+        "url": "https://www.instagram.com/nuslawclub"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://sg.linkedin.com/company/nus-law-club"
+      },
+      {
+        "label": "President's mailbox",
+        "url": "mailto:president@nuslawclub.com"
       }
     ],
     "join": "Law students are members automatically. See the club website for current events and committee information.",
@@ -321,11 +366,11 @@ export const clubs: Club[] = [
   },
   {
     "slug": "medicine-and-nursing",
-    "name": "Medicine & Nursing Club",
+    "name": "Medicine and Nursing Club",
     "short": "MedNurse Club",
     "kind": "faculty club",
     "serves": "Medicine and Nursing students at the Yong Loo Lin School of Medicine",
-    "intro": "The Medicine & Nursing Club, also known as the Students' Medical Club or MedNurse Club, represents Medicine and Nursing students at the Yong Loo Lin School of Medicine and in NUSSU.",
+    "intro": "The Medicine and Nursing Club, or MedNurse Club, represents Medicine and Nursing students at the Yong Loo Lin School of Medicine and in NUSSU.",
     "facts": [
       {
         "text": "NUS Nursing describes the club as representing both Medicine and Nursing students at the school and the Union, organising signature student life events and leading faculty-wide initiatives on student interests and concerns.",
@@ -337,6 +382,10 @@ export const clubs: Club[] = [
       },
       {
         "text": "NUS Nursing students also have a Nursing Sub-Club, which runs a freshmen orientation camp in late June.",
+        "source": "https://medicine.nus.edu.sg/nursing/?p=25713"
+      },
+      {
+        "text": "The NUS Nursing Sub-Club has an Events committee and a Welfare-Logistics committee.",
         "source": "https://medicine.nus.edu.sg/nursing/?p=25713"
       }
     ],
@@ -368,8 +417,8 @@ export const clubs: Club[] = [
     ],
     "verified": false,
     "seo": {
-      "title": "Medicine & Nursing Club (NUS)",
-      "description": "The Medicine & Nursing Club, also known as the Students' Medical Club or MedNurse Club, represents Medicine and Nursing students at the Yong Loo Lin."
+      "title": "Medicine and Nursing Club (NUS)",
+      "description": "The Medicine and Nursing Club, or MedNurse Club, represents Medicine and Nursing students at the Yong Loo Lin."
     },
     "updated": "2026-12-03"
   },
@@ -396,6 +445,18 @@ export const clubs: Club[] = [
       {
         "text": "In the 2026 programme, OSA lists the Science Faculty Induction (SCI-FI) Camp from 3 to 6 August 2026.",
         "source": "https://osa.nus.edu.sg/freshman-orientation-programme/"
+      },
+      {
+        "text": "The management committee has a Presidential Cell, Relations, Internal Affairs and Freshmen Orientation Projects. It runs 12 subcommittees, including Alumni Relations, Communications, Sports, Science Volunteer Corps, Welfare, Project Angel, Science Camp, Science Orientation Week, Receiving and Giving, Flag, FOPCC and Bash.",
+        "source": "https://www.nussciencelife.com/welfare"
+      },
+      {
+        "text": "Ten academic societies sit alongside the club, among them the Chemical Sciences Society, the Life Sciences Society, the Mathematics Society, the Physics Society and the Pharmaceutical Society.",
+        "source": "https://www.nussciencelife.com/welfare"
+      },
+      {
+        "text": "The club distributes the Exam Welfare Pack each semester before finals, made with NUSSU and sponsors.",
+        "source": "https://www.nussciencelife.com/welfare"
       }
     ],
     "flagship": [
@@ -412,7 +473,32 @@ export const clubs: Club[] = [
         "source": "https://www.science.nus.edu.sg/event/science-club-stepup-charity-run-walk-flag/"
       }
     ],
-    "links": [],
+    "links": [
+      {
+        "label": "Instagram @nussciclub",
+        "url": "https://www.instagram.com/nussciclub"
+      },
+      {
+        "label": "Welfare Instagram @nussciencewelfare",
+        "url": "https://www.instagram.com/nussciencewelfare"
+      },
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/nus.science.club"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/NUSScienceClub"
+      },
+      {
+        "label": "Club website",
+        "url": "https://www.nussciencelife.com"
+      },
+      {
+        "label": "Email",
+        "url": "mailto:nusscienceclub@u.nus.edu"
+      }
+    ],
     "join": "Science students are members automatically. Orientation and committee sign-ups are announced through the faculty and the club's channels.",
     "keyword": {
       "primary": "nus science club",
@@ -468,6 +554,14 @@ export const clubs: Club[] = [
       {
         "text": "CDE's student life space, CDE To-Gather, is at TechnoEdge Level 3.",
         "source": "https://cde.nus.edu.sg/?p=1972"
+      },
+      {
+        "text": "The club was established in 2022, from the merger of the Students' Engineering Club (Engin Club) and the Students' Design and Environment Club (DE Club).",
+        "source": "https://cde.nus.edu.sg/student-life/cde_club"
+      },
+      {
+        "text": "Sub-clubs on the CDE site: the Materials Science and Engineering Club, the Civil Engineering Club, the Engineering Science Programme sub-club, the Electrical & Computer Engineering Club and an Industrial Design Club.",
+        "source": "https://cde.nus.edu.sg/student-life/cde_club"
       }
     ],
     "flagship": [
@@ -530,10 +624,23 @@ export const clubs: Club[] = [
       {
         "text": "The Conservatory runs student-facing music programmes of its own, such as Soundbites, where students programme their own concerts, and Wednesday Noon Recitals. These are Conservatory programmes, not club events.",
         "source": "https://www.ystmusic.nus.edu.sg/event/soundbites-090326"
+      },
+      {
+        "text": "The club was set up in 2018 with the election of its first Student Management Committee. Every registered YST undergraduate is automatically a member of NUSSU and the Conservatory Club.",
+        "source": "https://ystmusic.nus.edu.sg/student-leadership"
+      },
+      {
+        "text": "Its remit covers student engagement, promoting students' interests, awareness of school policies, welfare activities and feedback on student life.",
+        "source": "https://ystmusic.nus.edu.sg/student-leadership"
       }
     ],
     "flagship": [],
-    "links": [],
+    "links": [
+      {
+        "label": "Instagram @yststudentlife",
+        "url": "https://www.instagram.com/yststudentlife/"
+      }
+    ],
     "join": "Conservatory students are members automatically.",
     "keyword": {
       "primary": "yst conservatory club",
@@ -577,6 +684,14 @@ export const clubs: Club[] = [
       },
       {
         "text": "NUSC sports clubs listed by the college include Touch Rugby, Track, Ultimate and Volleyball.",
+        "source": "https://nuscollege.nus.edu.sg/college-life/student-life"
+      },
+      {
+        "text": "The club's Presidential Directorate covers Community Engagement, Communications, Training, Alumni Relations, the NUSC Wiki and the NUSC Mascot. A Secretariat supports the committee.",
+        "source": "https://nuscollege.nus.edu.sg/college-life/student-life"
+      },
+      {
+        "text": "Interest groups listed by the college include NUSC Ultimate, Volleyball, Track, Netball, Touch Rugby, Mandopop, Philosophy Club, NUSCinema, Salam and NUSCamera.",
         "source": "https://nuscollege.nus.edu.sg/college-life/student-life"
       }
     ],
@@ -637,6 +752,10 @@ export const clubs: Club[] = [
       {
         "text": "The Inter-Hall Games are run by the six halls, not by the club.",
         "source": "https://temasek.nus.edu.sg/event/ihg/"
+      },
+      {
+        "text": "OSA says the club has 18 member groups and five signature events. The page does not list them, and Sports Club Day 2024 grouped the groups into land, indoor, water and martial arts.",
+        "source": "https://osa.nus.edu.sg/experience-communities/sports"
       }
     ],
     "flagship": [
@@ -649,6 +768,22 @@ export const clubs: Club[] = [
       {
         "label": "OSA IFG page",
         "url": "https://osa.nus.edu.sg/event/inter-faculty-games-ifg/"
+      },
+      {
+        "label": "Instagram @runnus",
+        "url": "https://www.instagram.com/runnus/"
+      },
+      {
+        "label": "Instagram @sunnus_official",
+        "url": "https://www.instagram.com/sunnus_official/"
+      },
+      {
+        "label": "Instagram @nussportscamp",
+        "url": "https://www.instagram.com/nussportscamp/"
+      },
+      {
+        "label": "Instagram @official_ifg",
+        "url": "https://www.instagram.com/official_ifg/"
       }
     ],
     "join": "Membership is optional. Watch NUSync for organising committee recruitment each year.",
@@ -709,7 +844,24 @@ export const clubs: Club[] = [
         "source": "https://osa.nus.edu.sg/stories/overdrive-2026"
       }
     ],
-    "links": [],
+    "links": [
+      {
+        "label": "Telegram",
+        "url": "https://t.me/nuscac"
+      },
+      {
+        "label": "Instagram @NUS_CAC",
+        "url": "https://www.instagram.com/NUS_CAC/"
+      },
+      {
+        "label": "OVERDRIVE Instagram @overdrive_nuscac",
+        "url": "https://www.instagram.com/overdrive_nuscac/"
+      },
+      {
+        "label": "Supernova Instagram @nussupernova",
+        "url": "https://www.instagram.com/nussupernova/"
+      }
+    ],
     "join": "Membership is optional. CAC and the Student Life Cell recruit for Supernova each year.",
     "keyword": {
       "primary": "nus cultural activities club",
@@ -757,6 +909,14 @@ export const clubs: Club[] = [
       {
         "text": "OSA also describes CSC's annual Colours Awards for outstanding volunteers.",
         "source": "https://osa.nus.edu.sg/story/nus-students-community-service-club-brightens-lives-during-the-festive-season"
+      },
+      {
+        "text": "The club runs three kinds of project: regular volunteering programmes (for example Havenue, Yishun Reading Odyssey and TEACH!), special projects (for example Paint-A-Home and CSC Day) and exploratory programmes (LEAP, Techtonic and Helping Hands).",
+        "source": "https://nussuwebsite-broadcast.netlify.app/010124"
+      },
+      {
+        "text": "Its Community Carnival presented 13 projects in January 2025 and 8 booths in January 2026.",
+        "source": "https://nussuwebsite-broadcast.netlify.app/270125"
       }
     ],
     "flagship": [
@@ -773,7 +933,16 @@ export const clubs: Club[] = [
         "source": "https://osa.nus.edu.sg/story/nus-students-community-service-club-brightens-lives-during-the-festive-season"
       }
     ],
-    "links": [],
+    "links": [
+      {
+        "label": "Instagram @nuscsc",
+        "url": "https://www.instagram.com/nuscsc"
+      },
+      {
+        "label": "Club website",
+        "url": "https://nus-csc.org/"
+      }
+    ],
     "join": "Membership is optional. Volunteer programmes recruit each semester.",
     "keyword": {
       "primary": "nus community service club",
