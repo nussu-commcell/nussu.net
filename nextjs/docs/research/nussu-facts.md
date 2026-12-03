@@ -498,3 +498,46 @@ Every entry is in `entities.json` (`structure` and `links`) and in the club draf
 6. Instagram for the Arts & Social Sciences, Business, Dental, Design & Engineering, NUS College and Political Association clubs, and the names of the Law Club's 8 subsidiary clubs.
 7. Whether the Council vote described in 13.5 is still how constitutional position holders are chosen. 8. Which cell ISR, commIT and NVE sit under.
 9. Read the live OSA FOP FAQ page in full before publishing the three answers in 13.2.
+
+## 14. Confirmed from NUSSU's Outlook emails to students (added 3 Dec 2026)
+
+Full record with every source line: `outlook-facts.md`. Citation format: `Outlook <YYYY-MM-DD> <sender role>` (the private mail archive is not in this repo). Dates and figures are NUSSU's own words in messages to all undergraduates.
+
+Exco terms and names
+- Presidents: 45th Huang Ziwei (term ended 30 Sep 2024), 46th Sean Pang Kai Xiong, 47th Stephen Chen Zhi Peng. Outlook 2024-09-30 Union President; Outlook 2024-10-01 Union President; Outlook 2025-11-07 Union President.
+- The 46th constitutional position holders: Vice-President (Internal) Wong Chermaine; Vice-President (External) Kang Weixiang Roysten; Student Life Secretary Chew Qing Ru; Student Welfare Secretary Koh Qi Jie; Financial Secretary Huang Xiangrong;
+  General Secretary Dhanalakshmi Karthigaiselvan. The Communications Secretary was recruited. Outlook 2024-10-01 Union President.
+- The 47th list in the 7 Nov 2025 message matches the eight names on nussu.net/about. Outlook 2025-11-07 Union President.
+- The 48th Exco is not named in any email (recruitment closed 1 Nov 2026; the farewell says the 48th will share news "shortly"). Outlook 2026-10-27 Events; Outlook 2026-11-14 Union President.
+- Visions: 45th "IncludiNUS" and "EnrichiNUS"; 46th "For Students, By Students" (three pillars: Student Welfare, Internships & Career, Student Life); 47th "A Union with You and I" (United, Needs-focused, Inclusive).
+
+How the Exco is made up (answers Q8 and part of Q9)
+- An Exco is the position holders, plus Exco representatives elected by each faculty and non-faculty club, plus co-opted members recruited by application, plus members of NUSSU committees. Outlook 2024-10-01 Union President; Outlook 2025-11-07 Union President.
+- 2026 calendar: elections for student representative roles run August to September; nominations go through the clubs; a student can stand for a club's Management Committee or as a NUSSU Exco Representative. A sharing session on 12 Aug 2026 explained the process.
+  Outlook 2026-08-11 Union President.
+- The first Council meeting of the 46th term ran 21 and 22 Sep 2024, followed by Student Leaders' Onboarding on 25 Sep. Outlook 2024-10-01 Union President.
+- Cells in the 46th term: Presidential, Student Life, Welfare, Communications, Internal, Relations (renamed External by 2025), Secretariat and Finance (with NUSSU Venture Enterprise). BizCom is a subcommittee of the External Cell (confirms Q23); Welfare Projects of the Welfare Cell.
+  Outlook 2024-10-07 Events; Outlook 2026-01-19 Union President.
+
+Events
+- RAG & Flag 2026: more than $330,000 raised, qualifying for the SG Gives Matching Grant ("well over half a million dollars" effective), 2,000+ volunteers over both Flag days, RAG Day 8 Aug 2026 with Minister Desmond Lee. 2024 RAG Day was 10 Aug, theme "Back to Our Roots". Outlook 2026-08-11 Union President; Outlook 2024-08-09 Union President.
+- Student Life Fair 2024: 14, 15 and 16 Aug (three days), 200+ CCAs. 2026: 12 and 13 Aug, "nearly 200" groups (the digest says 160+). Supernova 2024: 16 Aug, 6:15 to 10:30pm; 2026: 14 Aug at UTown Green. Outlook 2024-08-09 Union President; Outlook 2026-08-11 Union President.
+- 47th term counters: 15,000+ exam welfare packs across the year, 81 freshmen orientation camps coordinated, SPARKFEST brought back (2 Sep 2026), HallowNUS on 30 Oct 2026 with 20+ CCA booths. Outlook 2026-11-14 Union President.
+- Union Camp 2026 still has no dates in any email (sign-ups from 8 Jun 2026). The Freshman Welfare Gift is not mentioned anywhere.
+
+Funds and services
+- Students' Fund: $90,000 to 226 students in the 45th term; the 46th pledged up to $100,000; per capita income limit raised from $1,000 to $1,100 (Apr 2025); AY25/26 applications 26 Mar to 26 Apr 2026; awards $300 to $1,000; tiers in 2026 by academic record, extracurricular contribution and need. Outlook 2024-10-01 Union President; Outlook 2025-04-28 Union President; Outlook 2026-03-26 Union President.
+- Resilience Fund (up to $400): AY24/25 open to 1 Aug 2025; AY25/26 from 2 Feb to 31 Aug 2026; 30+ students and $10,000 disbursed. Council Funding (up to $1,500) and Space Credits: AY24/25 closing dates were 30 Sep (written "31st September") and 9 Sep 2025; AY25/26 31 Aug 2026.
+  The windows differ each year, so Edward's "same dates" answer (section 12) needs a "confirm each term" caveat. 50+ Canva Business licences for constituent club leaders from AY26/27. Outlook 2025-04-28 Union President; Outlook 2026-11-14 Union President.
+- Tourist taskforce (answers Q22): Student Associates are paid $20 an hour. 40 deployed Jan 2025, 52 recruited, 1,082 hours; 2026 rules apply in Semester 1 Weeks 1 to 2 and 7 to 8. Outlook 2025-01-23 Union President; Outlook 2025-07-07 Union President; Outlook 2026-06-05 Union President.
+- Policy wins: S/U enhancement for AY2025/26 intake (proposed to the University on 28 Oct 2024), minimart price cuts on essentials (11 Aug 2026), wider University Health Scheme cover in exam periods and "spent records" for minor disciplinary offences (22 Sep 2026).
+  Outlook 2025-07-16 Union President; Outlook 2026-08-11 Union President; Outlook 2026-09-22 Union President.
+- YIH reopened on 15 Oct 2025 and the NUSSU Office moved back; the NUSSU Computer Lab became the NUSSU Student Lounge, open 9am to 6pm to all students. Outlook 2025-11-07 Union President.
+
+Contradictions found
+- The 47th term ended after the Halloween event of 30 Oct 2026, not on 30 Sep (13.5). Outlook 2026-11-14 Union President.
+- Student Life Fair 2026 size: "nearly 200" (President) against "160+" (digest).
+- NUSSU uses "Exco" for the whole team including elected club representatives, which narrows the Regulation 9 difference in 13.5.
+- The Students' Fund is no longer described as purely need-based (Mar 2026).
+
+Questions still open after this pass: Q1 history, Q4 Union Camp 2026 dates, Q6, Q7, Q14, Q18 oversight of The Ridge and VPC (only Edward's answer), 48th Exco names, Freshman Welfare Gift dates, exact nomination dates for 2026 elections.
