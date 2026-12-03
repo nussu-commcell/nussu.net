@@ -1,0 +1,44 @@
+/* Framer "Navigation Link" (framer-uz3EE): label with a 1px underline that fades and shrinks on hover. */
+.link {
+  --spring: linear(0, 0.0981, 0.2624, 0.4154, 0.5418, 0.6424, 0.7212, 0.7828, 0.8308, 0.8683, 0.8974, 0.9201, 0.9378, 0.9515, 0.9623, 0.9706, 0.9771, 0.9822, 0.9861, 0.9892, 0.9916, 0.9934, 0.9949, 0.996, 1);
+  align-content: flex-start;
+  align-items: flex-start;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 0;
+  height: min-content;
+  justify-content: center;
+  overflow: visible;
+  padding: 0;
+  position: relative;
+  text-decoration: none;
+  width: min-content;
+}
+
+.label {
+  flex: none;
+  height: auto;
+  overflow: visible;
+  position: relative;
+  white-space: pre;
+  width: auto;
+}
+
+.underline {
+  align-self: flex-start;
+  background-color: var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa);
+  flex: none;
+  height: 1px;
+  opacity: 1;
+  overflow: hidden;
+  position: relative;
+  transition: width 0.6s var(--spring), opacity 0.6s var(--spring);
+  width: 100%;
+}
+
+.link:hover .underline {
+  opacity: 0;
+  width: 2px;
+}

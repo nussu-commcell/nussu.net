@@ -1,0 +1,51 @@
+/* Blog post template (Framer "Blog" CMS page). Breakpoints are the page's own: tablet 810..1439, phone <= 809. */
+.body { z-index: 3; background-color: var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa); display: flex; flex-flow: column; flex: none; place-content: center; align-items: center; gap: 0; width: 100%; height: min-content; padding: 150px 0 0; position: relative; overflow: visible; }
+.intro { background-color: var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa); z-index: 2; display: flex; flex-flow: column; flex: none; place-content: center; align-items: center; gap: 40px; width: 100%; height: min-content; padding: 50px 0 80px; position: relative; overflow: visible; }
+.mainText { z-index: 1; display: flex; flex-flow: column; flex: none; place-content: center flex-start; align-items: center; gap: 0; width: 1208px; height: min-content; padding: 0; position: relative; overflow: visible; }
+.topText { display: flex; flex-flow: column; flex: none; place-content: center flex-start; align-items: center; gap: 20px; width: min-content; max-width: 550px; height: min-content; padding: 3px 5px; position: relative; overflow: visible; }
+.date { white-space: pre; flex: none; width: auto; height: auto; position: relative; }
+.middleText { display: flex; flex-flow: row; flex: none; place-content: center; align-items: center; gap: 10px; width: 100%; height: min-content; padding: 0 0 80px; position: relative; overflow: hidden; }
+.headline { --framer-link-text-color: #09f; --framer-link-text-decoration: underline; white-space: pre-wrap; word-break: break-word; overflow-wrap: break-word; flex: 1 0 0; width: 1px; max-width: 1200px; height: auto; position: relative; }
+.category { display: flex; flex-flow: column; flex: none; place-content: center; align-items: center; gap: 10px; width: min-content; height: min-content; padding: 0; position: relative; overflow: visible; }
+.badge { background-color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00); border-radius: 4px; display: flex; flex-flow: row; flex: none; place-content: center; align-items: center; gap: 10px; width: min-content; height: min-content; padding: 4px 16px; position: relative; overflow: hidden; will-change: transform; }
+.badgeText { white-space: pre; flex: none; width: auto; height: auto; position: relative; }
+.content { background-color: var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa); z-index: 2; display: flex; flex-flow: column; flex: none; place-content: center flex-start; align-items: center; gap: 0; width: 100%; height: min-content; padding: 0 0 75px; position: relative; overflow: visible; }
+.wrap { display: flex; flex-flow: column; flex: none; place-content: center; align-items: center; gap: 10px; width: 1208px; height: min-content; padding: 0; position: relative; overflow: hidden; }
+.embedRow { display: flex; flex-flow: row; flex: none; place-content: flex-start; align-items: flex-start; gap: 16px; width: 100%; height: 13928px; padding: 0; position: relative; overflow: visible; }
+.embed { border-radius: 4px; flex: 1 0 0; width: 1px; height: 100%; position: relative; overflow: hidden; will-change: transform; }
+.embedFrame { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none; }
+.recent { display: flex; flex-flow: column; flex: none; place-content: flex-start; align-items: flex-start; gap: 24px; width: 100%; height: min-content; padding: 100px 0 40px; position: relative; overflow: visible; }
+.sectionName { display: flex; flex-flow: row; flex: none; place-content: center; align-items: center; gap: 24px; width: 100%; height: min-content; padding: 0; position: relative; overflow: visible; }
+.sectionTitle { white-space: pre; flex: none; width: auto; height: auto; position: relative; }
+.separator { display: flex; flex-flow: column; flex: none; place-content: center; align-items: center; gap: 10px; width: 100%; height: min-content; padding: 0 0 16px; position: relative; overflow: hidden; }
+.rule { background-color: var(--token-53bffd67-7f50-4dcf-acfc-b8c0ff38d33d, #303030); flex: none; width: 100%; height: 1px; position: relative; overflow: hidden; }
+.prevNext { display: flex; flex-flow: row; flex: none; place-content: center; align-items: center; gap: 10px; width: 100%; height: min-content; padding: 0; position: relative; overflow: hidden; }
+.col { display: flex; flex-flow: column; flex: 1 0 0; place-content: flex-start; align-items: flex-start; gap: 40px; width: 1px; height: min-content; padding: 0; position: relative; }
+.post { display: flex; flex-flow: column; flex: none; place-content: flex-start; align-items: flex-start; gap: 18px; width: 100%; height: min-content; padding: 20px 0 0; position: relative; overflow: visible; }
+.postRight { place-content: flex-end flex-start; align-items: flex-end; }
+.postCategory { display: flex; flex-flow: column; flex: none; place-content: center flex-start; align-items: center; gap: 10px; width: min-content; height: min-content; padding: 0; position: relative; overflow: visible; }
+.postCategoryRight { place-content: center flex-end; }
+.postDate { display: flex; flex-flow: row; flex: none; place-content: center flex-start; align-items: center; gap: 0; width: 100%; max-width: 360px; height: min-content; padding: 0; position: relative; overflow: hidden; }
+.postDateRight { place-content: center flex-end; }
+.postDateText { white-space: pre-wrap; word-break: break-word; overflow-wrap: break-word; flex: none; width: auto; max-width: 60%; height: auto; position: relative; }
+.postTitle { display: flex; flex-flow: row; flex: none; place-content: center flex-start; align-items: center; gap: 24px; width: 100%; height: min-content; padding: 0; position: relative; overflow: hidden; }
+.postTitleRight { place-content: center flex-end; }
+.postTitleText { white-space: pre-wrap; word-break: break-word; overflow-wrap: break-word; flex: none; width: auto; max-width: 75%; height: auto; position: relative; }
+a.titleLink { color: var(--framer-link-text-color); text-decoration: var(--framer-link-text-decoration, none); }
+a.titleLink:hover { color: var(--framer-link-hover-text-color); text-decoration: var(--framer-link-hover-text-decoration, none); }
+
+@media (max-width: 1439.98px) and (min-width: 810px) {
+  .mainText, .wrap { width: 730px; }
+  .embed { height: 440px; }
+}
+@media (max-width: 809.98px) {
+  .mainText, .wrap { width: 90%; }
+  .embed { height: 240px; }
+  .recent { padding: 75px 0 40px; }
+  .prevNext { flex-direction: column; gap: 75px; }
+  .col { flex: none; place-content: center; align-items: center; width: 100%; }
+  .post, .postRight { place-content: center; align-items: center; }
+  .postDate, .postTitle { justify-content: center; }
+  .postDateRight, .postTitleRight { justify-content: center; }
+  .postTitleText p.alignCenterPhone { --framer-text-alignment: center; }
+}

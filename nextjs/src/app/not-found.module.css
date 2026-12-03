@@ -1,0 +1,117 @@
+/* Framer /404: "Intro" is a full-height light panel with the huge 404 and one line of text. */
+.intro {
+  align-content: center;
+  align-items: center;
+  background-color: var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa);
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 0;
+  height: 100vh;
+  justify-content: center;
+  overflow: visible;
+  padding: 0;
+  position: relative;
+  width: 100%;
+  z-index: 2;
+}
+
+.main {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 0;
+  height: min-content;
+  justify-content: flex-start;
+  overflow: visible;
+  padding: 0;
+  position: relative;
+  width: 1208px;
+  z-index: 1;
+}
+
+.middle {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex: none;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 10px;
+  height: min-content;
+  justify-content: center;
+  overflow: hidden;
+  padding: 0 0 50px;
+  position: relative;
+  width: 100%;
+}
+
+.code {
+  --framer-link-text-color: #0099ff;
+  --framer-link-text-decoration: underline;
+  color: var(--token-2e55662e-d6bf-4329-b432-3c735e37723b, #111);
+  flex: 1 0 0;
+  font-family: "Manrope", "Manrope Placeholder", sans-serif;
+  font-size: 464px;
+  font-style: normal;
+  font-weight: 600;
+  height: auto;
+  letter-spacing: 0;
+  line-height: 120%;
+  margin: 0;
+  position: relative;
+  text-align: center;
+  white-space: pre-wrap;
+  width: 1px;
+  word-break: break-word;
+  word-wrap: break-word;
+}
+
+.bottom {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 20px;
+  height: min-content;
+  justify-content: flex-start;
+  max-width: 800px;
+  overflow: visible;
+  padding: 0;
+  position: relative;
+  width: 100%;
+}
+
+.message {
+  flex: none;
+  height: auto;
+  position: relative;
+  white-space: pre-wrap;
+  width: 100%;
+  word-break: break-word;
+  word-wrap: break-word;
+}
+
+@media (max-width: 1439px) and (min-width: 810px) {
+  .main {
+    width: 730px;
+  }
+  .code {
+    font-size: 310px;
+  }
+}
+
+@media (max-width: 809px) {
+  .main {
+    width: 90%;
+  }
+  .code {
+    font-size: 170px;
+  }
+}

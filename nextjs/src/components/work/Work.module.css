@@ -1,0 +1,55 @@
+/* Work item template (Framer "Work" CMS page). Breakpoints are the page's own: tablet 810..1439, phone <= 809. */
+.content { z-index: 3; display: flex; flex-flow: column; flex: none; place-content: center flex-start; align-items: center; gap: 10px; width: 100%; height: min-content; padding: 50px 0 75px; position: relative; overflow: visible; background-color: var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa); }
+.wrap { background-color: var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa); display: flex; flex-flow: column; flex: none; place-content: center; align-items: center; gap: 10px; width: 100%; max-width: 1208px; height: min-content; padding: 128px 0 0; position: relative; overflow: visible; }
+.head { display: flex; flex-flow: column; flex: none; place-content: flex-start center; align-items: flex-start; gap: 24px; width: 100%; height: min-content; padding: 0; position: relative; overflow: visible; }
+.textBox { display: flex; flex-flow: column; flex: none; place-content: flex-start; align-items: flex-start; gap: 20px; width: 100%; max-width: 900px; height: min-content; padding: 0; position: relative; overflow: visible; }
+.rich { --framer-link-text-color: #09f; --framer-link-text-decoration: underline; white-space: pre-wrap; word-break: break-word; overflow-wrap: break-word; flex: none; width: 100%; max-width: 100%; height: auto; position: relative; }
+.rich > * + * { margin-top: var(--framer-paragraph-spacing, 20px); }
+.rich a { color: var(--framer-link-text-color); text-decoration: var(--framer-link-text-decoration); }
+.info { display: flex; flex-flow: row; flex: none; place-content: flex-start; align-items: flex-start; gap: 50px; width: 100%; max-width: 100%; height: min-content; padding: 50px 0 30px; position: relative; overflow: hidden; }
+.infoItem { display: flex; flex-flow: column; flex: 1 0 0; place-content: flex-start center; align-items: flex-start; gap: 0; width: 1px; height: min-content; padding: 0; position: relative; overflow: visible; }
+.infoText { white-space: pre; flex: none; width: auto; height: auto; position: relative; }
+.images { display: flex; flex-flow: column; flex: none; place-content: flex-start; align-items: flex-start; gap: 50px; width: 100%; max-width: 100%; height: min-content; padding: 0; position: relative; overflow: hidden; }
+.imagesInner { display: flex; flex-flow: column; flex: none; place-content: flex-start center; align-items: flex-start; gap: 40px; width: 100%; height: min-content; padding: 40px 0 0; position: relative; overflow: hidden; }
+.photo { border-radius: 4px; flex: none; width: 100%; height: 648px; position: relative; overflow: hidden; }
+.photoFill { position: absolute; inset: 0; border-radius: inherit; }
+.cover { display: block; width: 100%; height: 100%; border-radius: inherit; object-position: center; object-fit: cover; }
+.related { display: flex; flex-flow: column; flex: none; place-content: center; align-items: center; gap: 24px; width: 1208px; height: min-content; padding: 80px 0 0; position: relative; overflow: hidden; }
+.sectionName { display: flex; flex-flow: row; flex: none; place-content: center flex-start; align-items: center; gap: 24px; width: 100%; height: min-content; padding: 0; position: relative; overflow: visible; }
+.sectionTitle { --framer-link-text-color: #09f; --framer-link-text-decoration: underline; white-space: pre-wrap; word-break: break-word; overflow-wrap: break-word; flex: 1 0 0; width: 1px; height: auto; position: relative; }
+.cards { display: flex; flex-flow: row; flex: none; place-content: flex-start; align-items: flex-start; gap: 40px; width: 100%; height: min-content; padding: 0; position: relative; }
+.cardCell { flex: 1 0 0; width: 1px; height: 280px; position: relative; }
+.cardVariant { cursor: pointer; display: flex; flex-flow: column; place-content: flex-start; align-items: flex-start; gap: 10px; width: 100%; height: 100%; padding: 0; position: relative; overflow: hidden; }
+.card { display: block; border-radius: 4px; flex: 1 0 0; width: 100%; height: 1px; text-decoration: none; position: relative; overflow: hidden; will-change: transform; }
+.cardImage { flex: none; width: 100%; height: 100%; position: absolute; top: 0; left: 0; overflow: hidden; }
+.cardImageFill { position: absolute; inset: 0; border-radius: inherit; }
+.cardOverlay { flex: none; position: absolute; inset: 0; overflow: visible; background-color: rgba(34, 34, 34, 0); }
+.cardTitle { position: absolute; bottom: 41px; left: 49px; z-index: 1; white-space: pre; width: auto; height: auto; --framer-text-color: var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa); }
+.allLink { display: flex; flex-flow: column; flex: none; place-content: center; align-items: center; gap: 10px; width: 100%; height: min-content; padding: 24px 0 0; position: relative; overflow: hidden; }
+.navLinkCell { position: relative; }
+.navLink { cursor: pointer; display: flex; flex-flow: column; place-content: center flex-start; align-items: flex-start; gap: 0; width: min-content; height: min-content; padding: 0; text-decoration: none; position: relative; overflow: visible; }
+.navLinkText { white-space: pre; flex: none; width: auto; height: auto; position: relative; overflow: visible; }
+.underline { align-self: stretch; flex: none; height: 1px; width: auto; position: relative; overflow: hidden; background-color: var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa); }
+.underlineHover { align-self: auto; width: 2px; }
+
+@media (max-width: 1439.98px) and (min-width: 810px) {
+  .wrap { max-width: 730px; }
+  .imagesInner { gap: 24px; }
+  .photo { height: 440px; }
+  .related { width: 730px; }
+  .cards { gap: 24px; }
+  .cardCell { height: 160px; }
+}
+@media (max-width: 809.98px) {
+  .content { padding: 50px 0 32px; }
+  .wrap { max-width: 90%; padding: 90px 0 0; }
+  .info { align-content: unset; align-items: unset; grid-template-rows: repeat(2, minmax(0, 1fr)); grid-template-columns: repeat(2, minmax(50px, 1fr)); grid-auto-rows: minmax(0, 1fr); justify-content: center; gap: 24px; padding: 24px 0; display: grid; }
+  .infoItem { flex: none; place-self: start; width: 100%; height: 100%; }
+  .imagesInner { gap: 24px; }
+  .photo { height: 240px; }
+  .related { width: 100%; }
+  .cards { flex-direction: column; gap: 24px; }
+  .cardCell { flex: none; width: 100%; height: 240px; }
+  /* presets.css lists this preset's media rules before its base rule, so the base wins; restate the phone size here. */
+  .navLinkText p:global(.p-10y4s5p), p.cardTitle:global(.p-10y4s5p) { --framer-font-size: 16px; }
+}

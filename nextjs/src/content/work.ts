@@ -1,0 +1,117 @@
+// Framer CMS collection "Work" (6 items), copied verbatim from each item's SSR HTML.
+// Order is the collection order Framer uses for the "related projects" block.
+export type WorkImage = { src: string; width: number; height: number; alt: string };
+export type WorkItem = {
+  slug: string;
+  title: string;
+  /** Plain-text summary (first paragraph), used for meta description. */
+  description: string;
+  /** Rich text: one HTML string per paragraph (inline markup only). */
+  body: string[];
+  /** Info Holder: Type / Length / Location / Date. */
+  industry: string;
+  client: string;
+  service: string;
+  date: string;
+  cover: WorkImage;
+  gallery: WorkImage[];
+};
+
+const img = (file: string, width: number, height: number, alt: string): WorkImage => ({ src: `/framer/${file}`, width, height, alt });
+
+export const work: WorkItem[] = [
+  {
+    slug: "rag-flag",
+    title: "Blueprints of the Union: The People, The Moments, Our Legacy",
+    description: "NUSSU RAG & Flag is one of NUS’ biggest and most vibrant student projects. An annual flagship event, NUSSU RAG & Flag encourages the NUS community to contribute towards a charity-based endeavour, raising awareness and funds for the needy and less privileged. RAG & Flag consists of two components: Flag fundraising and Receiving-And-Giving (RAG) Day. Flag Day is one of the largest university fundraisers in Singapore, consisting of a wide array of fundraisers conducted by participating bodies from faculties, halls, residences and societies of NUS. On top of that, approximately 2,000 flaggers will also be flagging at 100 locations across the nation with the aim to raise $300,000 for 21 beneficiaries from Community Chest. Aside from raising funds, students also engage with the beneficiaries and conduct activities to better understand their needs. Serving as the culmination of the entire RAG & Flag event, over 2,000 students from all faculties and NUS halls and residences put up performances on RAG Day to express their gratitude towards those who donated, as well as to celebrate the spirit of giving. This year, RAG Day will be held at NUS UTown Green on 8th August 2025.",
+    body: ["NUSSU RAG &amp; Flag is one of NUS’ biggest and most vibrant student projects. An annual flagship event, NUSSU RAG &amp; Flag encourages the NUS community to contribute towards a charity-based endeavour, raising awareness and funds for the needy and less privileged. RAG &amp; Flag consists of two components: Flag fundraising and Receiving-And-Giving (RAG) Day. Flag Day is one of the largest university fundraisers in Singapore, consisting of a wide array of fundraisers conducted by participating bodies from faculties, halls, residences and societies of NUS. On top of that, approximately 2,000 flaggers will also be flagging at 100 locations across the nation with the aim to raise $300,000 for 21 beneficiaries from Community Chest. Aside from raising funds, students also engage with the beneficiaries and conduct activities to better understand their needs. Serving as the culmination of the entire RAG &amp; Flag event, over 2,000 students from all faculties and NUS halls and residences put up performances on RAG Day to express their gratitude towards those who donated, as well as to celebrate the spirit of giving. This year, RAG Day will be held at NUS UTown Green on 8th August 2025.&nbsp;", "<br><br>"],
+    industry: "Freshmen",
+    client: "1 Day",
+    service: "NUS UTown Green",
+    date: "8 August 2025",
+    cover: img("pMHz9nWjg6Ntqka5OC3qLvkGvs.jpg", 2048, 1365, "experimental shape one"),
+    gallery: [
+      img("pMHz9nWjg6Ntqka5OC3qLvkGvs.jpg", 2048, 1365, "experimental shape one"),
+      img("iQWkah0tFMMBj2m0x7vlpyKmWzM.jpg", 1920, 1080, "experimental shape two"),
+    ],
+  },
+  {
+    slug: "union-camp",
+    title: "Union Camp",
+    description: "Union Camp is the one of the largest Inter-Faculty Camp in NUS, organised by NUSSU. We aim to build strong friendships between students of different faculties and ease the freshmen’s integration into university life, while building a keen sense of pride and belonging to the university and an atmosphere of inclusivity and liveliness. Union Camp 2025 spans across 3 days from 11 to 13 July 2025.",
+    body: ["Union Camp is the one of the largest Inter-Faculty Camp in NUS, organised by NUSSU. We aim to build strong friendships between students of different faculties and ease the freshmen’s integration into university life, while building a keen sense of pride and belonging to the university and an atmosphere of inclusivity and liveliness. Union Camp 2025 spans across 3 days from 11 to 13 July 2025.", "<br><br>"],
+    industry: "Freshmen",
+    client: "3 Days",
+    service: "Across NUS Campus",
+    date: "11 - 13 July 2025",
+    cover: img("MZAMRPXSYtzcG9twaPw6PTvalfw.jpg", 2048, 1365, "image one"),
+    gallery: [
+      img("MZAMRPXSYtzcG9twaPw6PTvalfw.jpg", 2048, 1365, "image one"),
+      img("THQucRpAxjvUjy5pvI6PYUjduJw.jpg", 1600, 1068, "image two"),
+    ],
+  },
+  {
+    slug: "freshman-welfare-gift",
+    title: "Freshman Welfare Gift ",
+    description: "Freshman Welfare Gift is an annual event that provides incoming freshman a free T-shirt, as a sense of identity to NUS. Freshmen are entitled to claim their shirt by simply showing their NUS Admin Card! It is a common sight to see students wearing the same freshman shirt on the streets of NUS given the sheer number of freshman being onboarded every year! We look forward to seeing you in this event!",
+    body: ["Freshman Welfare Gift is an annual event that provides incoming freshman a free T-shirt, as a sense of identity to NUS. Freshmen are entitled to claim their shirt by simply showing their NUS Admin Card! It is a common sight to see students wearing the same freshman shirt on the streets of NUS given the sheer number of freshman being onboarded every year! We look forward to seeing you in this event!", "<br><br>"],
+    industry: "Welfare",
+    client: "3 Days",
+    service: "NUS UTown",
+    date: "Semester 1 Week 3/4",
+    cover: img("Z9plf2eNI5KtqXFaSjiJAIRSU.jpg", 1067, 800, "example one"),
+    gallery: [
+      img("Z9plf2eNI5KtqXFaSjiJAIRSU.jpg", 1067, 800, "example one"),
+      img("wQGaMvuMtrG6KKmgpC8oNAWHKE.jpg", 512, 341, ""),
+    ],
+  },
+  {
+    slug: "exam-welfare-pack",
+    title: "Exam Welfare Pack",
+    description: "The Exam Welfare Pack (EWP) is an initiative by NUSSU. This welfare pack serves as a form of motivation for students to put forth their best efforts during this tough and arduous exam period. The welfare pack will be distributed to the 10 major faculties within NUS for further distribution internally to the students. This year's EWP is inclusive of goods and items that are both essential and practical such as food, cosmetics and e-vouchers! The food comprises popular snacks and tidbits that are staples for any university student while the cosmetics includes products such as acne creams and skin care to help students cope through this stressful period. All in all, this initiative would serve as a great morale booster for the students in order to strive and achieve greater success in their academic endeavours, so as to end off this Academic Year on a high note.",
+    body: ["The Exam Welfare Pack (EWP) is an initiative by NUSSU. This welfare pack serves as a form of motivation for students to put forth their best efforts during this tough and arduous exam period. The welfare pack will be distributed to the 10 major faculties within NUS for further distribution internally to the students. This year's EWP is inclusive of goods and items that are both essential and practical such as food, cosmetics and e-vouchers! The food comprises popular snacks and tidbits that are staples for any university student while the cosmetics includes products such as acne creams and skin care to help students cope through this stressful period. All in all, this initiative would serve as a great morale booster for the students in order to strive and achieve greater success in their academic endeavours, so as to end off this Academic Year on a high note.", "<br><br>"],
+    industry: "Welfare",
+    client: "1 Week",
+    service: "Across NUS Campus",
+    date: "Semester 1 Week 3/4",
+    cover: img("EyED9Aho2BHaF2F7397gVxZ2DFY.jpg", 512, 384, ""),
+    gallery: [
+      img("EyED9Aho2BHaF2F7397gVxZ2DFY.jpg", 512, 384, ""),
+      img("R563rDKK11kcsaA6HracHjiOZPQ.jpg", 512, 227, "shape two"),
+    ],
+  },
+  {
+    slug: "student-life-fair",
+    title: "Student Life Fair",
+    description: "NUSSU’s Student Life Fair (SLF) is a highly anticipated annual event and will be held on campus on 14th and 15th of August 2025. This event is where student organisations come together to put up booths to showcase their talents and recruit new members. Students will have the opportunity to visit a range of booths, consisting of Interest Groups, Societies, Arts Group and Sports Groups. SLF showcases the diverse non-academic opportunities the student community of NUS offers to its members, drawing crowds of over 10,000 people across the spread of the event annually.",
+    body: ["NUSSU’s Student Life Fair (SLF) is a highly anticipated annual event and will be held on campus on 14th and 15th of August 2025. This event is where student organisations come together to put up booths to showcase their talents and recruit new members.&nbsp; Students will have the opportunity to visit a range of booths, consisting of Interest Groups, Societies, Arts Group and Sports Groups. SLF showcases the diverse non-academic opportunities the student community of NUS offers to its members, drawing crowds of over 10,000 people across the spread of the event annually.&nbsp;"],
+    industry: "Student Life",
+    client: "2 Days",
+    service: "UTown",
+    date: "13 - 14 August 2025",
+    cover: img("G0k3fT6rtPqZruG1qiSPW2dxODk.png", 1312, 875, "abstract shape"),
+    gallery: [
+      img("G0k3fT6rtPqZruG1qiSPW2dxODk.png", 1312, 875, "abstract shape"),
+      img("UoyVp6i5e4s5m3lqANMTSkqBps.jpg", 1200, 785, "random shape"),
+    ],
+  },
+  {
+    slug: "supernova",
+    title: "SUPERNOVA ",
+    description: "SUPERNOVA: Rising Star is co-presented by the Office of Student Affairs and University Campus Infrastructure and organised by NUS Students’ Union and Cultural Activities Club. SUPERNOVA is an annual electrifying music and dance festival-like outdoor event which consists of concerts and performances put on by a variety of groups. Supernova gives student performers the chance to show off their talents from live music showcasing a variety of genres, including hip-hop, rock, and pop, to dance performances. Supernova serves as a platform for students to come together and better appreciate the cultural scene and celebrate the talents of students in NUS.",
+    body: ["SUPERNOVA: Rising Star is co-presented by the Office of Student Affairs and University Campus Infrastructure and organised by NUS Students’ Union and Cultural Activities Club. SUPERNOVA is an annual electrifying music and dance festival-like outdoor event which consists of concerts and performances put on by a variety of groups. Supernova gives student performers the chance to show off their talents from live music showcasing a variety of genres, including hip-hop, rock, and pop, to dance performances. Supernova serves as a platform for students to come together and&nbsp; better appreciate the cultural scene and celebrate the talents of students in NUS.&nbsp;&nbsp;"],
+    industry: "Student Life",
+    client: "1 Day",
+    service: "NUS UTown Green",
+    date: "15 August 2025",
+    cover: img("xDi3pMODivzxZ8ZFqN9jcIv1w.png", 804, 536, "example"),
+    gallery: [
+      img("xDi3pMODivzxZ8ZFqN9jcIv1w.png", 804, 536, "example"),
+      img("fpXeVsxL9u7RIOIOpZ0b2OpP3Vg.jpg", 1920, 1080, "example two"),
+    ],
+  },
+];
+
+export const workBySlug = (slug: string) => work.find((w) => w.slug === slug);
+/** Framer's related-projects query: every other item in collection order, first three. */
+export const relatedWork = (slug: string) => work.filter((w) => w.slug !== slug).slice(0, 3);
