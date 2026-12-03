@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion } from "motion/react";
-import { useCallback, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { LINKTREE_URL } from "./data";
 import { Burger } from "./nav/Burger";
 import { MenuOverlay } from "./nav/MenuOverlay";
@@ -32,17 +32,68 @@ export function Navigation({
 }) {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+  const [hidden, setHidden] = useState(false);
+  const navRef = useRef<HTMLElement | null>(null);
+  const openRef = useRef(false);
+  useEffect(() => {
+    openRef.current = open;
+  }, [open]);
   const close = useCallback(() => setOpen(false), []);
   const toggle = useCallback(() => setOpen((o) => !o), []);
   const active = current === undefined ? pathname : current;
   // Live menus: six entries on the main pages, five on blog posts and the 404, a template menu on work pages.
   const kind: MenuKind = menu ?? (pathname.startsWith("/work/") || pathname.startsWith("/blog/") ? "blog" : "full");
   const animated = variant !== "home";
-  const cls = [styles.nav, styles[variant], bp3 && styles.bp3, pathname === "/about" && styles.about, open && styles.open].filter(Boolean).join(" ");
+  const cls = [styles.nav, hidden && !open && styles.hidden, styles[variant], bp3 && styles.bp3, pathname === "/about" && styles.about, open && styles.open].filter(Boolean).join(" ");
+
+  // Smart header: hide on scroll down, show on scroll up. Never hides near the top, while the menu is
+  // open, or while keyboard focus is inside the bar. Passive listener, throttled with rAF.
+  useEffect(() => {
+    const SHOW_ZONE = 80;
+    const DELTA = 8;
+    let lastY = window.scrollY;
+    let frame = 0;
+    const apply = (value: boolean) => {
+      setHidden(value);
+      document.documentElement.toggleAttribute("data-nav-hidden", value);
+    };
+    const update = () => {
+      frame = 0;
+      const y = Math.max(window.scrollY, 0);
+      if (openRef.current || navRef.current?.contains(document.activeElement)) {
+        lastY = y;
+        apply(false);
+        return;
+      }
+      if (y <= SHOW_ZONE) {
+        lastY = y;
+        apply(false);
+        return;
+      }
+      if (y - lastY > DELTA) {
+        lastY = y;
+        apply(true);
+      } else if (lastY - y > DELTA) {
+        lastY = y;
+        apply(false);
+      }
+    };
+    const onScroll = () => {
+      if (!frame) frame = requestAnimationFrame(update);
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      if (frame) cancelAnimationFrame(frame);
+      document.documentElement.removeAttribute("data-nav-hidden");
+    };
+  }, []);
 
   return (
     <>
       <motion.nav
+        ref={navRef}
         className={cls}
         data-section="Navigation"
         aria-label="Main"
