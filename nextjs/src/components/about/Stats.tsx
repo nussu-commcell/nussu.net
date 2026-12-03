@@ -9,6 +9,7 @@ import { PositionHolders } from "./PositionHolders";
 import s from "./about.module.css";
 
 const GREY = "var(--token-0afd1640-42dc-4cc1-b5d4-5e8497504d30, rgb(128, 128, 128))";
+const SPRING = { type: "spring", stiffness: 500, damping: 60, mass: 1 } as const;
 const center = { "--framer-text-alignment": "center" } as CSSProperties;
 
 /** One number tile ("Numbers" component): hovering turns the number dark and closes the gap to its label. */
@@ -18,21 +19,26 @@ function Stat({ amount, label }: { amount: string; label: string }) {
     <div className={s.numberBox}>
       <div
         className={s.numRoot}
-        style={{ "--num-color": hover ? "var(--token-2e55662e-d6bf-4329-b432-3c735e37723b, #111)" : undefined } as CSSProperties}
         onMouseEnter={() => setHover(true)}
         onMouseLeave={() => setHover(false)}
       >
-        {/* Framer: colour swaps instantly, the gap to the label moves with the component's spring (500 / 60) */}
+        {/* Framer: colour and the gap to the label both run on the component's spring (500 / 60) */}
         <motion.div
           className={s.numText}
           initial={false}
-          animate={{ gap: hover ? 0 : 16 }}
-          transition={{ type: "spring", stiffness: 500, damping: 60, mass: 1 }}
+          animate={{ gap: hover ? "0px" : "16px" }}
+          transition={SPRING}
         >
           <div className={s.numAmount}>
-            <p className="p-19go1jj" style={{ ...center, "--framer-text-color": "var(--num-color)" } as CSSProperties}>
+            <motion.p
+              className="p-19go1jj"
+              style={center}
+              initial={false}
+              animate={{ color: hover ? "rgb(17, 17, 17)" : "rgb(239, 123, 0)" }}
+              transition={SPRING}
+            >
               {amount}
-            </p>
+            </motion.p>
           </div>
           <div className={s.numLabel}>
             <p className="p-j721g8" style={center}>
