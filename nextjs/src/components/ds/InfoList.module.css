@@ -1,0 +1,48 @@
+/*
+ * ds InfoList: the Work page "Info Holder". Columns of a grey label over an ink value, both p-j721g8 (Manrope 20px /
+ * 16px, 180%), 50px between columns, 50px above and 30px below. On phones two columns with 24px gaps.
+ */
+.list {
+  display: grid;
+  gap: 24px 50px;
+  grid-template-columns: repeat(var(--cols, 4), minmax(0, 1fr));
+  list-style: none;
+  margin: 0;
+  padding: 50px 0 30px;
+  position: relative;
+  width: 100%;
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  min-width: 0;
+}
+
+.label,
+.value {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.value a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  transition: color 0.2s cubic-bezier(0.12, 0.23, 0.5, 1);
+}
+
+@media (hover: hover) {
+  .value a:hover {
+    color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
+  }
+}
+
+@media (max-width: 809.98px) {
+  .list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 24px 0;
+  }
+}

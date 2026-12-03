@@ -1,0 +1,219 @@
+/*
+ * ds Prose: long copy in the site's body styles. Children are plain h2, h3, p, ul, ol, a, blockquote, table, hr.
+ * Because the children carry no preset class, the preset values are copied here, with the same breakpoints
+ * as presets.css (desktop >= 1440, tablet 810..1439, phone <= 809):
+ *   p            = p-j721g8   Manrope 400, 20 / 20 / 16px, line-height 180%
+ *   h2           = p-1gat2ei  Manrope 500, 48 / 38 / 28px, line-height 140 / 140 / 130%
+ *   h3           = p-4hdgv5   Manrope 400, 28 / 25 / 22px, line-height 140%
+ *   h4           = body size at weight 600 (20 / 20 / 16px), a bold lead-in line
+ *   blockquote   = p-4hdgv5 in the grey of the Home scroll text (#525252) with a 2px orange rule
+ *   links        = p-1ogo7qf behaviour (colour change over 0.2s) in NUS blue, orange on hover
+ * If a preset changes in presets.css, change it here as well.
+ */
+.prose {
+  --ink: var(--token-2e55662e-d6bf-4329-b432-3c735e37723b, #111);
+  --blue: var(--token-344c1d07-4a95-4174-b644-c53d4db8840d, #003d7c);
+  --orange: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
+  --grey: var(--token-0afd1640-42dc-4cc1-b5d4-5e8497504d30, gray);
+  --rule: var(--token-53bffd67-7f50-4dcf-acfc-b8c0ff38d33d, #303030);
+  color: var(--ink);
+  font-family: "Manrope", "Manrope Placeholder", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 180%;
+  align-self: flex-start;
+  max-width: 900px;
+  overflow-wrap: break-word;
+  width: 100%;
+}
+
+.prose :where(p, h2, h3, h4, ul, ol, blockquote, table, hr) {
+  margin: 0;
+}
+
+.prose > * + * {
+  margin-top: 20px;
+}
+
+.prose h2 {
+  font-size: 48px;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 140%;
+}
+
+.prose h3 {
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 140%;
+}
+
+.prose h4 {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 180%;
+}
+
+.prose > h2 {
+  margin-top: 80px;
+}
+
+.prose > h3 {
+  margin-top: 48px;
+}
+
+.prose > h4 {
+  margin-top: 32px;
+}
+
+.prose > h2:first-child,
+.prose > h3:first-child,
+.prose > h4:first-child {
+  margin-top: 0;
+}
+
+.prose > h2 + *,
+.prose > h3 + *,
+.prose > h4 + * {
+  margin-top: 16px;
+}
+
+.prose strong {
+  font-weight: 700;
+}
+
+.prose a {
+  color: var(--blue);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  transition: color 0.2s cubic-bezier(0.12, 0.23, 0.5, 1);
+}
+
+@media (hover: hover) {
+  .prose a:hover {
+    color: var(--orange);
+  }
+}
+
+.prose a:focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: 3px;
+}
+
+/* Lists: orange markers, 8px between items. */
+.prose ul,
+.prose ol {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-left: 1.4em;
+}
+
+.prose ul {
+  list-style: disc;
+}
+
+.prose ol {
+  list-style: decimal;
+}
+
+.prose li::marker {
+  color: var(--orange);
+}
+
+.prose li > ul,
+.prose li > ol {
+  margin-top: 8px;
+}
+
+.prose blockquote {
+  border-left: 2px solid var(--orange);
+  color: #525252;
+  font-size: 28px;
+  line-height: 140%;
+  padding: 4px 0 4px 28px;
+}
+
+.prose > blockquote {
+  margin: 40px 0;
+}
+
+.prose blockquote p {
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.prose hr {
+  background-color: var(--rule);
+  border: 0;
+  height: 1px;
+}
+
+.prose > hr {
+  margin: 60px 0;
+}
+
+/* Tables: thin #303030 rules between rows, grey header labels, as the Resources post list. */
+.prose table {
+  border-collapse: collapse;
+  display: block;
+  font-size: 18px;
+  line-height: 1.5em;
+  max-width: 100%;
+  overflow-x: auto;
+  width: 100%;
+}
+
+.prose th,
+.prose td {
+  border-bottom: 1px solid var(--rule);
+  padding: 16px 24px 16px 0;
+  text-align: left;
+  vertical-align: top;
+}
+
+.prose th {
+  color: var(--grey);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+@media (max-width: 1439.98px) {
+  .prose h2 {
+    font-size: 38px;
+  }
+  .prose h3 {
+    font-size: 25px;
+  }
+  .prose blockquote {
+    font-size: 25px;
+  }
+}
+
+@media (max-width: 809.98px) {
+  .prose {
+    font-size: 16px;
+  }
+  .prose h2 {
+    font-size: 28px;
+    line-height: 130%;
+  }
+  .prose h3 {
+    font-size: 22px;
+  }
+  .prose h4 {
+    font-size: 16px;
+  }
+  .prose blockquote {
+    font-size: 22px;
+    padding-left: 20px;
+  }
+  .prose table {
+    font-size: 15px;
+  }
+  .prose > h2 {
+    margin-top: 60px;
+  }
+}

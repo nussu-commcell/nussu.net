@@ -1,0 +1,51 @@
+/*
+ * ds CtaBand: the closing "Contact" block of a page. A #111 panel (the colour of the menu overlay), 4px radius
+ * like every photo on the site, off-white type. Statement text in preset p-1gat2ei, lead in p-10y4s5p.
+ */
+.band {
+  align-content: center;
+  align-items: flex-start;
+  background-color: var(--token-2e55662e-d6bf-4329-b432-3c735e37723b, #111);
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 24px;
+  justify-content: center;
+  padding: 80px 72px;
+  position: relative;
+  width: 100%;
+}
+
+.eyebrow {
+  margin: 0;
+}
+
+.title {
+  max-width: 820px;
+}
+
+.lead {
+  max-width: 640px;
+}
+
+.actions {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding-top: 16px;
+}
+
+@media (min-width: 810px) and (max-width: 1279.98px) {
+  .band {
+    padding: 64px 48px;
+  }
+}
+
+@media (max-width: 809.98px) {
+  .band {
+    gap: 16px;
+    padding: 48px 24px;
+  }
+}

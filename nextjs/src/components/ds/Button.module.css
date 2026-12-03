@@ -1,0 +1,83 @@
+/*
+ * ds Button: the Linktree pill of the Navigation (Manrope 700, padding 16px 32px, radius 50px).
+ * solid  = blue pill, orange with ink text on hover (as in the nav)
+ * outline = 1px blue line (the YIH "Tele channel" button), orange on hover
+ * light  = off-white pill for dark panels, orange on hover
+ * outlineLight = 1px off-white line for dark panels, orange on hover
+ * Colours and the 0.6s spring easing are the site's own.
+ */
+.button {
+  --spring: linear(0, 0.0981, 0.2624, 0.4154, 0.5418, 0.6424, 0.7212, 0.7828, 0.8308, 0.8683, 0.8974, 0.9201, 0.9378, 0.9515, 0.9623, 0.9706, 0.9771, 0.9822, 0.9861, 0.9892, 0.9916, 0.9934, 0.9949, 0.996, 1);
+  --ink: var(--token-2e55662e-d6bf-4329-b432-3c735e37723b, #111);
+  --light: var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa);
+  --blue: var(--token-344c1d07-4a95-4174-b644-c53d4db8840d, #003d7c);
+  --orange: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
+  align-content: center;
+  align-items: center;
+  border: 1px solid transparent;
+  border-radius: 50px;
+  cursor: pointer;
+  display: inline-flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  font-family: "Manrope", "Manrope Placeholder", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  gap: 10px;
+  height: min-content;
+  justify-content: center;
+  line-height: 110%;
+  padding: 15px 31px;
+  text-decoration: none;
+  transition: background-color 0.6s var(--spring), border-color 0.6s var(--spring), color 0.6s var(--spring);
+  user-select: none;
+  white-space: pre;
+  width: min-content;
+}
+
+.solid {
+  background-color: var(--blue);
+  color: var(--light);
+}
+
+.outline {
+  background-color: transparent;
+  border-color: var(--blue);
+  color: var(--blue);
+}
+
+.light {
+  background-color: var(--light);
+  color: var(--ink);
+}
+
+.outlineLight {
+  background-color: transparent;
+  border-color: var(--light);
+  color: var(--light);
+}
+
+@media (hover: hover) {
+  .solid:hover,
+  .light:hover {
+    background-color: var(--orange);
+    color: var(--ink);
+  }
+  .outline:hover,
+  .outlineLight:hover {
+    border-color: var(--orange);
+    color: var(--orange);
+  }
+}
+
+.button:focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: 3px;
+}
+
+.icon {
+  display: block;
+  flex: none;
+  height: 16px;
+  width: 16px;
+}
