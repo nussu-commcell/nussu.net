@@ -134,7 +134,7 @@
 @media (min-width: 810px) and (max-width: 1279.98px) { .comSec { order: 9; } }
 @media (max-width: 809.98px) { .comSec { padding: 75px 0px 0px 0px; } }
 .comWrap { align-items: center; display: flex; flex: none; flex-direction: column; flex-wrap: nowrap; gap: 260px; height: 434px; justify-content: center; overflow: visible; padding: 0px; position: relative; width: 1208px; }
-@media (min-width: 810px) and (max-width: 1279.98px) { .comWrap { height: min-content; width: 730px; } } /* UI fix: Framer fixed 74px, so the carousel hid behind the next section */
+@media (min-width: 810px) and (max-width: 1279.98px) { .comWrap { height: min-content; margin-top: -115px; width: 730px; } } /* UI fix: Framer fixed 74px, so the carousel hid behind the next section */
 @media (max-width: 809.98px) { .comWrap { flex-wrap: wrap; gap: 75px; height: min-content; overflow: hidden; width: 90%; } }
 .comInner { align-items: flex-start; display: flex; flex: none; flex-direction: column; flex-wrap: nowrap; gap: 15px; height: 100%; justify-content: flex-start; max-width: 100%; overflow: hidden; padding: 0px; position: relative; width: 1208px; }
 @media (min-width: 810px) and (max-width: 1279.98px) { .comInner { height: min-content; width: 730px; } }
