@@ -1,0 +1,83 @@
+/*
+ * ds Section and SectionName. Layout rules of the site (docs/DESIGN-SYSTEM.md, "Layout"):
+ *   content width 1208px (>= 1280), 730px (810 to 1279), 90% (<= 809); vertical rhythm 150px (75px on phones).
+ * The Page frame already paints the #fafafa ground, so a Section only adds spacing.
+ */
+.section {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 0;
+  height: min-content;
+  justify-content: flex-start;
+  padding: var(--ds-top, 150px) 0 var(--ds-bottom, 0);
+  position: relative;
+  width: 100%;
+}
+
+.wrap {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: var(--ds-gap, 24px);
+  height: min-content;
+  justify-content: flex-start;
+  position: relative;
+  width: 1208px;
+}
+
+/* Prose width: the Work template's text box is 900px wide. */
+.narrow {
+  max-width: 900px;
+}
+
+.full {
+  width: 100%;
+}
+
+@media (min-width: 810px) and (max-width: 1279.98px) {
+  .wrap:not(.full) {
+    width: 730px;
+  }
+}
+
+@media (max-width: 809.98px) {
+  .section {
+    padding: var(--ds-top-phone, 75px) 0 var(--ds-bottom-phone, 0);
+  }
+  .wrap:not(.full) {
+    width: 90%;
+  }
+}
+
+/* Section Name: 16px label row with 20px above and below (Campus Life, About). */
+.sectionName {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex: none;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 0;
+  height: min-content;
+  justify-content: flex-start;
+  padding: 20px 0;
+  position: relative;
+  width: 100%;
+}
+
+.sectionTitle {
+  flex: 1 0 0;
+  height: auto;
+  overflow-wrap: break-word;
+  position: relative;
+  white-space: pre-wrap;
+  width: 1px;
+  word-break: break-word;
+}

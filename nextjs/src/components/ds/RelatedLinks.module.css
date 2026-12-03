@@ -1,0 +1,106 @@
+/*
+ * ds RelatedLinks: rows like the Resources "Post" list. Each row has a 1px #303030 rule under it; on hover the
+ * title slides 30px to the right and turns orange and an arrow fades in (spring 500/60, as CSS easing over 0.6s).
+ */
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+.item {
+  border-bottom: 1px solid var(--token-53bffd67-7f50-4dcf-acfc-b8c0ff38d33d, #303030);
+}
+
+.link {
+  --spring: linear(0, 0.0981, 0.2624, 0.4154, 0.5418, 0.6424, 0.7212, 0.7828, 0.8308, 0.8683, 0.8974, 0.9201, 0.9378, 0.9515, 0.9623, 0.9706, 0.9771, 0.9822, 0.9861, 0.9892, 0.9916, 0.9934, 0.9949, 0.996, 1);
+  align-items: center;
+  color: inherit;
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  justify-content: space-between;
+  padding: 28px 0;
+  text-decoration: none;
+}
+
+.body {
+  align-items: center;
+  display: flex;
+  flex: 1 1 auto;
+  gap: 24px;
+  min-width: 0;
+  padding-left: 0;
+  transition: padding-left 0.6s var(--spring);
+}
+
+.title {
+  transition: color 0.6s var(--spring);
+}
+
+.text {
+  display: block;
+  flex: none;
+  margin-left: auto;
+  max-width: 40%;
+  text-align: right;
+}
+
+.arrow {
+  color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
+  flex: none;
+  height: 32px;
+  opacity: 0;
+  transition: opacity 0.6s var(--spring);
+  width: 32px;
+}
+
+.arrow svg {
+  display: block;
+  height: 100%;
+  width: 100%;
+}
+
+@media (hover: hover) {
+  .link:hover .body {
+    padding-left: 30px;
+  }
+  .link:hover .title {
+    color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
+  }
+  .link:hover .arrow {
+    opacity: 1;
+  }
+}
+
+.link:focus-visible {
+  outline: 2px solid var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
+  outline-offset: -2px;
+}
+
+.link:focus-visible .arrow {
+  opacity: 1;
+}
+
+@media (max-width: 809.98px) {
+  .link {
+    padding: 20px 0;
+  }
+  .body {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .text {
+    margin-left: 0;
+    max-width: 100%;
+    text-align: left;
+  }
+  .arrow {
+    opacity: 1;
+  }
+}

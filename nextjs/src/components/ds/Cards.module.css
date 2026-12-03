@@ -1,0 +1,198 @@
+/*
+ * ds CardGrid and EntityCard.
+ * Image block: the Project Item of Home and Campus Life (4px radius, on hover the picture grows to 109% x 110%,
+ * a 40% black shade fades in and a 60px arrow tile turns from -135deg to 0). Caption below: the Resources link
+ * card (title Manrope 600 24px -0.8px #333, text Manrope 500 20px -0.5px, grey). Hover timing is the 500/60 spring
+ * as CSS easing over 0.7s, as on Home.
+ */
+.grid {
+  display: grid;
+  gap: 56px 40px;
+  grid-template-columns: repeat(var(--cols, 3), minmax(0, 1fr));
+  width: 100%;
+}
+
+.cell {
+  display: block;
+  min-width: 0;
+  position: relative;
+}
+
+.card {
+  --spring: linear(0, 0.0981, 0.2624, 0.4154, 0.5418, 0.6424, 0.7212, 0.7828, 0.8308, 0.8683, 0.8974, 0.9201, 0.9378, 0.9515, 0.9623, 0.9706, 0.9771, 0.9822, 0.9861, 0.9892, 0.9916, 0.9934, 0.9949, 0.996, 1);
+  color: inherit;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  text-decoration: none;
+}
+
+.media {
+  aspect-ratio: 4 / 3;
+  border-radius: 4px;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  will-change: transform;
+}
+
+.image {
+  height: 100%;
+  left: 0;
+  overflow: hidden;
+  position: absolute;
+  top: 0;
+  transition: width 0.7s var(--spring), height 0.7s var(--spring), left 0.7s var(--spring), top 0.7s var(--spring);
+  width: 100%;
+}
+
+.image img {
+  border-radius: inherit;
+  display: block;
+  height: 100%;
+  inset: 0;
+  object-fit: cover;
+  object-position: center;
+  position: absolute;
+  width: 100%;
+}
+
+/* No photo: a NUS blue tile with the short name in Frutiger Bold. */
+.mark {
+  align-items: center;
+  background-color: var(--token-344c1d07-4a95-4174-b644-c53d4db8840d, #003d7c);
+  color: var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa);
+  display: flex;
+  font-family: "Frutiger Bold", "Frutiger Bold Placeholder", sans-serif;
+  font-size: 56px;
+  height: 100%;
+  justify-content: center;
+  line-height: 120%;
+  overflow-wrap: anywhere;
+  padding: 24px;
+  text-align: center;
+  width: 100%;
+}
+
+.shade {
+  background-color: rgba(0, 0, 0, 0);
+  inset: 0;
+  position: absolute;
+  transition: background-color 0.7s var(--spring);
+}
+
+.arrow {
+  align-items: center;
+  display: flex;
+  height: 60px;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  position: absolute;
+  right: 94px;
+  top: calc(52% - 30px);
+  transition: right 0.7s var(--spring), top 0.7s var(--spring), opacity 0.7s var(--spring);
+  width: 60px;
+  z-index: 1;
+}
+
+.arrowBox {
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  display: flex;
+  height: 60px;
+  justify-content: center;
+  width: 60px;
+}
+
+.arrowIcon {
+  color: var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa);
+  height: 32px;
+  transform: rotate(-135deg);
+  transition: transform 0.7s var(--spring);
+  width: 32px;
+}
+
+.arrowIcon svg {
+  display: block;
+  height: 100%;
+  width: 100%;
+}
+
+@media (hover: hover) {
+  .card:hover .image {
+    height: 110%;
+    left: -4.46429%;
+    top: -5.02137%;
+    width: 109%;
+  }
+  .card:hover .shade {
+    background-color: rgba(0, 0, 0, 0.4);
+  }
+  .card:hover .arrow {
+    opacity: 1;
+    right: 25px;
+    top: calc(50% - 30px);
+  }
+  .card:hover .arrowIcon {
+    transform: rotate(0deg);
+  }
+  .card:hover .title {
+    color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
+  }
+}
+
+.card:focus-visible {
+  outline: 2px solid var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
+  outline-offset: 4px;
+}
+
+.caption {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tag {
+  margin: 0;
+}
+
+.title {
+  color: #333;
+  font-family: "Manrope", "Manrope Placeholder", sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -0.8px;
+  line-height: 1.5em;
+  margin: 0;
+  transition: color 0.6s var(--spring);
+}
+
+.text {
+  color: #666;
+  font-family: "Manrope", "Manrope Placeholder", sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: -0.5px;
+  line-height: 1.4em;
+  margin: 0;
+}
+
+@media (min-width: 810px) and (max-width: 1279.98px) {
+  .grid {
+    gap: 48px 24px;
+    grid-template-columns: repeat(var(--cols-tablet, 2), minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 809.98px) {
+  .grid {
+    gap: 40px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .mark {
+    font-size: 44px;
+  }
+}
