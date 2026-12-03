@@ -1,5 +1,5 @@
 import type { CSSProperties } from "react";
-import { ADDRESS, COPYRIGHT_REST, FEEDBACK_URL, SOCIAL_ICONS, SOCIAL_LINKS } from "./data";
+import { ADDRESS, COPYRIGHT_REST, FEEDBACK_URL, FOOTER_GUIDES, FOOTER_LEGAL, SOCIAL_ICONS, SOCIAL_LINKS } from "./data";
 import styles from "./Footer.module.css";
 import { SocialIcon } from "./footer/SocialIcon";
 import { Ticker } from "./footer/Ticker";
@@ -54,6 +54,37 @@ function TextLinks() {
   );
 }
 
+/** The "Guides" column (the hubs) with the legal row on its name line, in the footer's own link style. */
+function Guides() {
+  return (
+    <div className={styles.guides} data-section="Guides">
+      <div className={styles.guidesHead}>
+        <p className="p-1hurup3" style={light}>
+          Guides
+        </p>
+        <nav className={styles.legal} aria-label="Legal">
+          {FOOTER_LEGAL.map((g) => (
+            <div className={styles.linkHolder} key={g.href}>
+              <UnderlineLink href={g.href} external={false}>
+                {g.label}
+              </UnderlineLink>
+            </div>
+          ))}
+        </nav>
+      </div>
+      <nav className={styles.guideGrid} aria-label="Guides">
+        {FOOTER_GUIDES.map((g) => (
+          <div className={styles.linkHolder} key={g.href}>
+            <UnderlineLink href={g.href} external={false}>
+              {g.label}
+            </UnderlineLink>
+          </div>
+        ))}
+      </nav>
+    </div>
+  );
+}
+
 function TickerItem() {
   return (
     <div className={styles.tickerItem} data-section="Scrolling Text">
@@ -88,6 +119,7 @@ function FooterMain({ kind }: { kind: "desktop" | "laptop" | "phone" }) {
             <TextLinks />
           </div>
         </div>
+        <Guides />
         <div className={styles.copy} data-section="Info">
           <Copyright small={kind === "phone"} />
         </div>
@@ -131,6 +163,7 @@ function FooterTablet() {
               </div>
             </div>
           </div>
+          <Guides />
           <div className={styles.copy} data-section="Info">
             <Copyright />
           </div>

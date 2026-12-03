@@ -15,6 +15,57 @@ export const NAV_LINKS = [
   { label: "YIH Reopening", href: "/yih-reopening" },
 ] as const;
 
+/** Second line of links under a menu entry (content plan, section 11). Keyed by the parent href. */
+export type NavChild = { label: string; href: string };
+export const NAV_CHILDREN: Record<string, readonly NavChild[]> = {
+  "/about": [
+    { label: "History", href: "/history" },
+    { label: "FAQ", href: "/faq" },
+    { label: "Committees", href: "/committees" },
+    { label: "Get involved", href: "/get-involved" },
+    { label: "Feedback", href: "/feedback" },
+    { label: "Partnerships", href: "/partnerships" },
+  ],
+  "/campus-life": [
+    { label: "Clubs", href: "/clubs" },
+    { label: "Events", href: "/events" },
+    { label: "Yusof Ishak House", href: "/yusof-ishak-house" },
+    { label: "Campus guide", href: "/campus-guide" },
+    { label: "Campus tour", href: "/campus-tour" },
+  ],
+  "/resources": [
+    { label: "Student support", href: "/student-support" },
+    { label: "Welfare", href: "/welfare" },
+    { label: "Funding", href: "/funding" },
+    { label: "Academic calendar", href: "/academic-calendar" },
+    { label: "Sustainability", href: "/sustainability" },
+  ],
+  "/freshman": [
+    { label: "Freshman guide", href: "/freshman-guide" },
+    { label: "FOP", href: "/fop" },
+    { label: "Open House", href: "/open-house" },
+    { label: "Halls", href: "/halls" },
+    { label: "Colleges", href: "/colleges" },
+  ],
+};
+
+/** Footer "Guides" column and legal row (content plan, section 11). */
+export const FOOTER_GUIDES = [
+  { label: "Clubs", href: "/clubs" },
+  { label: "Halls", href: "/halls" },
+  { label: "Colleges", href: "/colleges" },
+  { label: "Committees", href: "/committees" },
+  { label: "Events", href: "/events" },
+  { label: "Yusof Ishak House", href: "/yusof-ishak-house" },
+  { label: "Open House", href: "/open-house" },
+  { label: "Student support", href: "/student-support" },
+  { label: "FAQ", href: "/faq" },
+] as const;
+export const FOOTER_LEGAL = [
+  { label: "Privacy", href: "/privacy" },
+  { label: "Accessibility", href: "/accessibility" },
+] as const;
+
 /** Pages whose menu has only five entries (404, blog posts): no "YIH Reopening". */
 export const NAV_LINKS_FIVE = NAV_LINKS.slice(0, 5);
 

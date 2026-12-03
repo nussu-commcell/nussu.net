@@ -155,11 +155,20 @@ export function EventsHub() {
         </Prose>
       </Section>
 
+      <Section name="Archive">
+        <Prose>
+          <p>
+            Year by year, with every weekly issue: <Link href="/events/2026">NUS Events 2026</Link>, <Link href="/events/2025">NUS Events 2025</Link>{" "}
+            and <Link href="/events/2024">NUS Events 2024</Link>. The full list of issues is on the <Link href="/blog">blog</Link>.
+          </p>
+        </Prose>
+      </Section>
+
       <Section name="Updates">
         <Prose>
           <p>
             NUSSU&apos;s Instagram accounts (@mynussu, @nusstudentlife and @nussuwelfare) and the Telegram channel t.me/nushappenings carry
-            weekly updates. The <Link href="/resources">Resources page</Link> keeps the older weekly posts.
+            weekly updates. The <Link href="/blog">blog</Link> keeps every weekly post.
           </p>
         </Prose>
       </Section>

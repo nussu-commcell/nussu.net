@@ -1,6 +1,8 @@
 // Framer CMS collection "Work" (6 items), copied verbatim from each item's SSR HTML.
 // Order is the collection order Framer uses for the "related projects" block.
 export type WorkImage = { src: string; width: number; height: number; alt: string };
+/** Who runs or takes part in an event: a link to the committee, club, hub or guide page (content plan, section 12, rule 5). */
+export type RunBy = { label: string; href: string; text: string };
 export type WorkItem = {
   slug: string;
   title: string;
@@ -15,6 +17,8 @@ export type WorkItem = {
   date: string;
   cover: WorkImage;
   gallery: WorkImage[];
+  /** "Run by" block shown after the page content. */
+  runBy: RunBy[];
 };
 
 const img = (file: string, width: number, height: number, alt: string): WorkImage => ({ src: `/framer/${file}`, width, height, alt });
@@ -29,6 +33,13 @@ export const work: WorkItem[] = [
     client: "1 Day",
     service: "NUS UTown Green",
     date: "8 August 2025",
+    runBy: [
+      { label: "NUSSU Student Life", href: "/committees/student-life", text: "The committee behind RAG & Flag" },
+      { label: "Halls", href: "/halls", text: "Hall teams run Flag Day fundraisers" },
+      { label: "Colleges", href: "/colleges", text: "Residential colleges take part too" },
+      { label: "Students' Community Service Club", href: "/clubs/community-service", text: "The club for giving back" },
+      { label: "Clubs", href: "/clubs", text: "Faculty clubs and open clubs join in" },
+    ],
     cover: img("pMHz9nWjg6Ntqka5OC3qLvkGvs.jpg", 2048, 1365, "NUSSU RAG & Flag"),
     gallery: [
       img("pMHz9nWjg6Ntqka5OC3qLvkGvs.jpg", 2048, 1365, "NUSSU RAG & Flag"),
@@ -44,6 +55,12 @@ export const work: WorkItem[] = [
     client: "3 Days",
     service: "Across NUS Campus",
     date: "11 - 13 July 2025",
+    runBy: [
+      { label: "NUSSU Student Life", href: "/committees/student-life", text: "The committee behind Union Camp" },
+      { label: "College of Design and Engineering Club", href: "/clubs/design-and-engineering", text: "A club that joins the camp" },
+      { label: "NUS College Club", href: "/clubs/nus-college", text: "A club that joins the camp" },
+      { label: "Freshman guide", href: "/freshman-guide", text: "What to expect in your first weeks" },
+    ],
     cover: img("MZAMRPXSYtzcG9twaPw6PTvalfw.jpg", 2048, 1365, "NUSSU Union Camp"),
     gallery: [
       img("MZAMRPXSYtzcG9twaPw6PTvalfw.jpg", 2048, 1365, "NUSSU Union Camp"),
@@ -59,6 +76,11 @@ export const work: WorkItem[] = [
     client: "3 Days",
     service: "NUS UTown",
     date: "Semester 1 Week 3/4",
+    runBy: [
+      { label: "NUSSU Student Welfare", href: "/committees/student-welfare", text: "The committee behind the gift" },
+      { label: "Welfare", href: "/welfare", text: "Packs, gifts and workshops" },
+      { label: "Freshman guide", href: "/freshman-guide", text: "What to expect in your first weeks" },
+    ],
     cover: img("Z9plf2eNI5KtqXFaSjiJAIRSU.jpg", 1067, 800, "NUSSU Freshman Welfare Gift"),
     gallery: [
       img("Z9plf2eNI5KtqXFaSjiJAIRSU.jpg", 1067, 800, "NUSSU Freshman Welfare Gift"),
@@ -74,6 +96,11 @@ export const work: WorkItem[] = [
     client: "1 Week",
     service: "Across NUS Campus",
     date: "Semester 1 Week 3/4",
+    runBy: [
+      { label: "NUSSU Student Welfare", href: "/committees/student-welfare", text: "The committee behind the packs" },
+      { label: "Medicine & Nursing Club", href: "/clubs/medicine-and-nursing", text: "Hands out packs to its students" },
+      { label: "Welfare", href: "/welfare", text: "Packs, gifts and workshops" },
+    ],
     cover: img("EyED9Aho2BHaF2F7397gVxZ2DFY.jpg", 512, 384, "NUSSU Exam Welfare Pack"),
     gallery: [
       img("EyED9Aho2BHaF2F7397gVxZ2DFY.jpg", 512, 384, "NUSSU Exam Welfare Pack"),
@@ -89,6 +116,11 @@ export const work: WorkItem[] = [
     client: "2 Days",
     service: "UTown",
     date: "13 - 14 August 2025",
+    runBy: [
+      { label: "NUSSU Student Life", href: "/committees/student-life", text: "The committee behind the fair" },
+      { label: "Clubs", href: "/clubs", text: "Constituent clubs at the fair" },
+      { label: "Get involved", href: "/get-involved", text: "Find a way to join in" },
+    ],
     cover: img("G0k3fT6rtPqZruG1qiSPW2dxODk.png", 1312, 875, "NUSSU Student Life Fair"),
     gallery: [
       img("G0k3fT6rtPqZruG1qiSPW2dxODk.png", 1312, 875, "NUSSU Student Life Fair"),
@@ -104,6 +136,11 @@ export const work: WorkItem[] = [
     client: "1 Day",
     service: "NUS UTown Green",
     date: "15 August 2025",
+    runBy: [
+      { label: "Cultural Activities Club", href: "/clubs/cultural-activities", text: "Organises Supernova with NUSSU" },
+      { label: "YST Conservatory Club", href: "/clubs/conservatory", text: "Music students and performers" },
+      { label: "NUSSU Student Life", href: "/committees/student-life", text: "The committee behind Supernova" },
+    ],
     cover: img("xDi3pMODivzxZ8ZFqN9jcIv1w.png", 804, 536, "NUSSU Supernova"),
     gallery: [
       img("xDi3pMODivzxZ8ZFqN9jcIv1w.png", 804, 536, "NUSSU Supernova"),

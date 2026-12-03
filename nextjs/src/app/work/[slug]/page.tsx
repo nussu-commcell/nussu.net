@@ -4,6 +4,7 @@ import { Page } from "@/components/shell/Page";
 import { WorkDetail } from "@/components/work/WorkDetail";
 import { work, workBySlug } from "@/content/work";
 import { JsonLd } from "@/components/ds/JsonLd";
+import { RelatedLinks } from "@/components/ds/RelatedLinks";
 import { SITE_URL } from "@/lib/site";
 import { SEO, abs, breadcrumbsFor, orgRef, seoMetadata } from "@/lib/seo";
 
@@ -64,6 +65,7 @@ export default async function WorkPage({ params }: { params: Promise<{ slug: str
     <>
     <Page nav="compact">
       <WorkDetail item={item} />
+      <RelatedLinks title="Run by" links={item.runBy} top="none" bottom="default" />
     </Page>
     <JsonLd data={[breadcrumbsFor(`/work/${item.slug}`), workSchema(item)]} />
     </>

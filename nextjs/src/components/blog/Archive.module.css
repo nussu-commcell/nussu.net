@@ -1,0 +1,22 @@
+/* Year archive lists (/events/<year>). Rows in the Resources "Post" style: grey date, ink title, 1px rule. */
+.months { display: flex; flex-direction: column; gap: 56px; width: 100%; }
+.month { width: 100%; }
+.monthName { margin: 0 0 8px; font-family: "Manrope", "Manrope Placeholder", sans-serif; font-size: 28px; font-weight: 400; line-height: 140%; color: var(--token-2e55662e-d6bf-4329-b432-3c735e37723b, #111); }
+.list { list-style: none; margin: 0; padding: 0; }
+.row { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 24px; padding: 18px 0; border-top: 1px solid var(--token-53bffd67-7f50-4dcf-acfc-b8c0ff38d33d, #303030); font-family: "Manrope", "Manrope Placeholder", sans-serif; }
+.when { font-size: 16px; font-weight: 500; letter-spacing: 0.04em; line-height: 180%; color: var(--token-0afd1640-42dc-4cc1-b5d4-5e8497504d30, gray); }
+.what { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.link { color: var(--token-2e55662e-d6bf-4329-b432-3c735e37723b, #111); font-size: 20px; line-height: 150%; text-decoration: none; overflow-wrap: break-word; transition: color 0.2s cubic-bezier(0.12, 0.23, 0.5, 1); }
+.sub { font-size: 16px; line-height: 170%; color: #666; }
+.issues { list-style: none; margin: 0; padding: 0; width: 100%; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px 24px; font-family: "Manrope", "Manrope Placeholder", sans-serif; }
+.issues li { display: flex; flex-direction: column; border-top: 1px solid var(--token-53bffd67-7f50-4dcf-acfc-b8c0ff38d33d, #303030); padding-top: 12px; }
+.issues .link { font-size: 18px; }
+@media (hover: hover) { .link:hover { color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00); } }
+@media (max-width: 1279.98px) and (min-width: 810px) { .issues { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 809.98px) {
+  .row { grid-template-columns: 1fr; gap: 0; padding: 16px 0; }
+  .link { font-size: 18px; }
+  .monthName { font-size: 22px; }
+  .issues { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .months { gap: 40px; }
+}

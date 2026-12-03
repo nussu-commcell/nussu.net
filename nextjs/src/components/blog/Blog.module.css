@@ -11,14 +11,15 @@
 .badgeText { white-space: pre; flex: none; width: auto; height: auto; position: relative; }
 .content { background-color: var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa); z-index: 2; display: flex; flex-flow: column; flex: none; place-content: center flex-start; align-items: center; gap: 0; width: 100%; height: min-content; padding: 0 0 75px; position: relative; overflow: visible; }
 .wrap { display: flex; flex-flow: column; flex: none; place-content: center; align-items: center; gap: 10px; width: 1208px; height: min-content; padding: 0; position: relative; overflow: hidden; }
-.embedRow { display: flex; flex-flow: row; flex: none; place-content: flex-start; align-items: flex-start; gap: 16px; width: 100%; height: 13928px; padding: 0; position: relative; overflow: visible; }
-.embed { border-radius: 4px; flex: 1 0 0; width: 1px; height: 100%; position: relative; overflow: hidden; will-change: transform; }
-.embedFrame { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none; }
+.articleRow { display: block; width: 100%; padding: 0; position: relative; overflow: visible; }
 .recent { display: flex; flex-flow: column; flex: none; place-content: flex-start; align-items: flex-start; gap: 24px; width: 100%; height: min-content; padding: 100px 0 40px; position: relative; overflow: visible; }
 .sectionName { display: flex; flex-flow: row; flex: none; place-content: center; align-items: center; gap: 24px; width: 100%; height: min-content; padding: 0; position: relative; overflow: visible; }
 .sectionTitle { white-space: pre; flex: none; width: auto; height: auto; position: relative; }
 .separator { display: flex; flex-flow: column; flex: none; place-content: center; align-items: center; gap: 10px; width: 100%; height: min-content; padding: 0 0 16px; position: relative; overflow: hidden; }
 .rule { background-color: var(--token-53bffd67-7f50-4dcf-acfc-b8c0ff38d33d, #303030); flex: none; width: 100%; height: 1px; position: relative; overflow: hidden; }
+.allLinks { display: flex; gap: 32px; margin: 24px 0 0; font-size: 16px; font-weight: 500; letter-spacing: 0.04em; line-height: 180%; }
+.allLinks a { color: #333; text-decoration: underline; text-underline-offset: 3px; transition: color 0.2s cubic-bezier(0.12, 0.23, 0.5, 1); }
+@media (hover: hover) { .allLinks a:hover { color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00); } }
 .prevNext { display: flex; flex-flow: row; flex: none; place-content: center; align-items: center; gap: 10px; width: 100%; height: min-content; padding: 0; position: relative; overflow: hidden; }
 .col { display: flex; flex-flow: column; flex: 1 0 0; place-content: flex-start; align-items: flex-start; gap: 40px; width: 1px; height: min-content; padding: 0; position: relative; }
 .post { display: flex; flex-flow: column; flex: none; place-content: flex-start; align-items: flex-start; gap: 18px; width: 100%; height: min-content; padding: 20px 0 0; position: relative; overflow: visible; }
@@ -36,11 +37,9 @@ a.titleLink:hover { color: var(--framer-link-hover-text-color); text-decoration:
 
 @media (max-width: 1439.98px) and (min-width: 810px) {
   .mainText, .wrap { width: 730px; }
-  .embed { height: 440px; }
 }
 @media (max-width: 809.98px) {
   .mainText, .wrap { width: 90%; }
-  .embed { height: 240px; }
   .recent { padding: 75px 0 40px; }
   .prevNext { flex-direction: column; gap: 75px; }
   .col { flex: none; place-content: center; align-items: center; width: 100%; }

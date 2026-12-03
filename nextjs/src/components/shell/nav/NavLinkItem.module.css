@@ -71,3 +71,67 @@
     font-size: 40px;
   }
 }
+
+/*
+ * Second line under a menu entry: the section's pages. Same type as the menu at a smaller size (Manrope 500,
+ * 20 / 20 / 16px), grey until hovered, then orange with the label sliding right on the same spring.
+ */
+.children {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 26px;
+  list-style: none;
+  margin: -10px 0 0;
+  padding: 0 0 10px;
+}
+
+.child {
+  --spring: linear(0, 0.0981, 0.2624, 0.4154, 0.5418, 0.6424, 0.7212, 0.7828, 0.8308, 0.8683, 0.8974, 0.9201, 0.9378, 0.9515, 0.9623, 0.9706, 0.9771, 0.9822, 0.9861, 0.9892, 0.9916, 0.9934, 0.9949, 0.996, 1);
+  cursor: pointer;
+  display: block;
+  padding: 0;
+  text-decoration: none;
+  transition: padding-left 0.6s var(--spring);
+}
+
+.childText {
+  color: var(--token-0afd1640-42dc-4cc1-b5d4-5e8497504d30, gray);
+  display: block;
+  font-family: "Manrope", "Manrope Placeholder", sans-serif;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 140%;
+  transition: color 0.6s var(--spring);
+  white-space: pre;
+}
+
+.current .childText {
+  color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
+}
+
+@media (hover: hover) {
+  .child:hover {
+    padding-left: 16px;
+  }
+  .child:hover .childText {
+    color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
+  }
+}
+
+.child:focus-visible {
+  outline: 2px solid var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
+  outline-offset: 2px;
+}
+
+@media (max-width: 809px) {
+  .children {
+    gap: 0 22px;
+    margin-top: -8px;
+    padding-bottom: 12px;
+  }
+  .childText {
+    font-size: 16px;
+  }
+}

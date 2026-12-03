@@ -4,7 +4,7 @@ import Link from "next/link";
 import { AnimatePresence, motion } from "motion/react";
 import { createPortal } from "react-dom";
 import { useEffect, useSyncExternalStore, type CSSProperties } from "react";
-import { ADDRESS, FEEDBACK_URL, NAV_LINKS, NAV_LINKS_FIVE, NAV_LINKS_WORK, WORK_MENU_EMAIL, WORK_MENU_SITE } from "../data";
+import { ADDRESS, FEEDBACK_URL, NAV_CHILDREN, NAV_LINKS, NAV_LINKS_FIVE, NAV_LINKS_WORK, WORK_MENU_EMAIL, WORK_MENU_SITE } from "../data";
 import { UnderlineLink } from "../footer/UnderlineLink";
 import styles from "./MenuOverlay.module.css";
 import linkStyles from "./NavLinkItem.module.css";
@@ -70,6 +70,7 @@ export function MenuOverlay({
                 {(kind === "work" ? NAV_LINKS_WORK : kind === "five" || kind === "blog" ? NAV_LINKS_FIVE : NAV_LINKS).map((l) => {
                   const isCurrent = kind !== "work" && current === l.href;
                   const cls = `${linkStyles.link} ${isCurrent ? linkStyles.current : ""}`;
+                  const kids = kind === "work" ? undefined : NAV_CHILDREN[l.href];
                   return (
                     <div className={linkStyles.item} key={l.href}>
                       {l.href.startsWith("mailto:") ? (
@@ -80,6 +81,25 @@ export function MenuOverlay({
                         <Link href={l.href} className={cls} aria-current={isCurrent ? "page" : undefined} onClick={onClose}>
                           <p className={linkStyles.text}>{l.label}</p>
                         </Link>
+                      )}
+                      {kids && (
+                        <ul className={linkStyles.children} aria-label={`${l.label} pages`}>
+                          {kids.map((c) => {
+                            const childCurrent = current === c.href || (current?.startsWith(`${c.href}/`) ?? false);
+                            return (
+                              <li key={c.href}>
+                                <Link
+                                  href={c.href}
+                                  className={`${linkStyles.child} ${childCurrent ? linkStyles.current : ""}`}
+                                  aria-current={current === c.href ? "page" : undefined}
+                                  onClick={onClose}
+                                >
+                                  <span className={linkStyles.childText}>{c.label}</span>
+                                </Link>
+                              </li>
+                            );
+                          })}
+                        </ul>
                       )}
                     </div>
                   );

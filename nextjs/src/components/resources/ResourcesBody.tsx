@@ -1,10 +1,11 @@
+import Link from "next/link";
 import type { CSSProperties } from "react";
 import { cx } from "@/components/resources/cx";
 import { FinCards } from "@/components/resources/FinCards";
 import { PostRow } from "@/components/resources/PostRow";
 import { LoopBar } from "@/components/resources/LoopBar";
 import { Reveal } from "@/components/resources/Reveal";
-import { posts } from "@/content/blog";
+import { latestPosts as posts } from "@/content/blog";
 import s from "./Resources.module.css";
 
 /** Resources body, ported from the Framer SSR markup (every layer keeps its Framer class id so the CSS pastes as-is). */
@@ -125,6 +126,9 @@ export function ResourcesBody() {
                     </div>
                   </div>
                 ))}
+                <p className="p-10y4s5p" style={{"--framer-text-color": "var(--token-2e55662e-d6bf-4329-b432-3c735e37723b, #111)", paddingTop: 24} as CSSProperties}>
+                  <Link href="/blog" className="p-1ogo7qf">All weekly updates</Link>
+                </p>
               </div>
             </div>
           </Reveal>
@@ -202,6 +206,9 @@ export function ResourcesBody() {
                       </div>
                     </div>
                   ))}
+                  <p className="p-10y4s5p" style={{"--framer-text-color": "var(--token-2e55662e-d6bf-4329-b432-3c735e37723b, #111)", paddingTop: 24} as CSSProperties}>
+                    <Link href="/blog" className="p-1ogo7qf">All weekly updates</Link>
+                  </p>
                 </div>
               </div>
             </Reveal>

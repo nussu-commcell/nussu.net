@@ -15,7 +15,6 @@ const nextConfig: NextConfig = {
       { source: "/blog/work/:path*", destination: "/work/:path*", permanent: true },
       // Listed in the old sitemap but never existed on the Framer site (404): send to the home page.
       { source: "/work", destination: "/", permanent: true },
-      { source: "/blog", destination: "/resources", permanent: true },
       { source: "/nus120-merch", destination: "/", permanent: true },
       { source: "/campus-tour.html", destination: "/campus-tour", permanent: true },
     ];
