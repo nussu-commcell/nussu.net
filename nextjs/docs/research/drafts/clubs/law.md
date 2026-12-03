@@ -21,6 +21,11 @@ The Law Club serves students of the NUS Faculty of Law, including Masters, excha
 - Under NUS Regulation 9, every full-time undergraduate is a member of the constituent club of their faculty, and the club is managed by a management committee elected by its members. Each club sends representatives to the NUSSU Council, so your faculty's voice reaches the Union.
 - The club's budget is approved each year by the Dean of its Faculty or equivalent, and its funds are held by the University.
 
+## Structure
+
+- The club's site says it has 8 subsidiary clubs (not named on the page), the Freshmen Orientation Central Committee (FOCC) and interest groups.
+- The Law Club Management Committee (LCMC) sections: Arts, Events, Internal Affairs, Publicity, Sports, Welfare.
+
 ## Flagship events
 
 - Pro Bono Week (2023 edition)
@@ -33,6 +38,9 @@ Browse every group on [NUSync's club sign-up page](https://nusync.nus.edu.sg/clu
 
 ## Contact
 
+- Instagram: https://www.instagram.com/nuslawclub
+- LinkedIn: https://sg.linkedin.com/company/nus-law-club
+- Email: president@nuslawclub.com
 - Club website: https://nuslawclub.com
 - NUSSU feedback form: in the footer of every page.
 

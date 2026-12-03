@@ -50,6 +50,20 @@
    {
     "text": "Club website (as listed by FASS): fassclub.org",
     "source": "https://fass.nus.edu.sg/student-societies"
+   },
+   {
+    "text": "Website: fassclub.org",
+    "source": "broadcast emails"
+   },
+   {
+    "text": "NUSync: https://nusync.nus.edu.sg/FASSClub/club_signup",
+    "source": "broadcast emails"
+   }
+  ],
+  "structure": [
+   {
+    "text": "Past FASS Club freshman projects: Arts Camp, Arts O'Week and Arts Rag (the FASS version of RAG & Flag), with Arts Flag. These come from 2014 to 2022 sources.",
+    "source": "https://www.nus-cnm.com/post/nus-fass-freshmen-orientation-programme-2022"
    }
   ],
   "activity": [
@@ -86,7 +100,7 @@
   "intro": "The Students' Business Club is the NUSSU constituent club for Business School students. Members of NUS Business School belong to it automatically.",
   "join": "Business School students are members automatically. Ask the club how to join a committee or subcommittee.",
   "todo": [
-   "Confirm the club is the organiser of NUS Business Camp and the Pre-RAG Camp",
+   "Confirm the Pre-RAG Camp organiser (NUSSU has confirmed the Business Club runs NUS Business Camp)",
    "Instagram and Telegram",
    "Bizad Charity Run beneficiary (the 2027 run is 16 January 2027 per the 14 Sep 2026 email)",
    "Other flagship events"
@@ -121,7 +135,18 @@
     "source": "https://www.nus.edu.sg/alumnet/events/results/nus-bizad-charity-run-2026"
    }
   ],
-  "links": [],
+  "links": [
+   {
+    "text": "Charity run site: https://www.bizadcharityrun.com",
+    "source": "broadcast emails"
+   }
+  ],
+  "structure": [
+   {
+    "text": "The Bizad Charity Run is organised with the NUS Business School Alumni Association (the 2026 run is the 16th). The 2026 beneficiaries are the NUSBSA Bursary, the Student Experience Fund and Youth Guidance Outreach Services.",
+    "source": "https://www.nus.edu.sg/alumnet/events/results/nus-bizad-charity-run-2026"
+   }
+  ],
   "activity": [
    {
     "text": "Bizad Charity Run 2027 is set for 16 January 2027, with early bird sign-ups until 9 October 2026. This confirms the club as the run's organiser.",
@@ -207,8 +232,13 @@
    {
     "text": "Telegram announcements: https://t.me/nuscomputingclub",
     "source": "https://www.comp.nus.edu.sg/studentlife/clubs"
+   },
+   {
+    "text": "Website: https://www.nuscomputing.com/",
+    "source": "broadcast emails"
    }
   ],
+  "structure": [],
   "activity": [
    {
     "text": "Freshmen Social Camp ran from 16 to 19 June 2026 and Freshmen Orientation Week from 21 to 24 July 2026, both posted under the Computing Club.",
@@ -293,8 +323,42 @@
   ],
   "links": [
    {
-    "text": "Telegram channel: https://t.me/NUSScienceClub (listed in search results, verify)",
-    "source": "https://www.science.nus.edu.sg/event/nus-students-science-club-science-freshmen-induction-sci-fi/"
+    "text": "Instagram: https://www.instagram.com/nussciclub",
+    "source": "broadcast emails"
+   },
+   {
+    "text": "Welfare Instagram: https://www.instagram.com/nussciencewelfare",
+    "source": "broadcast emails"
+   },
+   {
+    "text": "Facebook: nus.science.club",
+    "source": "broadcast emails"
+   },
+   {
+    "text": "Telegram: https://t.me/NUSScienceClub",
+    "source": "broadcast emails"
+   },
+   {
+    "text": "Email: nusscienceclub@u.nus.edu",
+    "source": "broadcast emails"
+   },
+   {
+    "text": "Website: https://www.nussciencelife.com",
+    "source": "broadcast emails"
+   }
+  ],
+  "structure": [
+   {
+    "text": "Management committee: Presidential Cell, Relations, Internal Affairs, Freshmen Orientation Projects.",
+    "source": "https://www.nussciencelife.com/welfare"
+   },
+   {
+    "text": "Subcommittees: Alumni Relations, Communications, Sports, Science Volunteer Corps, Welfare, Project Angel, Science Camp, Science Orientation Week, Receiving and Giving, Flag, FOPCC, Bash.",
+    "source": "https://www.nussciencelife.com/welfare"
+   },
+   {
+    "text": "Academic societies: American Chemical Society, Bachelor of Environmental Studies, Chemical Sciences Society, Data Science and Economics Society, Food Science & Technology Society, Life Sciences Society, Mathematics Society, Physics Society, Statistics and Data Science Society, Pharmaceutical Society.",
+    "source": "https://www.nussciencelife.com/welfare"
    }
   ],
   "activity": [
@@ -371,6 +435,28 @@
    {
     "text": "Club website: https://nuslawclub.com",
     "source": "https://nuslawclub.com"
+   },
+   {
+    "text": "Instagram: https://www.instagram.com/nuslawclub",
+    "source": "broadcast emails"
+   },
+   {
+    "text": "LinkedIn: https://sg.linkedin.com/company/nus-law-club",
+    "source": "broadcast emails"
+   },
+   {
+    "text": "Email: president@nuslawclub.com",
+    "source": "broadcast emails"
+   }
+  ],
+  "structure": [
+   {
+    "text": "The club's site says it has 8 subsidiary clubs (not named on the page), the Freshmen Orientation Central Committee (FOCC) and interest groups.",
+    "source": "https://nuslawclub.com"
+   },
+   {
+    "text": "The Law Club Management Committee (LCMC) sections: Arts, Events, Internal Affairs, Publicity, Sports, Welfare.",
+    "source": "https://nuslawclub.com"
    }
   ],
   "activity": []
@@ -389,7 +475,6 @@
   "intro": "The Medicine & Nursing Club, also known as the Students' Medical Club or MedNurse Club, represents Medicine and Nursing students at the Yong Loo Lin School of Medicine and in NUSSU.",
   "join": "Medicine and Nursing students are members automatically. Contact the club through Instagram.",
   "todo": [
-   "Confirm the legal name (NUSSU lists Medicine & Nursing Club; Regulation 9 lists Students' Medical Club)",
    "Flagship events",
    "Whether the contact email is current"
   ],
@@ -429,6 +514,12 @@
    },
    {
     "text": "Club president email (as listed by NUS Nursing): president.medicalclub@gmail.com",
+    "source": "https://medicine.nus.edu.sg/nursing/?p=25713"
+   }
+  ],
+  "structure": [
+   {
+    "text": "The NUS Nursing Sub-Club serves nursing students, with an Events and a Welfare-Logistics committee, and runs a freshmen camp in late June.",
     "source": "https://medicine.nus.edu.sg/nursing/?p=25713"
    }
   ],
@@ -505,6 +596,12 @@
    }
   ],
   "links": [],
+  "structure": [
+   {
+    "text": "The separate Dental Society, founded in 1949, is run by an elected Executive Committee split into External and Internal Affairs Committees. No sub-committee list is published for the Dental Club itself.",
+    "source": "https://www.dentistry.nus.edu.sg/TEST/Education/Dental_Club.html"
+   }
+  ],
   "activity": []
  },
  {
@@ -579,6 +676,20 @@
    {
     "text": "CDE Club page: https://cde.nus.edu.sg/student-life/cde_club",
     "source": "https://cde.nus.edu.sg/?p=2411"
+   },
+   {
+    "text": "Website (listed by a directory, verify): nuscdeclub.com",
+    "source": "broadcast emails"
+   }
+  ],
+  "structure": [
+   {
+    "text": "The CDE Club was established in 2022 from the merger of the Students' Engineering Club (Engin Club) and the Students' Design and Environment Club (DE Club).",
+    "source": "https://cde.nus.edu.sg/student-life/cde_club"
+   },
+   {
+    "text": "Sub-clubs found on the CDE site: Materials Science and Engineering Club, Civil Engineering Club, Engineering Science Programme sub-club, Electrical & Computer Engineering Club and an Industrial Design Club. An earlier CDE page also lists the Biomedical Engineering Club, the Building & Estate Management Society and the Chemical Engineering Students' Society.",
+    "source": "https://cde.nus.edu.sg/student-life/cde_club"
    }
   ],
   "activity": [
@@ -651,6 +762,16 @@
     "source": "https://nuscollege.nus.edu.sg/college-life/student-life"
    }
   ],
+  "structure": [
+   {
+    "text": "The NUS College Club (NUSCC) has a management committee, Cultural Arts and Sports Directorates, a Presidential Directorate (Community Engagement, Communications, Training, Alumni Relations, NUSC Wiki, NUSC Mascot) and a Secretariat. Sources disagree on the Secretariat's subcommittees (Makers' Studio, Logistics, Spaces, Technologies).",
+    "source": "https://nuscollege.nus.edu.sg/college-life/student-life"
+   },
+   {
+    "text": "Interest groups listed by the college include NUSC Ultimate, Volleyball, Track, Netball, Touch Rugby, Mandopop, Philosophy Club, NUSCinema, Salam and NUSCamera.",
+    "source": "https://nuscollege.nus.edu.sg/college-life/student-life"
+   }
+  ],
   "activity": []
  },
  {
@@ -694,7 +815,22 @@
    }
   ],
   "flagship": [],
-  "links": [],
+  "links": [
+   {
+    "text": "Instagram: @yststudentlife",
+    "source": "broadcast emails"
+   }
+  ],
+  "structure": [
+   {
+    "text": "The club was set up in 2018 with the election of its first Student Management Committee. Every registered YST undergraduate is automatically a member of NUSSU and the Conservatory Club.",
+    "source": "https://ystmusic.nus.edu.sg/student-leadership"
+   },
+   {
+    "text": "Its remit: student engagement, promoting students' interests, awareness of school policies, welfare activities and feedback on student life. The page listed the 7th Student Management Committee.",
+    "source": "https://ystmusic.nus.edu.sg/student-leadership"
+   }
+  ],
   "activity": []
  },
  {
@@ -765,6 +901,12 @@
    {
     "text": "Instagram: @runnus, @sunnus_official, @nussportscamp, @official_ifg",
     "source": "broadcast emails"
+   }
+  ],
+  "structure": [
+   {
+    "text": "OSA says the club has 18 member groups and five signature events. The groups and events are not listed on that page; Sports Club Day 2024 grouped them into land, indoor, water and martial arts.",
+    "source": "https://osa.nus.edu.sg/experience-communities/sports"
    }
   ],
   "activity": [
@@ -898,8 +1040,13 @@
    {
     "text": "Instagram handles seen on CAC posts: @overdrive_nuscac (OVERDRIVE), @nussupernova (Supernova)",
     "source": "https://osa.nus.edu.sg/stories/overdrive-2026"
+   },
+   {
+    "text": "Instagram: @NUS_CAC (per an OSA story), Telegram: https://t.me/nuscac",
+    "source": "broadcast emails"
    }
   ],
+  "structure": [],
   "activity": [
    {
     "text": "The club called itself 'a non-faculty club under NUSSU' when it recruited on 30 September 2024.",
@@ -1011,6 +1158,7 @@
     "source": "broadcast emails"
    }
   ],
+  "structure": [],
   "activity": [
    {
     "text": "The club is the digest's most frequent sender: 190 items across 2024 to 2026.",
@@ -1146,8 +1294,17 @@
    {
     "text": "Telegram: https://t.me/nuspasg",
     "source": "https://t.me/s/nuspasg"
+   },
+   {
+    "text": "Telegram: https://t.me/nuspasg",
+    "source": "broadcast emails"
+   },
+   {
+    "text": "Email: nuspa.president@u.nus.edu (as listed on NUSync)",
+    "source": "broadcast emails"
    }
   ],
+  "structure": [],
   "activity": [
    {
     "text": "Events in the digest: Global Asia Forum (2024, 2025, 2026), Social Policy Forum (2024, 17 June 2025), Top Guns Forum 2024, Singapore Model Cabinet 2024, Dialogues with the Prime Minister (June 2024, January 2025), Kent Ridge Ministerial Forum (2024, 2025) and the Varsity Voices Dialogue (29 July 2026).",
@@ -1287,6 +1444,7 @@
     "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
    }
   ],
+  "structure": [],
   "activity": []
  },
  {
@@ -1349,6 +1507,7 @@
     "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
    }
   ],
+  "structure": [],
   "activity": []
  },
  {
@@ -1399,6 +1558,7 @@
     "source": "broadcast emails"
    }
   ],
+  "structure": [],
   "activity": [
    {
     "text": "King Edward VII Hall is the most active hall in the digest with 18 items: X26 The Dream Composition finals (2024), Project Sabaidee fundraisers for a nursery in Laos (2024, 2025), Chinese Drama 'Like Shadows' (2025), the Amplitude 2025 choir night, Talent On Call (March 2025) and NUS shirt sales (July 2025).",
@@ -1477,6 +1637,7 @@
   ],
   "flagship": [],
   "links": [],
+  "structure": [],
   "activity": [
    {
     "text": "The Raffles Hall Culture Committee presented the Combined Hall Ensemble Concert in 2025 and plans CHEC 26/27 on 23 October 2026 at UCC Theatre.",
@@ -1535,6 +1696,7 @@
   ],
   "flagship": [],
   "links": [],
+  "structure": [],
   "activity": []
  },
  {
@@ -1599,6 +1761,7 @@
     "source": "https://temasek.nus.edu.sg/"
    }
   ],
+  "structure": [],
   "activity": [
    {
     "text": "Temasek Hall's dance production 'The Wish' ran on 11 March 2024.",
@@ -1657,6 +1820,7 @@
   ],
   "flagship": [],
   "links": [],
+  "structure": [],
   "activity": []
  },
  {
@@ -1700,6 +1864,7 @@
   ],
   "flagship": [],
   "links": [],
+  "structure": [],
   "activity": []
  },
  {
@@ -1763,6 +1928,7 @@
     "source": "https://tembusu.nus.edu.sg/?p=76"
    }
   ],
+  "structure": [],
   "activity": []
  },
  {
@@ -1806,6 +1972,7 @@
   ],
   "flagship": [],
   "links": [],
+  "structure": [],
   "activity": []
  },
  {
@@ -1882,6 +2049,7 @@
     "source": "broadcast emails"
    }
   ],
+  "structure": [],
   "activity": [
    {
     "text": "The first school-wide treasure hunt, Finders Keepers, ran in January 2024 with clues sent on Telegram at 8am each day.",
@@ -2014,6 +2182,7 @@
     "source": "broadcast emails"
    }
   ],
+  "structure": [],
   "activity": [
    {
     "text": "The Student Life Cell recruited in January 2024 and again from October 2024, when the Deputy Student Life Secretary role covered the Open House Student Village, Student Life Fair, RAG & Flag, Valentine's Day and Supernova.",
@@ -2124,7 +2293,7 @@
     "source": "https://nussu.net/about"
    },
    {
-    "text": "The External Cell is led by the Vice-President (External).",
+    "text": "The External Cell is led by the Vice-President (External). NUSSU has confirmed BizCom sits under the External Cell.",
     "source": "https://nussu.net/about"
    }
   ],
@@ -2143,6 +2312,7 @@
     "source": "broadcast emails"
    }
   ],
+  "structure": [],
   "activity": [
    {
     "text": "BizCom posts sponsor perks nearly every week of a break or exam period: promo codes and giveaways from brands, with 31 items in the digest from May 2024 to August 2026.",
@@ -2251,6 +2421,10 @@
    {
     "text": "Past issues are on Issuu.",
     "source": "https://issuu.com/nussutheridge"
+   },
+   {
+    "text": "NUSSU has confirmed that the Communications Director oversees The Ridge.",
+    "source": "https://nussu.net/about"
    }
   ],
   "flagship": [
@@ -2277,6 +2451,7 @@
     "source": "broadcast emails"
    }
   ],
+  "structure": [],
   "activity": [
    {
     "text": "The email promotes The Ridge's articles: a 'delulu' feature (January 2025), a student exchange story, student-run small businesses (February 2025), campus spatial planning, a Tet story from an international student and a film essay (May 2025).",
@@ -2360,6 +2535,10 @@
    {
     "text": "NUSSU's About page lists the committee and links to its Instagram account.",
     "source": "https://nussu.net/about"
+   },
+   {
+    "text": "NUSSU has confirmed that the Communications Director oversees the VPC.",
+    "source": "https://nussu.net/about"
    }
   ],
   "flagship": [],
@@ -2373,6 +2552,7 @@
     "source": "broadcast emails"
    }
   ],
+  "structure": [],
   "activity": [
    {
     "text": "The VPC held a Welcome Tea and recruited Exco members on 2 September 2024.",
@@ -2389,6 +2569,808 @@
      {
       "date": "27 Jan 2025",
       "url": "https://nussuwebsite-broadcast.netlify.app/270125"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "hub": "houses",
+  "kind": "house",
+  "slug": "helix",
+  "name": "Helix House",
+  "short": "Helix",
+  "serves": "residents of Helix House",
+  "kw": [
+   "nus helix house",
+   110
+  ],
+  "intro": "Helix House is one of the four NUS Houses and, as confirmed by NUSSU, a NUSSU associate body.",
+  "join": "Apply through the NUS hostel application run by OSA.",
+  "todo": [
+   "Official website and socials",
+   "Location and signature events",
+   "Orientation camp name and dates"
+  ],
+  "related": [
+   "lighthouse",
+   "pioneer",
+   "valour"
+  ],
+  "events": [
+   "work/rag-flag"
+  ],
+  "srcs": [
+   "https://osa.nus.edu.sg/accommodation/hostel-options/",
+   "https://nussu.net/about"
+  ],
+  "facts": [
+   {
+    "text": "Its tagline is 'DNA that binds'. OSA says it aims to build a happy, close-knit and caring community.",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   },
+   {
+    "text": "OSA calls it new, with residents having a direct hand in shaping the House's DNA.",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   }
+  ],
+  "flagship": [],
+  "links": [
+   {
+    "text": "Virtual tour: listed on the OSA hostel options page",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   }
+  ],
+  "structure": [],
+  "activity": []
+ },
+ {
+  "hub": "houses",
+  "kind": "house",
+  "slug": "lighthouse",
+  "name": "LightHouse",
+  "short": "LightHouse",
+  "serves": "residents of LightHouse",
+  "kw": [
+   "nus lighthouse",
+   140
+  ],
+  "intro": "LightHouse is one of the four NUS Houses and, as confirmed by NUSSU, a NUSSU associate body.",
+  "join": "Apply through the NUS hostel application run by OSA.",
+  "todo": [
+   "Official website",
+   "Signature events"
+  ],
+  "related": [
+   "helix",
+   "pioneer",
+   "valour"
+  ],
+  "events": [
+   "work/rag-flag"
+  ],
+  "srcs": [
+   "https://osa.nus.edu.sg/accommodation/hostel-options/",
+   "https://osa.nus.edu.sg/freshman-orientation-programme/",
+   "https://nussu.net/about"
+  ],
+  "facts": [
+   {
+    "text": "OSA describes it as a home where students do not need to try to be different, where connections thrive and where students value themselves and others.",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   },
+   {
+    "text": "The LightHouse Freshmen Orientation Camp 2026 ran from 31 July to 2 August.",
+    "source": "https://osa.nus.edu.sg/freshman-orientation-programme/"
+   }
+  ],
+  "flagship": [
+   {
+    "text": "LightHouse Freshmen Orientation Camp (LHOC)",
+    "source": "https://osa.nus.edu.sg/freshman-orientation-programme/"
+   }
+  ],
+  "links": [
+   {
+    "text": "Instagram: https://www.instagram.com/nuslighthouse/",
+    "source": "https://osa.nus.edu.sg/freshman-orientation-programme/"
+   }
+  ],
+  "structure": [],
+  "activity": []
+ },
+ {
+  "hub": "houses",
+  "kind": "house",
+  "slug": "pioneer",
+  "name": "Pioneer House",
+  "short": "Pioneer",
+  "serves": "residents of Pioneer House",
+  "kw": [
+   "nus pioneer house",
+   140
+  ],
+  "intro": "Pioneer House is one of the four NUS Houses and, as confirmed by NUSSU, a NUSSU associate body.",
+  "join": "Apply through the NUS hostel application run by OSA.",
+  "todo": [
+   "Official website and socials",
+   "Signature events and orientation camp"
+  ],
+  "related": [
+   "helix",
+   "lighthouse",
+   "valour"
+  ],
+  "events": [
+   "work/rag-flag"
+  ],
+  "srcs": [
+   "https://osa.nus.edu.sg/accommodation/hostel-options/",
+   "https://nussu.net/about"
+  ],
+  "facts": [
+   {
+    "text": "OSA says Pioneer House focuses on proactive pastoral care and mentoring.",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   },
+   {
+    "text": "Its signature Peer Mentorship Programme gives freshmen academic guidance and student-life care from a select group of senior Peer Mentors.",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   }
+  ],
+  "flagship": [
+   {
+    "text": "Peer Mentorship Programme",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   }
+  ],
+  "links": [],
+  "structure": [],
+  "activity": []
+ },
+ {
+  "hub": "houses",
+  "kind": "house",
+  "slug": "valour",
+  "name": "Valour House",
+  "short": "Valour",
+  "serves": "residents of Valour House, especially athletes",
+  "kw": [
+   "nus valour house",
+   480
+  ],
+  "intro": "Valour House is NUS's first sports-themed hostel and, as confirmed by NUSSU, a NUSSU associate body.",
+  "join": "Apply through the NUS hostel application run by OSA.",
+  "todo": [
+   "Official website and socials",
+   "Signature events and orientation camp",
+   "Whether its search volume (480) matches the NUS hostel"
+  ],
+  "related": [
+   "helix",
+   "lighthouse",
+   "pioneer"
+  ],
+  "events": [
+   "work/rag-flag"
+  ],
+  "srcs": [
+   "https://osa.nus.edu.sg/accommodation/hostel-options/",
+   "https://nussu.net/about"
+  ],
+  "facts": [
+   {
+    "text": "OSA says it sits beside the University Sports Centre and invites students to discover resilience.",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   },
+   {
+    "text": "It offers sports programmes, facilities, a performance lab and a recovery lounge for new and seasoned athletes.",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   }
+  ],
+  "flagship": [],
+  "links": [],
+  "structure": [],
+  "activity": []
+ },
+ {
+  "hub": "colleges",
+  "kind": "residential college",
+  "slug": "acacia",
+  "name": "Acacia College",
+  "short": "Acacia",
+  "serves": "residents of Acacia College",
+  "kw": [
+   "nus acacia college",
+   0
+  ],
+  "intro": "Acacia College is the newest NUS residential college and, as confirmed by NUSSU, a NUSSU associate body.",
+  "join": "Apply through the Joint Residential College Admission (JRCA) portal run by OSA.",
+  "todo": [
+   "Socials",
+   "Confirm FOC date range against the OSA page (the weekly email of 13 Jul 2026 gives 28 to 31 July)"
+  ],
+  "related": [
+   "capt",
+   "rc4",
+   "tembusu"
+  ],
+  "events": [
+   "work/rag-flag"
+  ],
+  "srcs": [
+   "https://osa.nus.edu.sg/accommodation/hostel-options/",
+   "https://acacia.nus.edu.sg/events-2025",
+   "https://nussu.net/about"
+  ],
+  "facts": [
+   {
+    "text": "Its motto is 'Action. Imagination'. OSA says residents examine the social, cultural and ethical implications of Artificial Intelligence.",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   },
+   {
+    "text": "Its 2025 events included a first Welcome Dinner, a Reading Club session with NUS Libraries and Inter-House Games.",
+    "source": "https://acacia.nus.edu.sg/events-2025"
+   },
+   {
+    "text": "The 2026 freshman orientation camp, Acacia FOC: Solaria, ran from 28 to 31 July 2026.",
+    "source": "https://osa.nus.edu.sg/freshman-orientation-programme/"
+   }
+  ],
+  "flagship": [
+   {
+    "text": "Acacia FOC: Solaria",
+    "source": "https://osa.nus.edu.sg/freshman-orientation-programme/"
+   }
+  ],
+  "links": [
+   {
+    "text": "Enquiries: acacia@nus.edu.sg (from OSA)",
+    "source": "https://osa.nus.edu.sg/accommodation/hostel-options/"
+   },
+   {
+    "text": "College events page: https://acacia.nus.edu.sg/events-2025",
+    "source": "https://acacia.nus.edu.sg/events-2025"
+   }
+  ],
+  "structure": [],
+  "activity": [
+   {
+    "text": "Acacia FOC: Solaria ran from 28 to 31 July 2026.",
+    "broadcasts": [
+     {
+      "date": "13 Jul 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/130726"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "hub": "committees",
+  "kind": "NUSSU committee",
+  "slug": "isr",
+  "name": "NUSSU International Students' Relations",
+  "short": "ISR",
+  "serves": "international and local students who want to meet each other",
+  "kw": [
+   "nus buddy programme",
+   10
+  ],
+  "intro": "International Students' Relations (ISR) is the NUSSU body that bridges local and international students at NUS. NUSSU has confirmed it as one of its bodies.",
+  "join": "ISR recruits committee members each August (AY24/25, AY25/26, AY26/27).",
+  "todo": [
+   "Which cell ISR sits under"
+  ],
+  "related": [
+   "special-projects",
+   "student-life",
+   "student-welfare"
+  ],
+  "events": [],
+  "srcs": [
+   "https://nussu.net/about"
+  ],
+  "facts": [
+   {
+    "text": "ISR recruits an organising committee every August, open to local and international students.",
+    "source": "https://nussu.net/about"
+   },
+   {
+    "text": "Its programmes: the International Students' Buddy Programme, Culture Connect (beach day, picnic), Global Cultural Festival, International Students' Day, welfare packs and food workshops.",
+    "source": "https://nussu.net/about"
+   }
+  ],
+  "flagship": [
+   {
+    "text": "Global Cultural Festival",
+    "source": "https://nussu.net/about"
+   },
+   {
+    "text": "International Students' Buddy Programme",
+    "source": "https://nussu.net/about"
+   }
+  ],
+  "links": [
+   {
+    "text": "Instagram: https://www.instagram.com/nussuisr",
+    "source": "https://nussu.net/about"
+   },
+   {
+    "text": "Instagram: https://www.instagram.com/nussuisr",
+    "source": "broadcast emails"
+   }
+  ],
+  "structure": [],
+  "activity": [
+   {
+    "text": "The My Super Sidekick series in spring 2024: a scavenger hunt at Fort Canning on 16 March and a picnic at Marina Barrage on 7 April.",
+    "broadcasts": [
+     {
+      "date": "4 Mar 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/040324"
+     },
+     {
+      "date": "25 Mar 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/250324"
+     }
+    ]
+   },
+   {
+    "text": "International Students' Day on 2 April 2024 at UTown, with cultural booths, and an international students' welfare pack on 16 April 2024 at UTown Foyer.",
+    "broadcasts": [
+     {
+      "date": "1 Apr 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/010424"
+     },
+     {
+      "date": "8 Apr 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/080424"
+     }
+    ]
+   },
+   {
+    "text": "Culture Connect beach days on 8 February 2025 and 7 February 2026, Global Cultural Festival on 19 March 2025 and 26 March 2026 at UTown Plaza, a picnic day on 29 March 2025 and Flavours Without Border on 27 March 2026.",
+    "broadcasts": [
+     {
+      "date": "27 Jan 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/270125"
+     },
+     {
+      "date": "17 Mar 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/170325"
+     },
+     {
+      "date": "28 Jan 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/280126"
+     },
+     {
+      "date": "23 Mar 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/230326"
+     }
+    ]
+   },
+   {
+    "text": "The Buddy Programme took sign-ups in 2024, 2025 (to 14 July) and 2026 (to 11 July).",
+    "broadcasts": [
+     {
+      "date": "8 Jul 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/080724"
+     },
+     {
+      "date": "9 Jun 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/090625"
+     },
+     {
+      "date": "15 Jun 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/150626"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "hub": "committees",
+  "kind": "NUSSU committee",
+  "slug": "commit",
+  "name": "NUSSU Committee for Information Technology",
+  "short": "commIT",
+  "serves": "NUS students who want IT and design skills",
+  "kw": [
+   "nus hackathon",
+   70
+  ],
+  "intro": "The NUSSU Committee for Information Technology, commIT, runs skills workshops and tech events for NUS students. NUSSU has confirmed it as one of its bodies.",
+  "join": "Follow @nussucommit and its Telegram blast.",
+  "todo": [
+   "Whether commIT is still active (the last email item is April 2026)",
+   "Which cell it sits under"
+  ],
+  "related": [
+   "isr",
+   "special-projects",
+   "vpc"
+  ],
+  "events": [],
+  "srcs": [
+   "https://nussu.net/about"
+  ],
+  "facts": [
+   {
+    "text": "In 2024 it ran free beginner workshops in Photoshop, Illustrator, Premiere Pro and HTML, a three-day Photoshop camp (Cyberia 2024) and, with NUS IT, a sponsored SailPoint cyber-security certification programme.",
+    "source": "https://nussu.net/about"
+   },
+   {
+    "text": "In 2026 it ran an AI hackathon with Agnes AI on 5 April.",
+    "source": "https://nussu.net/about"
+   }
+  ],
+  "flagship": [
+   {
+    "text": "Cyberia (2024)",
+    "source": "https://nussu.net/about"
+   },
+   {
+    "text": "commIT x Agnes AI OpenClaw Hackathon (2026)",
+    "source": "https://nussu.net/about"
+   }
+  ],
+  "links": [
+   {
+    "text": "Instagram: https://www.instagram.com/nussucommit",
+    "source": "https://nussu.net/about"
+   }
+  ],
+  "structure": [],
+  "activity": [
+   {
+    "text": "Cyberia 2024 was a three-day Photoshop camp for $30. Free Adobe Illustrator, Photoshop and Premiere Pro workshops ran on 17 February 2024 and HTML workshops on 6 April 2024.",
+    "broadcasts": [
+     {
+      "date": "22 Jan 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/220124"
+     },
+     {
+      "date": "12 Feb 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/120224"
+     },
+     {
+      "date": "19 Feb 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/190224"
+     },
+     {
+      "date": "1 Apr 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/010424"
+     }
+    ]
+   },
+   {
+    "text": "A Telegram blast launched in March 2024. The AI hackathon with Agnes AI took place on 5 April 2026.",
+    "broadcasts": [
+     {
+      "date": "11 Mar 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/110324"
+     },
+     {
+      "date": "30 Mar 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/300326"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "hub": "committees",
+  "kind": "NUSSU committee",
+  "slug": "arceu",
+  "name": "NUSSU Alumni Relations & Community Engagement Unit",
+  "short": "ARCEU",
+  "serves": "NUS students who want to meet alumni and the community",
+  "kw": [
+   "nus alumni",
+   390
+  ],
+  "intro": "The Alumni Relations & Community Engagement Unit (ARCEU) connects students with alumni and the wider community. It is one of four units of NUSSU's External Cell, and NUSSU has confirmed it as one of its bodies.",
+  "join": "The External Cell recruits heads and executives each autumn.",
+  "todo": [
+   "Socials",
+   "Confirm 'nus alumni' (390) is an NUS Alumni Office term and not worth targeting"
+  ],
+  "related": [
+   "global-relations",
+   "bizcom",
+   "nve"
+  ],
+  "events": [],
+  "srcs": [
+   "https://nussu.net/about"
+  ],
+  "facts": [
+   {
+    "text": "It ran the HDB MyNiceHome roadshow on 17 and 18 April 2024 at UTown Plaza.",
+    "source": "https://nussu.net/about"
+   },
+   {
+    "text": "It hosted a dialogue with Minister Desmond Lee and the HDB CEO on 26 March 2025.",
+    "source": "https://nussu.net/about"
+   },
+   {
+    "text": "Trek and Connect 2026 put students with alumni at the Botanic Gardens on 7 and 28 March 2026.",
+    "source": "https://nussu.net/about"
+   }
+  ],
+  "flagship": [
+   {
+    "text": "Trek and Connect",
+    "source": "https://nussu.net/about"
+   }
+  ],
+  "links": [],
+  "structure": [],
+  "activity": [
+   {
+    "text": "HDB MyNiceHome roadshow (17 and 18 April 2024), a dialogue with Minister Desmond Lee (26 March 2025) and Trek and Connect (7 and 28 March 2026).",
+    "broadcasts": [
+     {
+      "date": "1 Apr 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/010424"
+     },
+     {
+      "date": "24 Mar 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/240325"
+     },
+     {
+      "date": "23 Feb 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/230226"
+     }
+    ]
+   },
+   {
+    "text": "In the 46th term the unit sat in the Relations Cell with the Global Relations Unit, Training & Development and the Business Committee. The 2025 recruitment names the same four units as the External Cell.",
+    "broadcasts": [
+     {
+      "date": "4 Nov 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/041124"
+     },
+     {
+      "date": "10 Nov 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/101125"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "hub": "committees",
+  "kind": "NUSSU committee",
+  "slug": "nve",
+  "name": "NUSSU Venture Enterprise",
+  "short": "NVE",
+  "serves": "NUS students who want NUS-themed merchandise and design work",
+  "kw": [
+   "nus merchandise",
+   0
+  ],
+  "intro": "NUSSU Venture Enterprise (NVE) makes NUS-themed merchandise from designs by students. NUSSU has confirmed it as one of its bodies.",
+  "join": "TODO: ask NVE how to join.",
+  "todo": [
+   "Socials and shop link",
+   "Whether NVE is still running after 2024 (no later items)",
+   "Which cell NVE sits under"
+  ],
+  "related": [
+   "bizcom",
+   "arceu",
+   "special-projects"
+  ],
+  "events": [],
+  "srcs": [
+   "https://nussu.net/about"
+  ],
+  "facts": [
+   {
+    "text": "In January 2024 NVE ran a design challenge: winners got free merchandise and 80% of presale profits.",
+    "source": "https://nussu.net/about"
+   },
+   {
+    "text": "Students voted on the designs in April 2024, and presales of the first NVE collection opened in July 2024.",
+    "source": "https://nussu.net/about"
+   }
+  ],
+  "flagship": [
+   {
+    "text": "NVE design challenge",
+    "source": "https://nussu.net/about"
+   }
+  ],
+  "links": [],
+  "structure": [],
+  "activity": [
+   {
+    "text": "Design challenge (January 2024), design voting with 10 free merchandise prizes (April 2024) and first collection presales (July 2024).",
+    "broadcasts": [
+     {
+      "date": "15 Jan 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/150124"
+     },
+     {
+      "date": "8 Apr 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/080424"
+     },
+     {
+      "date": "15 Jul 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/150724"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "hub": "committees",
+  "kind": "NUSSU committee",
+  "slug": "special-projects",
+  "name": "NUSSU Special Projects",
+  "short": "Special Projects",
+  "serves": "NUS students who enjoy campus events",
+  "kw": [
+   "nus movie under the stars",
+   0
+  ],
+  "intro": "NUSSU Special Projects plans one-off campus events. It sits under the Student Life Cell, and NUSSU has confirmed it as one of its bodies.",
+  "join": "Special Projects recruited in January 2026 and recruits volunteers per event (the Halloween committee in September 2026).",
+  "todo": [
+   "Instagram handle"
+  ],
+  "related": [
+   "isr",
+   "commit",
+   "student-life"
+  ],
+  "events": [
+   "work/supernova"
+  ],
+  "srcs": [
+   "https://nussu.net/about"
+  ],
+  "facts": [
+   {
+    "text": "Valentine's Day 2025 was 'Connected Through Threads' on 11 February at UTown Foyer.",
+    "source": "https://nussu.net/about"
+   },
+   {
+    "text": "Movie Under the Stars ran on 4 April 2025, in March 2026 for International Women's Day and on 15 April 2026 at YIH.",
+    "source": "https://nussu.net/about"
+   },
+   {
+    "text": "HallowNUS, called NUS' first Halloween event, is set for 30 October 2026 at Town Plaza.",
+    "source": "https://nussu.net/about"
+   },
+   {
+    "text": "The 46th term's Student Life roles list Supernova under Special Projects.",
+    "source": "https://nussu.net/about"
+   }
+  ],
+  "flagship": [
+   {
+    "text": "Valentine's Day",
+    "source": "https://nussu.net/about"
+   },
+   {
+    "text": "Movie Under the Stars",
+    "source": "https://nussu.net/about"
+   },
+   {
+    "text": "HallowNUS",
+    "source": "https://nussu.net/about"
+   }
+  ],
+  "links": [
+   {
+    "text": "Telegram: https://t.me/nussuspecialprojects",
+    "source": "https://nussu.net/about"
+   }
+  ],
+  "structure": [],
+  "activity": [
+   {
+    "text": "Special Projects recruited in January 2026.",
+    "broadcasts": [
+     {
+      "date": "4 Jan 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/040126"
+     },
+     {
+      "date": "12 Jan 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/120126"
+     },
+     {
+      "date": "14 Jan 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/140126"
+     }
+    ]
+   },
+   {
+    "text": "Events: Valentine's Day 2025, Movie Under the Stars (2025, March and April 2026) and HallowNUS (30 October 2026).",
+    "broadcasts": [
+     {
+      "date": "10 Feb 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/100225"
+     },
+     {
+      "date": "2 Apr 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/020425"
+     },
+     {
+      "date": "16 Mar 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/160326"
+     },
+     {
+      "date": "13 Apr 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/130426"
+     },
+     {
+      "date": "26 Oct 2026",
+      "url": "https://nussuwebsite-broadcast.netlify.app/261026"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "hub": "committees",
+  "kind": "NUSSU committee",
+  "slug": "global-relations",
+  "name": "NUSSU Global Relations Unit",
+  "short": "GRU",
+  "serves": "NUS student leaders and students interested in global affairs",
+  "kw": [
+   "nus student leaders",
+   0
+  ],
+  "intro": "The Global Relations Unit (GRU) leads NUSSU's global engagement and student leader exchanges. It is one of four units of the External Cell, and NUSSU has confirmed it as one of its bodies.",
+  "join": "The External Cell recruits heads and executives each autumn.",
+  "todo": [
+   "Socials",
+   "Other events (only one found in the emails)"
+  ],
+  "related": [
+   "arceu",
+   "bizcom",
+   "nve"
+  ],
+  "events": [],
+  "srcs": [
+   "https://nussu.net/about"
+  ],
+  "facts": [
+   {
+    "text": "The recruitment post says the unit leads NUS's global engagement and student leader exchanges.",
+    "source": "https://nussu.net/about"
+   },
+   {
+    "text": "In February 2025 it hosted a session with a UN speaker on how the UN shapes global policy affecting ASEAN.",
+    "source": "https://nussu.net/about"
+   }
+  ],
+  "flagship": [],
+  "links": [],
+  "structure": [],
+  "activity": [
+   {
+    "text": "Session with a UN speaker on global policy and ASEAN, February 2025.",
+    "broadcasts": [
+     {
+      "date": "17 Feb 2025",
+      "url": "https://nussuwebsite-broadcast.netlify.app/170225"
+     }
+    ]
+   },
+   {
+    "text": "The Relations Cell recruited heads and executives for its four units in November 2024.",
+    "broadcasts": [
+     {
+      "date": "4 Nov 2024",
+      "url": "https://nussuwebsite-broadcast.netlify.app/041124"
      }
     ]
    }

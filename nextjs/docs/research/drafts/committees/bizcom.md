@@ -16,7 +16,7 @@ The NUSSU Business Committee, BizCom, works with sponsors to bring freebies and 
 The NUSSU Business Committee serves NUS undergraduates who want sponsor perks and giveaways.
 
 - The President's message says BizCom engages sponsors to provide freebies and hosts online giveaways.
-- The External Cell is led by the Vice-President (External).
+- The External Cell is led by the Vice-President (External). NUSSU has confirmed BizCom sits under the External Cell.
 - NUSSU lists five committees: Student Welfare, Student Life, Business Committee, The Ridge and Videography & Photography. The President's message groups them into cells: the Welfare Cell, the Student Life Cell and the External Cell.
 
 ## How to join

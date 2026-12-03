@@ -21,6 +21,10 @@ The Medicine & Nursing Club serves Medicine and Nursing students at the Yong Loo
 - Under NUS Regulation 9, every full-time undergraduate is a member of the constituent club of their faculty, and the club is managed by a management committee elected by its members. Each club sends representatives to the NUSSU Council, so your faculty's voice reaches the Union.
 - The club's budget is approved each year by the Dean of its Faculty or equivalent, and its funds are held by the University.
 
+## Structure
+
+- The NUS Nursing Sub-Club serves nursing students, with an Events and a Welfare-Logistics committee, and runs a freshmen camp in late June.
+
 ## How to join
 
 Medicine and Nursing students are members automatically. Contact the club through Instagram.
@@ -64,6 +68,5 @@ Back to the [Clubs hub](/clubs) and the [About page](/about).
 
 ## Open items
 
-1. Confirm the legal name (NUSSU lists Medicine & Nursing Club; Regulation 9 lists Students' Medical Club)
-2. Flagship events
-3. Whether the contact email is current
+1. Flagship events
+2. Whether the contact email is current

@@ -42,6 +42,8 @@ From NUSSU's weekly emails, 2024 to 2026 (the date is the email's issue date).
 
 ## Contact
 
+- Telegram: https://t.me/nuspasg
+- Email: nuspa.president@u.nus.edu (as listed on NUSync)
 - Contact email (as listed on NUSync): nuspa.president@u.nus.edu
 - Telegram: https://t.me/nuspasg
 - NUSSU feedback form: in the footer of every page.

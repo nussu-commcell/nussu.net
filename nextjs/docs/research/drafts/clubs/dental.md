@@ -22,6 +22,10 @@ The Dental Club serves students of the NUS Faculty of Dentistry.
 - Under NUS Regulation 9, every full-time undergraduate is a member of the constituent club of their faculty, and the club is managed by a management committee elected by its members. Each club sends representatives to the NUSSU Council, so your faculty's voice reaches the Union.
 - The club's budget is approved each year by the Dean of its Faculty or equivalent, and its funds are held by the University.
 
+## Structure
+
+- The separate Dental Society, founded in 1949, is run by an elected Executive Committee split into External and Internal Affairs Committees. No sub-committee list is published for the Dental Club itself.
+
 ## Flagship events
 
 - NUSMU Exchange (with University of Malaya)

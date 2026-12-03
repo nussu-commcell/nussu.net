@@ -42,6 +42,7 @@ From NUSSU's weekly emails, 2024 to 2026 (the date is the email's issue date).
 
 ## Contact
 
+- Website: https://www.nuscomputing.com/
 - Instagram: https://www.instagram.com/NUSComputingClub/
 - Telegram announcements: https://t.me/nuscomputingclub
 - NUSSU feedback form: in the footer of every page.

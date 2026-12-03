@@ -21,6 +21,11 @@ The NUS College Club serves students of NUS College.
 - Under NUS Regulation 9, every full-time undergraduate is a member of the constituent club of their faculty, and the club is managed by a management committee elected by its members. Each club sends representatives to the NUSSU Council, so your faculty's voice reaches the Union.
 - The club's budget is approved each year by the Dean of its Faculty or equivalent, and its funds are held by the University.
 
+## Structure
+
+- The NUS College Club (NUSCC) has a management committee, Cultural Arts and Sports Directorates, a Presidential Directorate (Community Engagement, Communications, Training, Alumni Relations, NUSC Wiki, NUSC Mascot) and a Secretariat. Sources disagree on the Secretariat's subcommittees (Makers' Studio, Logistics, Spaces, Technologies).
+- Interest groups listed by the college include NUSC Ultimate, Volleyball, Track, Netball, Touch Rugby, Mandopop, Philosophy Club, NUSCinema, Salam and NUSCamera.
+
 ## Flagship events
 
 - Wednesdays at NUSC

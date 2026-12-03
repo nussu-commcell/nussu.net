@@ -1,7 +1,7 @@
 ---
 slug: /colleges
 title_tag: NUS Residential Colleges
-meta_description: The residential colleges on the NUSSU Council: CAPT, RC4, Tembusu and Ridge View, and how a college differs from a hall.
+meta_description: The five residential colleges on the NUSSU Council: CAPT, RC4, Tembusu, Ridge View and Acacia, and how a college differs from a hall.
 primary_keyword: nus residential colleges (390 searches a month in Singapore)
 secondary_keywords: nus rc4 (140), nus tembusu (140), nus rvrc (110)
 parent: /halls
@@ -10,7 +10,7 @@ schema: BreadcrumbList, FAQPage, ItemList
 
 # NUS Residential Colleges
 
-Four residential colleges sit on the NUSSU Council as associate bodies: the College of Alice & Peter Tan, Residential
+Five residential colleges sit on the NUSSU Council as associate bodies: the College of Alice & Peter Tan, Residential
 College 4, Tembusu College and Ridge View Residential College. A college mixes living with a compulsory academic
 programme, which is the main difference from a hall.
 
@@ -20,7 +20,7 @@ NUS OSA lists residential colleges as one of four types of on-campus home, next 
 residences. Colleges have a compulsory meal plan and a compulsory academic programme (not required for exchange
 students), hostel activities, and common and shared toilets. Only Ridge View has both single and double rooms.
 
-NUSSU's About page lists the four colleges below as associate bodies.
+NUSSU's About page lists the first four colleges below as associate bodies, and NUSSU has confirmed Acacia College as the fifth.
 
 ## The colleges
 
@@ -30,9 +30,7 @@ NUSSU's About page lists the four colleges below as associate bodies.
   projects.
 - [Tembusu College](/colleges/tembusu). A 21-storey college where learning runs through daily life.
 - [Ridge View Residential College](/colleges/rvrc). Interconnected buildings in lush grounds, in a close-knit community.
-
-OSA also lists Acacia College, the newest college, which is not on NUSSU's associate body list. TODO: ask NUSSU whether
-it is, or will be, an associate body before adding a page.
+- [Acacia College](/colleges/acacia). The newest college, with a focus on the social and ethical implications of AI. NUSSU has confirmed it as an associate body.
 
 ## Colleges and halls
 
@@ -51,7 +49,7 @@ when OSA's page was read. TODO: add the next window once OSA publishes it. See t
 Colleges have a compulsory academic programme. Halls have an optional one.
 
 **Are colleges part of NUSSU?**
-The four above are listed as associate bodies on NUSSU's About page.
+All five are associate bodies (four on NUSSU's About page, Acacia confirmed by NUSSU).
 
 **Who handles applications?**
 OSA, through the JRCA portal.
@@ -63,5 +61,5 @@ OSA, through the JRCA portal.
 
 ## Open items
 
-1. NUSSU to confirm Acacia College and the houses.
+1. Update the About page to list Acacia College and the four Houses.
 2. Next application window.

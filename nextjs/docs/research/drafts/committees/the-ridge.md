@@ -19,6 +19,7 @@ The NUSSU The Ridge serves NUS students who read and write about student life.
 - It rebranded in AY23/24 as a student life magazine, with the first issue produced with NUSSU support.
 - The Ridge acknowledges that it relies on NUSSU financially to print copies for campus distribution.
 - Past issues are on Issuu.
+- NUSSU has confirmed that the Communications Director oversees The Ridge.
 - NUSSU lists five committees: Student Welfare, Student Life, Business Committee, The Ridge and Videography & Photography. The President's message groups them into cells: the Welfare Cell, the Student Life Cell and the External Cell.
 
 ## Flagship events

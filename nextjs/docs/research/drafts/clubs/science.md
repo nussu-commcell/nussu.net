@@ -22,6 +22,12 @@ The Students' Science Club serves undergraduates in the NUS Faculty of Science.
 - Under NUS Regulation 9, every full-time undergraduate is a member of the constituent club of their faculty, and the club is managed by a management committee elected by its members. Each club sends representatives to the NUSSU Council, so your faculty's voice reaches the Union.
 - The club's budget is approved each year by the Dean of its Faculty or equivalent, and its funds are held by the University.
 
+## Structure
+
+- Management committee: Presidential Cell, Relations, Internal Affairs, Freshmen Orientation Projects.
+- Subcommittees: Alumni Relations, Communications, Sports, Science Volunteer Corps, Welfare, Project Angel, Science Camp, Science Orientation Week, Receiving and Giving, Flag, FOPCC, Bash.
+- Academic societies: American Chemical Society, Bachelor of Environmental Studies, Chemical Sciences Society, Data Science and Economics Society, Food Science & Technology Society, Life Sciences Society, Mathematics Society, Physics Society, Statistics and Data Science Society, Pharmaceutical Society.
+
 ## Flagship events
 
 - Science Orientation Week
@@ -42,7 +48,13 @@ From NUSSU's weekly emails, 2024 to 2026 (the date is the email's issue date).
 
 ## Contact
 
-- Telegram channel: https://t.me/NUSScienceClub (listed in search results, verify)
+- Instagram: https://www.instagram.com/nussciclub
+- Welfare Instagram: https://www.instagram.com/nussciencewelfare
+- Facebook: nus.science.club
+- Telegram: https://t.me/NUSScienceClub
+- Email: nusscienceclub@u.nus.edu
+- Website: https://www.nussciencelife.com
+- TODO: add official links and contact once confirmed by the body.
 - NUSSU feedback form: in the footer of every page.
 
 ## FAQ
@@ -67,6 +79,7 @@ Back to the [Clubs hub](/clubs) and the [About page](/about).
 - https://osa.nus.edu.sg/freshman-orientation-programme/
 - https://nussu.net/about
 - https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf
+- https://www.nussciencelife.com/welfare
 - Broadcast 18 Aug 2025: https://nussuwebsite-broadcast.netlify.app/180825
 - Broadcast 1 Jun 2026: https://nussuwebsite-broadcast.netlify.app/010626
 

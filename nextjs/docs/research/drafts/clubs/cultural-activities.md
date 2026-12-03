@@ -42,6 +42,7 @@ From NUSSU's weekly emails, 2024 to 2026 (the date is the email's issue date).
 
 ## Contact
 
+- Instagram: @NUS_CAC (per an OSA story), Telegram: https://t.me/nuscac
 - Telegram: https://t.me/nuscac (from search results, verify)
 - Instagram handles seen on CAC posts: @overdrive_nuscac (OVERDRIVE), @nussupernova (Supernova)
 - NUSSU feedback form: in the footer of every page.

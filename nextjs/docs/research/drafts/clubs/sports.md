@@ -22,6 +22,10 @@ The Students' Sports Club serves all NUS students who play, organise or support 
 - Regulation 9 makes Sports Club membership optional.
 - This club is not tied to a faculty. Membership is optional, it is managed by an elected management committee, and its budget is approved by the Dean of Students.
 
+## Structure
+
+- OSA says the club has 18 member groups and five signature events. The groups and events are not listed on that page; Sports Club Day 2024 grouped them into land, indoor, water and martial arts.
+
 ## Flagship events
 
 - Inter-Faculty Games (IFG)
@@ -67,6 +71,7 @@ Back to the [Clubs hub](/clubs) and the [About page](/about).
 - https://temasek.nus.edu.sg/event/ihg/
 - https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf
 - https://nussu.net/about
+- https://osa.nus.edu.sg/experience-communities/sports
 - Broadcast 8 Jan 2024: https://nussuwebsite-broadcast.netlify.app/080124
 - Broadcast 4 Aug 2025: https://nussuwebsite-broadcast.netlify.app/040825
 - Broadcast 17 Aug 2026: https://nussuwebsite-broadcast.netlify.app/170826

@@ -16,6 +16,7 @@ The Videography & Photography Committee (VPC) is one of the five committees list
 The NUSSU Videography & Photography Committee serves NUSSU and its events (TODO: confirm with NUSSU).
 
 - NUSSU's About page lists the committee and links to its Instagram account.
+- NUSSU has confirmed that the Communications Director oversees the VPC.
 - NUSSU lists five committees: Student Welfare, Student Life, Business Committee, The Ridge and Videography & Photography. The President's message groups them into cells: the Welfare Cell, the Student Life Cell and the External Cell.
 
 ## How to join
