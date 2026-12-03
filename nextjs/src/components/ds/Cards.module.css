@@ -59,17 +59,22 @@
 }
 
 /* No photo: a NUS blue tile with the short name in Frutiger Bold. */
+.image { container-type: inline-size; }
+
 .mark {
   align-items: center;
   background-color: var(--token-344c1d07-4a95-4174-b644-c53d4db8840d, #003d7c);
   color: var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa);
   display: flex;
   font-family: "Frutiger Bold", "Frutiger Bold Placeholder", sans-serif;
-  font-size: 56px;
+  /* Size to the tile so long names ("Conservatory Club") wrap between words, never inside one. */
+  font-size: clamp(24px, 13cqw, 56px);
   height: 100%;
   justify-content: center;
   line-height: 120%;
-  overflow-wrap: anywhere;
+  overflow-wrap: normal;
+  text-wrap: balance;
+  word-break: normal;
   padding: 24px;
   text-align: center;
   width: 100%;
@@ -193,6 +198,6 @@
     grid-template-columns: minmax(0, 1fr);
   }
   .mark {
-    font-size: 44px;
+    font-size: clamp(24px, 13cqw, 44px);
   }
 }
