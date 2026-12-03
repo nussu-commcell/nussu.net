@@ -197,3 +197,48 @@
     width: 100%;
   }
 }
+
+/* Work pages: template menu. Address and Contact are separate blocks in the right part. */
+.linkBlock {
+  display: block;
+  flex: none;
+  height: auto;
+  position: relative;
+  width: auto;
+}
+
+.workAddress {
+  align-content: flex-start;
+  align-items: flex-end;
+  flex-direction: column;
+  gap: 16px;
+  justify-content: flex-start;
+}
+
+.workContact {
+  align-content: flex-start;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 16px;
+}
+
+@media (min-width: 810px) and (max-width: 1279px) {
+  .workContact {
+    width: 200px;
+  }
+}
+
+@media (min-width: 1280px) and (max-width: 1439px) {
+  .bp3 .workContact {
+    width: 200px;
+  }
+}
+
+@media (max-width: 809px) {
+  .workAddress {
+    align-items: flex-start;
+  }
+  .workContact {
+    width: 200px;
+  }
+}

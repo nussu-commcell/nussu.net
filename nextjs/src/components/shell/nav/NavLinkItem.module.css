@@ -26,8 +26,10 @@
   width: min-content;
 }
 
-.link:hover {
-  padding-left: 50px;
+@media (hover: hover) {
+  .link:hover {
+    padding-left: 50px;
+  }
 }
 
 .text {
@@ -48,9 +50,14 @@
   width: auto;
 }
 
-.current .text,
-.link:hover .text {
+.current .text {
   color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
+}
+
+@media (hover: hover) {
+  .link:hover .text {
+    color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
+  }
 }
 
 @media (max-width: 1439px) and (min-width: 810px) {

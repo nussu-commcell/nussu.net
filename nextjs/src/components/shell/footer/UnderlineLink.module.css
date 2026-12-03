@@ -38,7 +38,9 @@
   width: 100%;
 }
 
-.link:hover .underline {
-  opacity: 0;
-  width: 2px;
+@media (hover: hover) {
+  .link:hover .underline {
+    opacity: 0;
+    width: 2px;
+  }
 }

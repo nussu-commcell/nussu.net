@@ -15,6 +15,20 @@ export const NAV_LINKS = [
   { label: "YIH Reopening", href: "/yih-reopening" },
 ] as const;
 
+/** Pages whose menu has only five entries (404, blog posts): no "YIH Reopening". */
+export const NAV_LINKS_FIVE = NAV_LINKS.slice(0, 5);
+
+/** Work pages on Framer carry a leftover template menu (fake New York address, links to the template seller). Not used: work pages get the blog menu layout with NUSSU content (intended difference). */
+export const NAV_LINKS_WORK = [
+  { label: "Home", href: "/" },
+  { label: "About", href: "/about" },
+  { label: "Projects", href: "/campus-life" },
+  { label: "Stories", href: "/resources" },
+  { label: "Contact", href: "mailto:hi@cocobasic.com" },
+] as const;
+export const WORK_MENU_EMAIL = "mailto:hi@cocobasic.com";
+export const WORK_MENU_SITE = "https://cocobasic.lemonsqueezy.com";
+
 export const SOCIAL_ICONS = [
   { href: "https://t.me/nushappenings", label: "Telegram", icon: "telegram" },
   { href: "https://www.tiktok.com/@my.nussu", label: "TikTok", icon: "tiktok" },

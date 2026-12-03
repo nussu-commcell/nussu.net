@@ -1,5 +1,5 @@
 import { Footer } from "./Footer";
-import { Navigation, type NavVariant } from "./Navigation";
+import { Navigation, type MenuKind, type NavVariant } from "./Navigation";
 import styles from "./Page.module.css";
 
 /**
@@ -12,6 +12,7 @@ import styles from "./Page.module.css";
  * - `current`: menu entry shown in orange. Default: the current pathname. Use "/" on the 404 page.
  * - `trigger`: render the 40px Menu Trigger strip at the end of the body. Default true; false on Home.
  * - `triggerColor`: its colour (YIH Reopening uses #f4f4f4).
+ * - `menu`: which menu overlay ("full" six links, "five" for the 404, "blog" five links with stacked address, "work" template menu). Default: by pathname.
  * - `reveal`: sticky footer revealed by the body scrolling over it. Default true; false on YIH Reopening.
  */
 export function Page({
@@ -22,6 +23,7 @@ export function Page({
   trigger = true,
   triggerColor,
   reveal = true,
+  menu,
 }: {
   children: React.ReactNode;
   laptop?: boolean;
@@ -30,10 +32,11 @@ export function Page({
   trigger?: boolean;
   triggerColor?: string;
   reveal?: boolean;
+  menu?: MenuKind;
 }) {
   return (
     <div className={styles.root}>
-      <Navigation variant={nav} current={current} bp3={!laptop} />
+      <Navigation variant={nav} current={current} bp3={!laptop} menu={menu} />
       <main className={styles.body} data-section="Body">
         {children}
         {trigger && (

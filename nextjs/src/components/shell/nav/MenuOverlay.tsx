@@ -4,7 +4,7 @@ import Link from "next/link";
 import { AnimatePresence, motion } from "motion/react";
 import { createPortal } from "react-dom";
 import { useEffect, useSyncExternalStore, type CSSProperties } from "react";
-import { ADDRESS, FEEDBACK_URL, NAV_LINKS } from "../data";
+import { ADDRESS, FEEDBACK_URL, NAV_LINKS, NAV_LINKS_FIVE, NAV_LINKS_WORK, WORK_MENU_EMAIL, WORK_MENU_SITE } from "../data";
 import { UnderlineLink } from "../footer/UnderlineLink";
 import styles from "./MenuOverlay.module.css";
 import linkStyles from "./NavLinkItem.module.css";
@@ -28,11 +28,13 @@ export function MenuOverlay({
   open,
   current,
   bp3,
+  kind = "full",
   onClose,
 }: {
   open: boolean;
   current: string | null;
   bp3: boolean;
+  kind?: "full" | "five" | "blog" | "work";
   onClose: () => void;
 }) {
   const isClient = useIsClient();
@@ -65,33 +67,76 @@ export function MenuOverlay({
           >
             <div className={styles.holder} data-section="Menu Width Holder">
               <nav className={styles.left} data-section="Menu Left Part" aria-label="Menu">
-                {NAV_LINKS.map((l) => (
-                  <div className={linkStyles.item} key={l.href}>
-                    <Link
-                      href={l.href}
-                      className={`${linkStyles.link} ${current === l.href ? linkStyles.current : ""}`}
-                      aria-current={current === l.href ? "page" : undefined}
-                      onClick={onClose}
-                    >
-                      <p className={linkStyles.text}>{l.label}</p>
-                    </Link>
-                  </div>
-                ))}
+                {(kind === "work" ? NAV_LINKS_WORK : kind === "five" || kind === "blog" ? NAV_LINKS_FIVE : NAV_LINKS).map((l) => {
+                  const isCurrent = kind !== "work" && current === l.href;
+                  const cls = `${linkStyles.link} ${isCurrent ? linkStyles.current : ""}`;
+                  return (
+                    <div className={linkStyles.item} key={l.href}>
+                      {l.href.startsWith("mailto:") ? (
+                        <a href={l.href} rel="noopener" className={cls} onClick={onClose}>
+                          <p className={linkStyles.text}>{l.label}</p>
+                        </a>
+                      ) : (
+                        <Link href={l.href} className={cls} aria-current={isCurrent ? "page" : undefined} onClick={onClose}>
+                          <p className={linkStyles.text}>{l.label}</p>
+                        </Link>
+                      )}
+                    </div>
+                  );
+                })}
               </nav>
               <div className={styles.right} data-section="Menu Right Part">
-                <div className={styles.address} data-section="Address">
-                  <div className={styles.contact} data-section="Contact">
-                    <UnderlineLink href={FEEDBACK_URL}>Feedback Form</UnderlineLink>
+                {kind === "work" || kind === "blog" ? (
+                  <>
+                    {kind === "blog" && (
+                      <div className={`${styles.contact} ${styles.workContact}`} data-section="Contact">
+                        <UnderlineLink href={FEEDBACK_URL}>Feedback Form</UnderlineLink>
+                      </div>
+                    )}
+                    <div className={`${styles.address} ${styles.workAddress}`} data-section="Address">
+                      <div className={styles.addressText}>
+                        <p
+                          className="p-10y4s5p"
+                          style={{ "--framer-text-color": "var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa)" } as CSSProperties}
+                        >
+                          {kind === "blog" ? (
+                            ADDRESS
+                          ) : (
+                            <>
+                              5174 Super Street 3rd Boulevard
+                              <br />
+                              New York, 82256
+                            </>
+                          )}
+                        </p>
+                      </div>
+                    </div>
+                    {kind === "work" && (
+                      <div className={`${styles.contact} ${styles.workContact}`} data-section="Contact">
+                        <div className={styles.linkBlock}>
+                          <UnderlineLink href={WORK_MENU_EMAIL}>hi@cocobasic.com</UnderlineLink>
+                        </div>
+                        <div className={styles.linkBlock}>
+                          <UnderlineLink href={WORK_MENU_SITE}>cocobasic.com</UnderlineLink>
+                        </div>
+                      </div>
+                    )}
+                  </>
+                ) : (
+                  <div className={styles.address} data-section="Address">
+                    <div className={styles.contact} data-section="Contact">
+                      <UnderlineLink href={FEEDBACK_URL}>Feedback Form</UnderlineLink>
+                    </div>
+                    <div className={styles.addressText}>
+                      <p
+                        className="p-10y4s5p"
+                        style={{ "--framer-text-color": "var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa)" } as CSSProperties}
+                      >
+                        {ADDRESS}
+                      </p>
+                    </div>
                   </div>
-                  <div className={styles.addressText}>
-                    <p
-                      className="p-10y4s5p"
-                      style={{ "--framer-text-color": "var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa)" } as CSSProperties}
-                    >
-                      {ADDRESS}
-                    </p>
-                  </div>
-                </div>
+                )}
               </div>
             </div>
           </motion.div>
