@@ -5,6 +5,7 @@ import { ArrowRight } from "@/components/resources/ArrowRight";
 import { LoopBar } from "@/components/resources/LoopBar";
 import { Reveal } from "@/components/resources/Reveal";
 import { FaqItem } from "./FaqItem";
+import { Lanyard } from "./Lanyard";
 import s from "./Freshman.module.css";
 
 /** Freshman body, ported from the Framer SSR markup (every layer keeps its Framer class id so the CSS pastes as-is). */
@@ -51,13 +52,7 @@ export function FreshmanBody() {
         <div className={cx(s, "framer-kpf0yf")} data-section="Stories">
           <div className={cx(s, "framer-jx0221")} data-section="Hero">
             <div className={cx(s, "framer-58ywz3-container")}>
-              {/* Framer renders a draggable 3D lanyard here (react-three-fiber + physics). It is a still of that
-                  scene for now: same canvas box, one image per breakpoint (see the report). */}
-              <picture>
-                <source media="(max-width: 809.98px)" srcSet="/framer/lanyard-card-sm.webp" />
-                <source media="(max-width: 1439.98px)" srcSet="/framer/lanyard-card-md.webp" />
-                <img src="/framer/lanyard-card-lg.webp" alt="" width={1680} height={952} style={{ display: "block", width: "100%", height: "100%" }} />
-              </picture>
+              <Lanyard />
             </div>
             <div className={cx(s, "framer-1xbiinu")}>
               <div className={cx(s, "framer-ij6qp6")}>

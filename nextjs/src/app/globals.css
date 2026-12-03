@@ -17,6 +17,7 @@
   color: var(--framer-text-color);
   text-decoration: var(--framer-text-decoration, none);
   text-transform: var(--framer-text-transform, none);
+  text-wrap-style: var(--framer-text-wrap-override, var(--framer-text-wrap, auto));
   margin: 0;
 }
 
