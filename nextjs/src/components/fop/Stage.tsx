@@ -13,9 +13,9 @@ export function Stage() {
     <div className="framer-1qs82e4" data-framer-name="Sticky">
       <div className="framer-7obcw8" data-framer-name="Text">
         <div className="framer-1hjxgy4" data-framer-component-type="RichTextContainer" style={{ willChange: "transform", opacity: "1", transform: "none" }}>
-          <p style={v({ "--font-selector": "SGVsdmV0aWNhTmV1ZS1Cb2xk", "--framer-font-family": "\"HelveticaNeue-Bold\", sans-serif", "--framer-font-size": "92px", "--framer-letter-spacing": "-0.02em", "--framer-line-height": "85px", "--framer-text-alignment": "center", "--framer-text-color": "var(--token-4974cc63-f4cc-4716-8755-590f15f8c490, rgb(9, 79, 122))" })} className="framer-text">
+          <h1 aria-label="Are you ready for FOP 2025?" style={v({ "--font-selector": "SGVsdmV0aWNhTmV1ZS1Cb2xk", "--framer-font-family": "\"HelveticaNeue-Bold\", sans-serif", "--framer-font-size": "92px", "--framer-letter-spacing": "-0.02em", "--framer-line-height": "85px", "--framer-text-alignment": "center", "--framer-text-color": "var(--token-4974cc63-f4cc-4716-8755-590f15f8c490, rgb(9, 79, 122))" })} className="framer-text">
             {"ARE YOU READY FOR"}
-          </p>
+          </h1>
         </div>
         <div className="framer-i6rf9o" data-framer-component-type="RichTextContainer" style={{ willChange: "transform", opacity: "1", transform: "none" }}>
           <p style={v({ "--font-selector": "SGVsdmV0aWNhTmV1ZS1Cb2xk", "--framer-font-family": "\"HelveticaNeue-Bold\", sans-serif", "--framer-font-size": "92px", "--framer-letter-spacing": "-0.02em", "--framer-line-height": "85px", "--framer-text-alignment": "center", "--framer-text-color": "var(--token-4974cc63-f4cc-4716-8755-590f15f8c490, rgb(9, 79, 122))" })} className="framer-text">

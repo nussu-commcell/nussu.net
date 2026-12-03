@@ -7,9 +7,9 @@ function Card({ h, i }: { h: Holder; i: number }) {
   const card = i < 3 ? s.card12 : i === 3 ? s.card10 : s.card30;
   const name = (
     <div className={s.rich}>
-      <h2 className={s.holderName} style={{ fontSize: h.nameSize, lineHeight: `${h.nameSize * 1.5}px` }}>
+      <h3 className={s.holderName} style={{ fontSize: h.nameSize, lineHeight: `${h.nameSize * 1.5}px` }}>
         {h.name}
-      </h2>
+      </h3>
     </div>
   );
   const role = (

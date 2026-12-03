@@ -5,6 +5,7 @@ import { ArrowRight } from "@/components/resources/ArrowRight";
 import { LoopBar } from "@/components/resources/LoopBar";
 import { Reveal } from "@/components/resources/Reveal";
 import { FaqItem } from "./FaqItem";
+import { FRESHMAN_FAQ } from "./faq-data";
 import { Lanyard } from "./Lanyard";
 import s from "./Freshman.module.css";
 
@@ -71,16 +72,16 @@ export function FreshmanBody() {
               </div>
               <div className={cx(s, "hidden-1mqszq")} style={{display: "contents"}}>
                 <div className={cx(s, "framer-onhaau")}>
-                  <h1 className="p-1xrfsio" dir="auto">
+                  <h2 className="p-1xrfsio" dir="auto">
                     Join us at NUS Freshmen Orientation Program 2026
-                  </h1>
+                  </h2>
                 </div>
               </div>
               <div className={cx(s, "hidden-ze94yt hidden-jtgwl0")} style={{display: "contents"}}>
                 <div className={cx(s, "framer-onhaau")}>
-                  <h1 className="p-custom" style={{"--font-selector": "RlM7TWFucm9wZS1zZW1pYm9sZA==", "--framer-font-family": "\"Manrope\", \"Manrope Placeholder\", sans-serif", "--framer-font-size": "42px", "--framer-font-weight": "600", "--framer-line-height": "1.1em", "--framer-text-color": "var(--token-2e55662e-d6bf-4329-b432-3c735e37723b, rgb(17, 17, 17))"} as CSSProperties}>
+                  <h2 className="p-custom" style={{"--font-selector": "RlM7TWFucm9wZS1zZW1pYm9sZA==", "--framer-font-family": "\"Manrope\", \"Manrope Placeholder\", sans-serif", "--framer-font-size": "42px", "--framer-font-weight": "600", "--framer-line-height": "1.1em", "--framer-text-color": "var(--token-2e55662e-d6bf-4329-b432-3c735e37723b, rgb(17, 17, 17))"} as CSSProperties}>
                     Join us at NUS Open House Student Village!
-                  </h1>
+                  </h2>
                 </div>
               </div>
               <div className={cx(s, "framer-fb4thz")}>
@@ -139,9 +140,9 @@ export function FreshmanBody() {
                       </div>
                       <div className={cx(s, "framer-1s1cvvh")}>
                         <div className={cx(s, "framer-4utdau")} style={{"--framer-link-text-color": "rgb(0, 153, 255)", "--framer-link-text-decoration": "underline", opacity: "1"} as CSSProperties}>
-                          <h1 className="p-1pqa7l9">
+                          <h3 className="p-1pqa7l9">
                             {"                                            NUSSU RAG & Flag"}
-                          </h1>
+                          </h3>
                         </div>
                         <div className={cx(s, "framer-1g8qat4")} style={{transform: "translateX(-50%)"}}>
                           <div className={cx(s, "framer-qoqmli")} style={{"--extracted-r6o4lv": "rgb(255, 255, 255)", "--framer-link-text-color": "rgb(0, 153, 255)", "--framer-link-text-decoration": "underline"} as CSSProperties}>
@@ -173,9 +174,9 @@ export function FreshmanBody() {
                       </div>
                       <div className={cx(s, "framer-1mg93z5")}>
                         <div className={cx(s, "framer-1g8s6oq")} style={{"--framer-link-text-color": "rgb(0, 153, 255)", "--framer-link-text-decoration": "underline", opacity: "1"} as CSSProperties}>
-                          <h1 className="p-1pqa7l9">
+                          <h3 className="p-1pqa7l9">
                             {"                                        Student Life Fair"}
-                          </h1>
+                          </h3>
                         </div>
                         <div className={cx(s, "framer-14kp5hi")} style={{transform: "translateX(-50%)"}}>
                           <div className={cx(s, "framer-19oe244")} style={{"--extracted-r6o4lv": "rgb(255, 255, 255)", "--framer-link-text-color": "rgb(0, 153, 255)", "--framer-link-text-decoration": "underline"} as CSSProperties}>
@@ -523,9 +524,9 @@ export function FreshmanBody() {
               <div style={{display: "contents"}}>
                 <Reveal as="div" kind="f" className={cx(s, "framer-1ryyqs1-container")}>
                   <div className={cx(s, "framer-O1fM0 framer-15o5j7y framer-v-15o5j7y")} style={{width: "100%"}}>
-                    <FaqItem containerClass="framer-4w7nv2-container" question={"When are NUS FOPs held? "} answer={"Most NUS FOPs are held between June and Mid-August each year. They are usually based on campus grounds, but some activities may be carried out outside."} />
-                    <FaqItem containerClass="framer-1khw5bb-container" question={"Where can Information about the various NUS FOPs be obtained?"} answer={"Every year during NUS Open Day Student Village, major NUSSU entities - i.e. NUSSU Executive Committee (EXCO), Faculty Clubs, Non-faculty clubs, Halls and Residences - will manning booths to share about their various initiatives and projects, in particular, orientation projects and camps for incoming students/freshmen. Attending NUS Open Day is a good opportunity for prospective NUS students to learn about these NUSSU FOPs as they can engage in a more personal and meaningful conversation with returning NUS students to get a first-hand account of their own freshmen experience and learn about NUS student life. General information about the various NUSSU FOPs organised by the major union entities can be obtained from the Union's website which will be regularly updated. For more detailed information about each NUSSU FOP or information about other NUS FOPs, students are advised to check the respective FOP/ FOP organising committee/club's website or Facebook pages for updates"} />
-                    <FaqItem containerClass="framer-1wyoc0n-container" question={"Is it compulsory to attend NUS FOPs?"} answer={"It is not compulsory to attend NUS orientation camps, but incoming freshmen are strongly encouraged to do so as these camps grant freshmen a better opportunity to get to know their batch mates and seniors, who can provide valuable advice and insights on NUS student life and academics."} />
+                    <FaqItem containerClass="framer-4w7nv2-container" question={FRESHMAN_FAQ[0].q} answer={FRESHMAN_FAQ[0].a} />
+                    <FaqItem containerClass="framer-1khw5bb-container" question={FRESHMAN_FAQ[1].q} answer={FRESHMAN_FAQ[1].a} />
+                    <FaqItem containerClass="framer-1wyoc0n-container" question={FRESHMAN_FAQ[2].q} answer={FRESHMAN_FAQ[2].a} />
                   </div>
                 </Reveal>
               </div>

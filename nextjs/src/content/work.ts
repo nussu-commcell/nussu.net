@@ -29,10 +29,10 @@ export const work: WorkItem[] = [
     client: "1 Day",
     service: "NUS UTown Green",
     date: "8 August 2025",
-    cover: img("pMHz9nWjg6Ntqka5OC3qLvkGvs.jpg", 2048, 1365, "experimental shape one"),
+    cover: img("pMHz9nWjg6Ntqka5OC3qLvkGvs.jpg", 2048, 1365, "NUSSU RAG & Flag"),
     gallery: [
-      img("pMHz9nWjg6Ntqka5OC3qLvkGvs.jpg", 2048, 1365, "experimental shape one"),
-      img("iQWkah0tFMMBj2m0x7vlpyKmWzM.jpg", 1920, 1080, "experimental shape two"),
+      img("pMHz9nWjg6Ntqka5OC3qLvkGvs.jpg", 2048, 1365, "NUSSU RAG & Flag"),
+      img("iQWkah0tFMMBj2m0x7vlpyKmWzM.jpg", 1920, 1080, "NUSSU RAG & Flag photo 2"),
     ],
   },
   {
@@ -44,10 +44,10 @@ export const work: WorkItem[] = [
     client: "3 Days",
     service: "Across NUS Campus",
     date: "11 - 13 July 2025",
-    cover: img("MZAMRPXSYtzcG9twaPw6PTvalfw.jpg", 2048, 1365, "image one"),
+    cover: img("MZAMRPXSYtzcG9twaPw6PTvalfw.jpg", 2048, 1365, "NUSSU Union Camp"),
     gallery: [
-      img("MZAMRPXSYtzcG9twaPw6PTvalfw.jpg", 2048, 1365, "image one"),
-      img("THQucRpAxjvUjy5pvI6PYUjduJw.jpg", 1600, 1068, "image two"),
+      img("MZAMRPXSYtzcG9twaPw6PTvalfw.jpg", 2048, 1365, "NUSSU Union Camp"),
+      img("THQucRpAxjvUjy5pvI6PYUjduJw.jpg", 1600, 1068, "NUSSU Union Camp photo 2"),
     ],
   },
   {
@@ -59,10 +59,10 @@ export const work: WorkItem[] = [
     client: "3 Days",
     service: "NUS UTown",
     date: "Semester 1 Week 3/4",
-    cover: img("Z9plf2eNI5KtqXFaSjiJAIRSU.jpg", 1067, 800, "example one"),
+    cover: img("Z9plf2eNI5KtqXFaSjiJAIRSU.jpg", 1067, 800, "NUSSU Freshman Welfare Gift"),
     gallery: [
-      img("Z9plf2eNI5KtqXFaSjiJAIRSU.jpg", 1067, 800, "example one"),
-      img("wQGaMvuMtrG6KKmgpC8oNAWHKE.jpg", 512, 341, ""),
+      img("Z9plf2eNI5KtqXFaSjiJAIRSU.jpg", 1067, 800, "NUSSU Freshman Welfare Gift"),
+      img("wQGaMvuMtrG6KKmgpC8oNAWHKE.jpg", 512, 341, "NUSSU Freshman Welfare Gift photo 2"),
     ],
   },
   {
@@ -74,10 +74,10 @@ export const work: WorkItem[] = [
     client: "1 Week",
     service: "Across NUS Campus",
     date: "Semester 1 Week 3/4",
-    cover: img("EyED9Aho2BHaF2F7397gVxZ2DFY.jpg", 512, 384, ""),
+    cover: img("EyED9Aho2BHaF2F7397gVxZ2DFY.jpg", 512, 384, "NUSSU Exam Welfare Pack"),
     gallery: [
-      img("EyED9Aho2BHaF2F7397gVxZ2DFY.jpg", 512, 384, ""),
-      img("R563rDKK11kcsaA6HracHjiOZPQ.jpg", 512, 227, "shape two"),
+      img("EyED9Aho2BHaF2F7397gVxZ2DFY.jpg", 512, 384, "NUSSU Exam Welfare Pack"),
+      img("R563rDKK11kcsaA6HracHjiOZPQ.jpg", 512, 227, "NUSSU Exam Welfare Pack photo 2"),
     ],
   },
   {
@@ -89,10 +89,10 @@ export const work: WorkItem[] = [
     client: "2 Days",
     service: "UTown",
     date: "13 - 14 August 2025",
-    cover: img("G0k3fT6rtPqZruG1qiSPW2dxODk.png", 1312, 875, "abstract shape"),
+    cover: img("G0k3fT6rtPqZruG1qiSPW2dxODk.png", 1312, 875, "NUSSU Student Life Fair"),
     gallery: [
-      img("G0k3fT6rtPqZruG1qiSPW2dxODk.png", 1312, 875, "abstract shape"),
-      img("UoyVp6i5e4s5m3lqANMTSkqBps.jpg", 1200, 785, "random shape"),
+      img("G0k3fT6rtPqZruG1qiSPW2dxODk.png", 1312, 875, "NUSSU Student Life Fair"),
+      img("UoyVp6i5e4s5m3lqANMTSkqBps.jpg", 1200, 785, "NUSSU Student Life Fair photo 2"),
     ],
   },
   {
@@ -104,10 +104,10 @@ export const work: WorkItem[] = [
     client: "1 Day",
     service: "NUS UTown Green",
     date: "15 August 2025",
-    cover: img("xDi3pMODivzxZ8ZFqN9jcIv1w.png", 804, 536, "example"),
+    cover: img("xDi3pMODivzxZ8ZFqN9jcIv1w.png", 804, 536, "NUSSU Supernova"),
     gallery: [
-      img("xDi3pMODivzxZ8ZFqN9jcIv1w.png", 804, 536, "example"),
-      img("fpXeVsxL9u7RIOIOpZ0b2OpP3Vg.jpg", 1920, 1080, "example two"),
+      img("xDi3pMODivzxZ8ZFqN9jcIv1w.png", 804, 536, "NUSSU Supernova"),
+      img("fpXeVsxL9u7RIOIOpZ0b2OpP3Vg.jpg", 1920, 1080, "NUSSU Supernova photo 2"),
     ],
   },
 ];

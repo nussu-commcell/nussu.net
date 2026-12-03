@@ -1,7 +1,11 @@
 import type { Metadata, Viewport } from "next";
 import Script from "next/script";
 import "./globals.css";
-import { SITE_URL, DEFAULT_TITLE, DEFAULT_DESCRIPTION, OG_IMAGE, SITE_NAME } from "@/lib/site";
+import { SITE_URL, DEFAULT_TITLE, DEFAULT_DESCRIPTION, SITE_NAME } from "@/lib/site";
+import { JsonLd } from "@/components/ds/JsonLd";
+import { OG_SIZE, ogImagePath, siteSchema } from "@/lib/seo";
+
+const OG_IMAGE = { url: ogImagePath("NUS Students' Union (NUSSU)", "Events and student welfare"), ...OG_SIZE, alt: SITE_NAME };
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -24,6 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <body>
         {children}
+        <JsonLd data={siteSchema} />
         {PROD && (
           <>
             {/* Same tags the Framer site carried: GA4, AdSense, Cloudflare Web Analytics. */}

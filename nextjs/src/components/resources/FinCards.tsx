@@ -102,7 +102,7 @@ function Card({ c, state, hoverTitle, onEnter }: { c: CardCfg; state: "default" 
           animate={{ opacity: state === "idle" ? 0 : 1 }}
           style={{ "--framer-link-text-color": "rgb(0, 153, 255)", "--framer-link-text-decoration": "underline" } as CSSProperties}
         >
-          <h1 className="p-1pqa7l9">{hoverTitle}</h1>
+          <h3 className="p-1pqa7l9">{hoverTitle}</h3>
         </motion.div>
         <motion.div layout layoutDependency={state} className={L("tb")} transformTemplate={hover ? undefined : centerX}>
           <motion.div
