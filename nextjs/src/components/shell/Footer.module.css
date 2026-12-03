@@ -1,0 +1,493 @@
+/*
+ * Framer "Footer": sticky orange band that the page body slides over (the body has the higher z-index).
+ * Four Framer variants: Desktop (>= 1440), Laptop (1280 to 1439, pages with four breakpoints),
+ * Tablet (810 up to 1279, or 1439 on pages with three breakpoints) and Phone (<= 809).
+ */
+.root {
+  align-content: flex-end;
+  align-items: flex-end;
+  bottom: 0;
+  display: flex;
+  flex: none;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 10px;
+  height: 724px;
+  justify-content: center;
+  overflow: visible;
+  padding: 0;
+  position: sticky;
+  width: 100%;
+  z-index: 1;
+}
+
+.holder {
+  flex: none;
+  height: auto;
+  position: relative;
+  width: 100%;
+  z-index: 1;
+}
+
+.variant {
+  display: none;
+}
+
+.vDesktop {
+  display: block;
+}
+
+/* Shared by Desktop, Laptop and Phone */
+.footer {
+  align-content: center;
+  align-items: center;
+  background-color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 10px;
+  height: min-content;
+  justify-content: flex-start;
+  overflow: hidden;
+  padding: 80px 0 330px;
+  position: relative;
+  width: 100%;
+}
+
+.section {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 24px;
+  height: min-content;
+  justify-content: center;
+  overflow: hidden;
+  padding: 0;
+  position: relative;
+  width: 1208px;
+}
+
+.sectionName {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex: none;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 24px;
+  height: min-content;
+  justify-content: flex-start;
+  min-height: 19px;
+  overflow: visible;
+  padding: 0;
+  position: relative;
+  width: 100%;
+}
+
+.info {
+  align-content: flex-end;
+  align-items: flex-end;
+  display: flex;
+  flex: none;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 0;
+  height: min-content;
+  justify-content: flex-start;
+  overflow: hidden;
+  padding: 50px 0 0;
+  position: relative;
+  width: 100%;
+}
+
+.address,
+.contact {
+  align-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 16px;
+  height: min-content;
+  justify-content: flex-start;
+  overflow: visible;
+  padding: 0;
+  position: relative;
+  width: 1px;
+}
+
+.addressText {
+  flex: none;
+  height: auto;
+  max-width: 200px;
+  position: relative;
+  white-space: pre-wrap;
+  width: auto;
+  word-break: break-word;
+  word-wrap: break-word;
+}
+
+.social {
+  align-content: flex-end;
+  align-items: flex-end;
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 16px;
+  height: min-content;
+  justify-content: center;
+  overflow: visible;
+  padding: 0;
+  position: relative;
+  width: 1px;
+}
+
+.icons,
+.links {
+  align-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+  flex: none;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 32px;
+  height: min-content;
+  justify-content: flex-end;
+  overflow: visible;
+  padding: 0;
+  position: relative;
+  width: 100%;
+}
+
+.iconLink {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex: none;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 10px;
+  height: min-content;
+  justify-content: center;
+  overflow: visible;
+  padding: 0;
+  position: relative;
+  text-decoration: none;
+  width: min-content;
+}
+
+.icon {
+  flex: none;
+  height: 44px;
+  position: relative;
+  width: 44px;
+}
+
+.linkHolder {
+  flex: none;
+  height: auto;
+  position: relative;
+  width: auto;
+}
+
+.copy {
+  align-content: flex-end;
+  align-items: flex-end;
+  display: flex;
+  flex: none;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  height: min-content;
+  justify-content: space-between;
+  min-width: 100px;
+  overflow: hidden;
+  padding: 50px 0 0;
+  position: relative;
+  width: 100%;
+}
+
+.copyText {
+  flex: none;
+  height: auto;
+  max-width: 600px;
+  position: relative;
+  white-space: pre-wrap;
+  width: auto;
+  word-break: break-word;
+  word-wrap: break-word;
+}
+
+.tickerWrap {
+  align-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+  flex: none;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 10px;
+  height: min-content;
+  justify-content: flex-start;
+  left: 50%;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  top: 457px;
+  transform: translateX(-50%);
+  width: 100%;
+  z-index: 1;
+}
+
+.tickerBox {
+  -webkit-filter: brightness(0) invert(1);
+  filter: brightness(0) invert(1);
+  flex: none;
+  height: 450px;
+  position: relative;
+  width: 100%;
+}
+
+.tickerItem {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  flex-wrap: nowrap;
+  gap: 10px;
+  height: min-content;
+  justify-content: center;
+  overflow: hidden;
+  padding: 0;
+  position: relative;
+  width: min-content;
+}
+
+.tickerText {
+  flex: none;
+  height: auto;
+  justify-content: center;
+  position: relative;
+  white-space: pre;
+  width: auto;
+}
+
+.tickerText p {
+  --framer-paragraph-spacing: 0px;
+}
+
+/* Laptop: the section takes 84% of the width. */
+.laptop .section {
+  width: 84%;
+}
+
+/* Phone */
+.phone {
+  padding: 80px 0 40px;
+}
+
+.phone .section {
+  width: 90%;
+}
+
+.phone .info {
+  align-content: flex-start;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 30px;
+  padding: 25px 0 0;
+}
+
+.phone .address {
+  flex: none;
+  order: 0;
+  width: 100%;
+}
+
+.phone .contact {
+  align-content: flex-end;
+  align-items: flex-end;
+  flex: none;
+  gap: 2px;
+  order: 1;
+  width: 100%;
+}
+
+.phone .social {
+  align-content: flex-start;
+  align-items: flex-start;
+  flex: none;
+  gap: 2px;
+  max-width: 100%;
+  order: 2;
+  width: 100%;
+}
+
+.phone .icons {
+  gap: 20px;
+}
+
+.phone .contact .linkHolder {
+  order: 0;
+}
+
+/* Tablet */
+.tablet {
+  align-content: center;
+  align-items: center;
+  background-color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 0;
+  height: 679px;
+  justify-content: flex-start;
+  overflow: hidden;
+  padding: 40px 0 330px;
+  position: relative;
+  width: 100%;
+}
+
+.tabletBox {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 10px;
+  height: 409px;
+  justify-content: center;
+  overflow: visible;
+  padding: 0;
+  position: relative;
+  width: 880px;
+}
+
+.tablet .section {
+  width: 730px;
+}
+
+.tablet .info {
+  padding: 25px 0 0;
+}
+
+.tablet .address {
+  order: 0;
+}
+
+.tabletSide {
+  align-content: flex-end;
+  align-items: flex-end;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  height: 158px;
+  justify-content: space-between;
+  order: 1;
+  overflow: visible;
+  padding: 0;
+  position: relative;
+  width: min-content;
+}
+
+.tabletSocial {
+  align-content: flex-end;
+  align-items: flex-end;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 2px;
+  height: min-content;
+  justify-content: center;
+  max-width: 150px;
+  order: 0;
+  overflow: visible;
+  padding: 0;
+  position: relative;
+  width: 150px;
+}
+
+.tabletSocial .icons {
+  width: 100px;
+}
+
+.tabletSocial .icon {
+  height: 41px;
+  width: 41px;
+}
+
+.tabletContact {
+  align-content: flex-end;
+  align-items: flex-end;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 2px;
+  height: min-content;
+  justify-content: flex-start;
+  order: 1;
+  overflow: visible;
+  padding: 0;
+  position: relative;
+  width: 290px;
+}
+
+.tablet .tickerWrap {
+  bottom: -150px;
+  left: 0;
+  right: 0;
+  top: auto;
+  transform: none;
+  width: auto;
+}
+
+.tablet .tickerBox {
+  height: 380px;
+  order: 0;
+}
+
+/* Which variant shows at which width */
+@media (max-width: 1439px) {
+  .vDesktop {
+    display: none;
+  }
+}
+
+@media (min-width: 1280px) and (max-width: 1439px) {
+  .bp4 .vLaptop {
+    display: block;
+  }
+  .bp3 .vTablet {
+    display: block;
+  }
+  .bp3 {
+    height: 650px;
+  }
+}
+
+@media (min-width: 810px) and (max-width: 1279px) {
+  .vTablet {
+    display: block;
+  }
+  .root {
+    height: 650px;
+  }
+}
+
+@media (max-width: 809px) {
+  .vPhone {
+    display: block;
+  }
+  .root {
+    flex-direction: column;
+    height: min-content;
+  }
+}

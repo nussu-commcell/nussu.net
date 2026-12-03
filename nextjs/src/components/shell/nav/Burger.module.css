@@ -1,0 +1,105 @@
+/* Framer "Menu Burger": three bars that re-shape on hover and cross into an X when the menu is open. */
+.burger {
+  --spring: linear(0, 0.0981, 0.2624, 0.4154, 0.5418, 0.6424, 0.7212, 0.7828, 0.8308, 0.8683, 0.8974, 0.9201, 0.9378, 0.9515, 0.9623, 0.9706, 0.9771, 0.9822, 0.9861, 0.9892, 0.9916, 0.9934, 0.9949, 0.996, 1);
+  --bar: var(--token-344c1d07-4a95-4174-b644-c53d4db8840d, #003d7c);
+  --bar-hover: var(--token-0afd1640-42dc-4cc1-b5d4-5e8497504d30, gray);
+  align-content: center;
+  align-items: center;
+  cursor: pointer;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 10px;
+  height: 100%;
+  justify-content: center;
+  overflow: visible;
+  padding: 0;
+  position: relative;
+  width: min-content;
+}
+
+.burger.hover {
+  height: 49px;
+}
+
+.icon {
+  appearance: none;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  flex: none;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  padding: 0;
+  position: relative;
+  width: 40px;
+}
+
+.bar {
+  background-color: var(--bar);
+  border-radius: 10px;
+  flex: none;
+  height: 2px;
+  overflow: hidden;
+  position: absolute;
+  transition:
+    left 0.6s var(--spring),
+    top 0.6s var(--spring),
+    width 0.6s var(--spring),
+    transform 0.6s var(--spring),
+    background-color 0.6s var(--spring);
+  will-change: transform;
+}
+
+.bottom {
+  left: calc(60.00000000000002% - 26px / 2);
+  top: calc(70.56451612903227% - 2px / 2);
+  width: 26px;
+}
+
+.middle {
+  left: calc(67.50000000000003% - 19px / 2);
+  top: calc(50.40322580645164% - 2px / 2);
+  width: 19px;
+}
+
+.top {
+  left: calc(50.00000000000002% - 34px / 2);
+  top: 14px;
+  width: 34px;
+}
+
+.hover .bar {
+  background-color: var(--bar-hover);
+}
+
+.hover:not(.open) .bottom {
+  left: calc(70.00000000000001% - 18px / 2);
+  width: 18px;
+}
+
+.hover:not(.open) .middle {
+  left: calc(50.00000000000002% - 34px / 2);
+  width: 34px;
+}
+
+.hover:not(.open) .top {
+  left: calc(62.50000000000002% - 24px / 2);
+  top: 14px;
+  width: 24px;
+}
+
+.open .bottom {
+  left: calc(50.00000000000002% - 29px / 2);
+  top: calc(50.00000000000002% - 2px / 2);
+  transform: rotate(-45deg);
+  width: 29px;
+}
+
+.open .top {
+  left: calc(50.00000000000002% - 29px / 2);
+  top: 24px;
+  transform: rotate(45deg);
+  width: 29px;
+}

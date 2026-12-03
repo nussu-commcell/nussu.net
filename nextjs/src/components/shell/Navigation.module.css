@@ -1,0 +1,261 @@
+/*
+ * Framer "Navigation": fixed bar with the NUSSU logo, the burger and the Linktree pill.
+ * default  = most pages (fixed; on phones it scrolls away and the Linktree pill hides until the menu opens)
+ * compact  = work and blog pages (fixed, 40px top padding only, full bar at every width)
+ * home     = the home page (absolute, 20px padding, bar centred in a 64px strip)
+ * bp3      = the page only has three Framer breakpoints: the tablet layout runs up to 1439px.
+ */
+.nav {
+  --spring: linear(0, 0.0981, 0.2624, 0.4154, 0.5418, 0.6424, 0.7212, 0.7828, 0.8308, 0.8683, 0.8974, 0.9201, 0.9378, 0.9515, 0.9623, 0.9706, 0.9771, 0.9822, 0.9861, 0.9892, 0.9916, 0.9934, 0.9949, 0.996, 1);
+  align-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+  flex: none;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 10px;
+  height: min-content;
+  justify-content: center;
+  left: 50%;
+  overflow: visible;
+  padding: 40px 0 20px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 9;
+}
+
+.compact {
+  padding: 40px 0 0;
+}
+
+.home {
+  align-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px 0;
+  position: absolute;
+  z-index: 10;
+}
+
+.wrapper {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  height: min-content;
+  justify-content: space-between;
+  max-width: 1208px;
+  overflow: visible;
+  padding: 0;
+  position: relative;
+  width: 1px;
+}
+
+.home .wrapper {
+  flex: none;
+  min-height: 64px;
+  width: 100%;
+}
+
+.holder {
+  flex: none;
+  height: auto;
+  position: relative;
+  width: 100%;
+  z-index: 9;
+}
+
+.home .holder {
+  left: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 5;
+}
+
+/* Framer "Menu" */
+.menu {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  height: 50px;
+  justify-content: space-between;
+  overflow: hidden;
+  padding: 0;
+  position: relative;
+  width: 100%;
+}
+
+.content {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  height: min-content;
+  justify-content: space-between;
+  overflow: visible;
+  padding: 0;
+  position: relative;
+  width: 1px;
+}
+
+.logo {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex: none;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 10px;
+  height: min-content;
+  justify-content: center;
+  overflow: visible;
+  padding: 0;
+  position: relative;
+  text-decoration: none;
+  width: min-content;
+}
+
+.logoImage {
+  aspect-ratio: 3.6195121951219518 / 1;
+  flex: none;
+  gap: 10px;
+  height: auto;
+  overflow: visible;
+  position: relative;
+  width: 126px;
+}
+
+.logoImage > div {
+  border-radius: inherit;
+  inset: 0;
+  position: absolute;
+}
+
+.logoImage img {
+  border-radius: inherit;
+  display: block;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  width: 100%;
+}
+
+.right {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 24px;
+  height: min-content;
+  justify-content: flex-end;
+  overflow: visible;
+  padding: 0;
+  position: relative;
+  width: 1px;
+}
+
+.burgerHolder {
+  align-self: stretch;
+  flex: none;
+  height: auto;
+  position: relative;
+  width: auto;
+}
+
+.linktreeHolder {
+  flex: none;
+  height: auto;
+  position: relative;
+  width: auto;
+}
+
+/* Framer "Button" (Linktree): blue pill, orange with dark text on hover. */
+.linktree {
+  align-content: center;
+  align-items: center;
+  background-color: var(--token-344c1d07-4a95-4174-b644-c53d4db8840d, #003d7c);
+  border-radius: 50px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 10px;
+  height: min-content;
+  justify-content: center;
+  overflow: visible;
+  padding: 16px 32px;
+  position: relative;
+  text-decoration: none;
+  transition: background-color 0.6s var(--spring);
+  width: min-content;
+}
+
+.linktree:hover {
+  background-color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
+}
+
+.linktreeText {
+  color: var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa);
+  flex: none;
+  font-family: "Manrope", "Manrope Placeholder", sans-serif;
+  font-weight: 700;
+  height: auto;
+  line-height: 110%;
+  margin: 0;
+  position: relative;
+  transition: color 0.6s var(--spring);
+  user-select: none;
+  white-space: pre;
+  width: auto;
+}
+
+.linktree:hover .linktreeText {
+  color: var(--token-2e55662e-d6bf-4329-b432-3c735e37723b, #111);
+}
+
+@media (min-width: 810px) and (max-width: 1279px) {
+  .wrapper {
+    max-width: 730px;
+  }
+}
+
+@media (min-width: 1280px) and (max-width: 1439px) {
+  .bp3 .wrapper {
+    max-width: 730px;
+  }
+}
+
+@media (max-width: 809px) {
+  .nav {
+    align-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+  .default {
+    position: absolute;
+  }
+  .wrapper {
+    flex: none;
+    max-width: 90%;
+    width: 100%;
+  }
+  /* Phone, menu closed: logo and burger only. */
+  .default:not(.open) .linktreeHolder {
+    display: none;
+  }
+  .default:not(.open) .burgerHolder {
+    align-self: auto;
+    height: 50px;
+    width: 40px;
+  }
+}

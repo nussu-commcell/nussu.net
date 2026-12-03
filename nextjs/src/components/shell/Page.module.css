@@ -1,0 +1,56 @@
+/*
+ * The Framer page frame: [fixed Navigation] [Body, z-index 3] [sticky Footer, z-index 1].
+ * Nothing here may create a stacking context: the Body has to paint above the sticky Footer, and
+ * the menu overlay (z-index 3, added to <body> later) has to paint above the Body.
+ */
+.root {
+  align-content: center;
+  align-items: center;
+  background-color: var(--token-2e55662e-d6bf-4329-b432-3c735e37723b, #111);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 0;
+  height: min-content;
+  justify-content: flex-start;
+  min-height: 100vh;
+  overflow: visible;
+  padding: 0;
+  position: relative;
+  width: 100%;
+}
+
+.body {
+  background-color: var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa);
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 0;
+  height: min-content;
+  justify-content: center;
+  overflow: visible;
+  padding: 0;
+  position: relative;
+  width: 100%;
+  z-index: 3;
+}
+
+/* Framer "Menu Trigger": the 40px strip that ends the body and hides the top of the Footer. */
+.trigger {
+  background-color: var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa);
+  flex: none;
+  height: 40px;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  z-index: 2;
+}
+
+@media (max-width: 1439px) {
+  .root {
+    background-color: var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa);
+  }
+}

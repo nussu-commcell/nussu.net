@@ -44,15 +44,19 @@ def blocks(text):
         i = k
 def conv(sel):
     return re.sub(r"\.framer-[A-Za-z0-9]+ \.framer-styles-preset-([a-z0-9]+)", r".p-\1", sel)
-out, seen = [], set()
+base, media, seen = [], {}, set()
 for sel, body in blocks(css):
     if sel.startswith("@media"):
-        inner = [f"{conv(s2)}{{{b2}}}" for s2, b2 in blocks(body) if "framer-styles-preset-" in s2]
-        if inner:
-            r = f"{sel}{{{''.join(inner)}}}"
-            if r not in seen: seen.add(r); out.append(r)
+        for s2, b2 in blocks(body):
+            if "framer-styles-preset-" in s2:
+                r = f"{conv(s2)}{{{b2}}}"
+                if (sel, r) not in seen: seen.add((sel, r)); media.setdefault(sel, []).append(r)
     elif "framer-styles-preset-" in sel and not sel.startswith("@"):
         r = f"{conv(sel)}{{{body}}}"
-        if r not in seen: seen.add(r); out.append(r)
+        if r not in seen: seen.add(r); base.append(r)
+# Base rules first, then breakpoint overrides from widest to narrowest, so the overrides win.
+def mx(q):
+    m = re.search(r"max-width:\s*([0-9.]+)", q); return -float(m.group(1)) if m else 0
+out = base + [f"{q}{{{''.join(rs)}}}" for q, rs in sorted(media.items(), key=lambda kv: mx(kv[0]))]
 open("src/app/presets.css", "w").write("/* Framer text presets (qa/gen-styles.py): .framer-styles-preset-<id> == .p-<id>. Breakpoint overrides keep Framer's media queries. */\n" + "\n".join(out) + "\n")
 print(len(faces), "faces,", len(tokens), "tokens,", len(out), "preset rules")

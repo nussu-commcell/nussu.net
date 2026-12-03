@@ -1,0 +1,199 @@
+/* The full screen menu (Framer "Menu Wrapper", rendered into the overlay layer). */
+.backdrop {
+  inset: 0;
+  position: fixed;
+  user-select: none;
+  z-index: 3;
+}
+
+.wrapper {
+  align-content: center;
+  align-items: center;
+  background-color: var(--token-2e55662e-d6bf-4329-b432-3c735e37723b, #111);
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 0;
+  height: 100%;
+  justify-content: center;
+  left: calc(50.00000000000002% - 100% / 2);
+  overflow: hidden;
+  padding: 0;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  will-change: transform;
+  z-index: 3;
+}
+
+.holder {
+  align-content: flex-end;
+  align-items: flex-end;
+  display: flex;
+  flex: none;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  height: min-content;
+  justify-content: space-between;
+  max-width: 1208px;
+  overflow: hidden;
+  padding: 0;
+  position: relative;
+  width: 100%;
+}
+
+.left {
+  align-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 0;
+  height: min-content;
+  justify-content: center;
+  max-width: 45%;
+  overflow: hidden;
+  padding: 0;
+  position: relative;
+  width: 1px;
+}
+
+.right {
+  align-content: flex-end;
+  align-items: flex-end;
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 65px;
+  height: min-content;
+  justify-content: flex-end;
+  overflow: hidden;
+  padding: 0;
+  position: relative;
+  width: 1px;
+}
+
+.address {
+  align-content: flex-end;
+  align-items: flex-end;
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  height: min-content;
+  justify-content: space-between;
+  overflow: visible;
+  padding: 0;
+  position: relative;
+  width: 1px;
+}
+
+.contact {
+  align-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 16px;
+  height: min-content;
+  justify-content: flex-start;
+  overflow: visible;
+  padding: 0 0 10px;
+  position: relative;
+  width: min-content;
+}
+
+.addressText {
+  flex: none;
+  height: auto;
+  max-width: 200px;
+  position: relative;
+  white-space: pre-wrap;
+  width: auto;
+  word-break: break-word;
+  word-wrap: break-word;
+}
+
+@media (min-width: 810px) and (max-width: 1279px) {
+  .wrapper {
+    justify-content: flex-start;
+    overflow: auto;
+    padding: 150px 0 0;
+  }
+  .holder {
+    max-width: 730px;
+    padding: 0 0 30px;
+  }
+  .right {
+    flex-direction: column;
+  }
+  .address {
+    flex: none;
+    min-width: 200px;
+    width: 100%;
+  }
+}
+
+/* Pages with only three Framer breakpoints keep the tablet layout up to 1439px. */
+@media (min-width: 1280px) and (max-width: 1439px) {
+  .bp3.wrapper {
+    justify-content: flex-start;
+    overflow: auto;
+    padding: 150px 0 0;
+  }
+  .bp3 .holder {
+    max-width: 730px;
+    padding: 0 0 30px;
+  }
+  .bp3 .right {
+    flex-direction: column;
+  }
+  .bp3 .address {
+    flex: none;
+    min-width: 200px;
+    width: 100%;
+  }
+}
+
+@media (max-width: 809px) {
+  .wrapper {
+    justify-content: flex-start;
+    overflow: auto;
+    padding: 150px 0 0;
+  }
+  .holder {
+    align-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: flex-start;
+    max-width: 90%;
+    padding: 0 0 30px;
+  }
+  .left {
+    flex: none;
+    justify-content: flex-start;
+    max-width: 100%;
+    width: 100%;
+  }
+  .right {
+    align-content: flex-start;
+    align-items: flex-start;
+    flex: none;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+    width: 100%;
+  }
+  .address {
+    align-content: flex-start;
+    align-items: flex-start;
+    flex: none;
+    min-width: 200px;
+    width: 100%;
+  }
+}
