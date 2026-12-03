@@ -1,3 +1,7 @@
+"use client";
+
+import { motion } from "motion/react";
+import { useState } from "react";
 import type { CSSProperties } from "react";
 import { Appear } from "./Appear";
 import { MISSION, STATS, VISION, WORDS } from "./data";
@@ -5,25 +9,43 @@ import { PositionHolders } from "./PositionHolders";
 import s from "./about.module.css";
 
 const GREY = "var(--token-0afd1640-42dc-4cc1-b5d4-5e8497504d30, rgb(128, 128, 128))";
+const SPRING = { type: "spring", stiffness: 500, damping: 60, mass: 1 } as const;
 const center = { "--framer-text-alignment": "center" } as CSSProperties;
 
 /** One number tile ("Numbers" component): hovering turns the number dark and closes the gap to its label. */
 function Stat({ amount, label }: { amount: string; label: string }) {
+  const [hover, setHover] = useState(false);
   return (
     <div className={s.numberBox}>
-      <div className={s.numRoot}>
-        <div className={s.numText}>
+      <div
+        className={s.numRoot}
+        onMouseEnter={() => setHover(true)}
+        onMouseLeave={() => setHover(false)}
+      >
+        {/* Framer: colour and the gap to the label both run on the component's spring (500 / 60) */}
+        <motion.div
+          className={s.numText}
+          initial={false}
+          animate={{ gap: hover ? "0px" : "16px" }}
+          transition={SPRING}
+        >
           <div className={s.numAmount}>
-            <p className="p-19go1jj" style={{ ...center, "--framer-text-color": "var(--num-color)" } as CSSProperties}>
+            <motion.p
+              className="p-19go1jj"
+              style={center}
+              initial={false}
+              animate={{ color: hover ? "rgb(17, 17, 17)" : "rgb(239, 123, 0)" }}
+              transition={SPRING}
+            >
               {amount}
-            </p>
+            </motion.p>
           </div>
           <div className={s.numLabel}>
             <p className="p-j721g8" style={center}>
               {label}
             </p>
           </div>
-        </div>
+        </motion.div>
       </div>
     </div>
   );

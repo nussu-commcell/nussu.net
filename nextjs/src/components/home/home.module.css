@@ -42,6 +42,7 @@
   rotate: -30deg;
 }
 .mainText {
+  mix-blend-mode: difference;
   align-content: center;
   align-items: center;
   display: flex;
@@ -102,17 +103,12 @@
   position: relative;
   white-space: pre;
   width: 100%;
-  /* Bug fix: Framer blends this headline with mix-blend-mode: difference, which turns the word under a
-     floating photo into an unreadable inverse of the photo. Plain black text with a ground-coloured halo
-     looks identical on the page background and stays legible over photos. */
 }
+/* Framer: the Main Text layer uses mix-blend-mode: difference with a #fafafa headline, so the text reads
+   black on the page and inverts the photos that float behind it. */
 .heading h1,
 .heading h1 span {
-  color: #000;
-  text-shadow:
-    0 0 0.05em var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa),
-    0 0 0.14em var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa),
-    0 0 0.3em rgba(250, 250, 250, 0.85);
+  color: var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa);
 }
 .hDesktop {
   display: flex;
@@ -336,10 +332,10 @@
   top: 0;
   width: 100%;
   transition:
-    width 0.35s cubic-bezier(0.2, 0.9, 0.3, 1),
-    height 0.35s cubic-bezier(0.2, 0.9, 0.3, 1),
-    left 0.35s cubic-bezier(0.2, 0.9, 0.3, 1),
-    top 0.35s cubic-bezier(0.2, 0.9, 0.3, 1);
+    width 0.7s var(--spring),
+    height 0.7s var(--spring),
+    left 0.7s var(--spring),
+    top 0.7s var(--spring);
 }
 .image img {
   position: absolute;
@@ -360,7 +356,7 @@
   position: absolute;
   right: 0;
   top: 0;
-  transition: background-color 0.35s cubic-bezier(0.2, 0.9, 0.3, 1);
+  transition: background-color 0.7s var(--spring);
 }
 .content {
   align-content: flex-start;
@@ -401,9 +397,9 @@
   width: 60px;
   z-index: 1;
   transition:
-    right 0.35s cubic-bezier(0.2, 0.9, 0.3, 1),
-    top 0.35s cubic-bezier(0.2, 0.9, 0.3, 1),
-    opacity 0.35s cubic-bezier(0.2, 0.9, 0.3, 1);
+    right 0.7s var(--spring),
+    top 0.7s var(--spring),
+    opacity 0.7s var(--spring);
 }
 .arrowBox {
   align-content: center;
@@ -428,7 +424,7 @@
   position: relative;
   width: 32px;
   transform: rotate(-135deg);
-  transition: transform 0.35s cubic-bezier(0.2, 0.9, 0.3, 1);
+  transition: transform 0.7s var(--spring);
 }
 .arrowIcon svg {
   display: block;
@@ -443,7 +439,11 @@
   white-space: pre;
   width: auto;
   z-index: 1;
-  transition: opacity 0.35s cubic-bezier(0.2, 0.9, 0.3, 1);
+  transition: opacity 0.7s var(--spring);
+}
+.card {
+  /* Framer spring { stiffness 500, damping 60, mass 1 } as a CSS easing */
+  --spring: linear(0, 0.0981, 0.2624, 0.4154, 0.5418, 0.6424, 0.7212, 0.7828, 0.8308, 0.8683, 0.8974, 0.9201, 0.9378, 0.9515, 0.9623, 0.9706, 0.9771, 0.9822, 0.9861, 0.9892, 0.9916, 0.9934, 0.9949, 0.996, 0.9969, 0.9976, 0.9981, 0.9985, 1);
 }
 .card:hover .image {
   height: 110%;
@@ -708,6 +708,11 @@
   .keyEvents {
     padding: 0 0 75px 0;
   }
+  /* Framer's phone card (Variant 2) swaps its caption for the hover overlay: on hover only the arrow shows. */
+  .card:hover .title {
+    opacity: 0;
+    transition: none;
+  }
   .sectionName {
     padding: 0 0 8px 0;
   }
@@ -725,7 +730,10 @@
     padding: 75px 0 40px 0;
   }
   .sticky {
-    top: 140px;
+    /* Framer's root is overflow: hidden at phone width, which makes this sticky box inert: the text scrolls
+       away with the page instead of pinning. */
+    position: relative;
+    top: 0;
     width: 90%;
   }
   .followUs {

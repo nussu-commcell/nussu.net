@@ -60,6 +60,11 @@
   width: 100%;
 }
 
+.nav.about .wrapper {
+  flex: none;
+  width: 84%;
+}
+
 .holder {
   flex: none;
   height: auto;
@@ -200,8 +205,13 @@
   width: min-content;
 }
 
-.linktree:hover {
-  background-color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
+@media (hover: hover) {
+  .linktree:hover {
+    background-color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
+  }
+  .linktree:hover .linktreeText {
+    color: var(--token-2e55662e-d6bf-4329-b432-3c735e37723b, #111);
+  }
 }
 
 .linktreeText {
@@ -217,10 +227,6 @@
   user-select: none;
   white-space: pre;
   width: auto;
-}
-
-.linktree:hover .linktreeText {
-  color: var(--token-2e55662e-d6bf-4329-b432-3c735e37723b, #111);
 }
 
 @media (min-width: 810px) and (max-width: 1279px) {
@@ -250,10 +256,16 @@
     width: 100%;
   }
   /* Phone, menu closed: logo and burger only. */
-  .default:not(.open) .linktreeHolder {
+  .default:not(.open) .linktreeHolder,
+  .home:not(.open) .linktreeHolder {
     display: none;
   }
-  .default:not(.open) .burgerHolder {
+  /* Framer home phone: the bar sits 1766px down the body (top:1766px), not at the top. */
+  .home {
+    top: 1766px;
+  }
+  .default:not(.open) .burgerHolder,
+  .home:not(.open) .burgerHolder {
     align-self: auto;
     height: 50px;
     width: 40px;

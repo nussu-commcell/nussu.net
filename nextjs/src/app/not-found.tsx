@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 /** The Framer /404 page. The menu highlights Home here, like on the Framer site. */
 export default function NotFound() {
   return (
-    <Page current="/">
+    <Page current="/" menu="five">
       <div className={styles.intro} data-section="Intro">
         <Reveal className={styles.main} data-section="Main Text">
           <div className={styles.middle} data-section="Middle Text">

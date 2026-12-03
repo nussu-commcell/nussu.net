@@ -10,7 +10,7 @@ export function Burger({ open, onToggle }: { open: boolean; onToggle: () => void
     <div
       className={[styles.burger, hover && styles.hover, open && styles.open].filter(Boolean).join(" ")}
       data-section={open ? "Close" : "Burger"}
-      onPointerEnter={() => setHover(true)}
+      onPointerEnter={(e) => e.pointerType !== "touch" && setHover(true)}
       onPointerLeave={() => setHover(false)}
     >
       <button

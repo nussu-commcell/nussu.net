@@ -1340,94 +1340,11 @@ p.framer-text[data-text-fill]{display:var(--text-truncation-display-inline-for-s
 .framer-UAD3K.framer-v-lnparm .framer-9d5px5>*{margin:8px 0}
 }
 
-/* ---- Hover behaviour (Framer's variant animations as CSS; spring 500/60 settles in about 0.4s) ---- */
-
-/* Post rows (Desktop variant): date slides 70px, title 30px, the title and arrow turn orange. */
-.framer-UAD3K.framer-v-13iw2mv .framer-1oyzv4a,
-.framer-UAD3K.framer-v-13iw2mv .framer-12n3h05 {
-  transition: padding-left 0.4s cubic-bezier(0.2, 0.9, 0.3, 1);
-}
-.framer-UAD3K .framer-bl1jxe h3 {
-  transition: color 0.2s;
-}
-.framer-UAD3K .framer-64jb3-container {
-  opacity: 0;
-  color: var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa);
-  transition: opacity 0.4s cubic-bezier(0.2, 0.9, 0.3, 1), color 0.2s;
-}
-.framer-UAD3K.framer-v-13iw2mv:hover .framer-1oyzv4a {
-  padding: 0 0 0 70px;
-}
-.framer-UAD3K.framer-v-13iw2mv:hover .framer-12n3h05 {
-  padding: 0 0 0 30px;
-}
-.framer-UAD3K.framer-v-13iw2mv:hover .framer-bl1jxe h3 {
-  color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
-}
-.framer-UAD3K.framer-v-13iw2mv:hover .framer-64jb3-container {
-  opacity: 1;
-  color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
-}
-
-/* Financial Matters cards: hovering one grows it to 60% (the other shrinks to 40%), the colour wash
-   fades in and the text and button slide up; the other card's title fades out. */
-.framer-7AJ8B .framer-1blcf2g-container,
-.framer-7AJ8B .framer-g73zgr-container {
-  flex: 0 0 calc(50% - 5px);
-  width: auto;
-  transition: flex-basis 0.45s cubic-bezier(0.2, 0.9, 0.3, 1);
-}
-.framer-7AJ8B:has(.framer-1blcf2g-container:hover) .framer-1blcf2g-container,
-.framer-7AJ8B:has(.framer-g73zgr-container:hover) .framer-g73zgr-container {
-  flex-basis: 60%;
-}
-.framer-7AJ8B:has(.framer-1blcf2g-container:hover) .framer-g73zgr-container,
-.framer-7AJ8B:has(.framer-g73zgr-container:hover) .framer-1blcf2g-container {
-  flex-basis: calc(40% - 10px);
-}
-.framer-djkEs .framer-ov0j33,
-.framer-4ITd2 .framer-30sf8a {
-  opacity: 0;
-  transition: opacity 0.45s cubic-bezier(0.2, 0.9, 0.3, 1);
-}
-.framer-djkEs:hover .framer-ov0j33,
-.framer-4ITd2:hover .framer-30sf8a {
-  opacity: 1;
-}
-.framer-djkEs .framer-1s1cvvh,
-.framer-4ITd2 .framer-1mg93z5 {
-  transition: bottom 0.45s cubic-bezier(0.2, 0.9, 0.3, 1), height 0.45s cubic-bezier(0.2, 0.9, 0.3, 1);
-}
-.framer-djkEs:hover .framer-1s1cvvh,
-.framer-4ITd2:hover .framer-1mg93z5 {
-  bottom: 28px;
-  height: 180px;
-}
-.framer-djkEs .framer-1g8qat4,
-.framer-4ITd2 .framer-14kp5hi {
-  left: calc(50% - 115px);
-  transition: left 0.45s cubic-bezier(0.2, 0.9, 0.3, 1);
-}
-.framer-djkEs:hover .framer-1g8qat4,
-.framer-4ITd2:hover .framer-14kp5hi {
-  left: 0;
-}
-.framer-djkEs .framer-4utdau,
-.framer-4ITd2 .framer-1g8s6oq {
-  transition: opacity 0.3s;
-}
-.framer-7AJ8B:has(.framer-1blcf2g-container:hover) .framer-4ITd2 .framer-1g8s6oq,
-.framer-7AJ8B:has(.framer-g73zgr-container:hover) .framer-djkEs .framer-4utdau {
-  opacity: 0;
-}
-.textHover {
-  display: none;
-}
-.framer-djkEs:hover .textDefault,
-.framer-4ITd2:hover .textDefault {
-  display: none;
-}
-.framer-djkEs:hover .textHover,
-.framer-4ITd2:hover .textHover {
-  display: block;
-}
+/* ---- Variant rules of Framer's Card Container / Card components (the motion is in FinCards.tsx) ---- */
+.framer-7AJ8B.framer-v-11wvsfm .framer-1blcf2g-container { flex: none; width: 60%; will-change: var(--framer-will-change-effect-override, transform); }
+.framer-7AJ8B.framer-v-16gnxlq .framer-g73zgr-container { flex: none; width: 60%; }
+.framer-djkEs.framer-v-12ragj9 .framer-1s1cvvh { bottom: unset; height: min-content; left: unset; position: relative; }
+.framer-djkEs.framer-v-12ragj9 .framer-1g8qat4 { bottom: unset; left: unset; position: relative; }
+.framer-4ITd2.framer-v-o2i4mz .framer-1mg93z5 { bottom: unset; height: min-content; left: unset; position: relative; width: 307px; }
+.framer-4ITd2.framer-v-o2i4mz .framer-1g8s6oq { width: 279px; }
+.framer-4ITd2.framer-v-o2i4mz .framer-14kp5hi { bottom: unset; left: unset; position: relative; }

@@ -14,7 +14,8 @@ export const metadata: Metadata = {
   robots: process.env.SITE_NOINDEX === "1" ? { index: false, follow: false } : { index: true, follow: true, "max-image-preview": "large" },
 };
 
-export const viewport: Viewport = { width: "device-width" };
+// Framer ships "width=device-width" with no initial-scale; Next adds initial-scale=1 unless it is unset.
+export const viewport: Viewport = { width: "device-width", initialScale: undefined };
 
 const PROD = process.env.SITE_NOINDEX !== "1";
 

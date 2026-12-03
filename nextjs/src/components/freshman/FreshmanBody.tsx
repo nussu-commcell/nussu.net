@@ -194,7 +194,7 @@ export function FreshmanBody() {
                   </div>
                 </div>
               </div>
-              <Reveal as="div" kind="k" className={cx(s, "framer-amlyqc")}>
+              <Reveal as="div" kind="s" className={cx(s, "framer-amlyqc")}>
                 <div className={cx(s, "framer-qoflep")}>
                   <div className={cx(s, "hidden-ze94yt hidden-1mqszq")} style={{display: "contents"}}>
                     <Reveal as="div" kind="a" className={cx(s, "framer-11uh6xs")}>
@@ -521,7 +521,7 @@ export function FreshmanBody() {
                 </div>
               </Reveal>
               <div style={{display: "contents"}}>
-                <Reveal as="div" kind="y" className={cx(s, "framer-1ryyqs1-container")}>
+                <Reveal as="div" kind="f" className={cx(s, "framer-1ryyqs1-container")}>
                   <div className={cx(s, "framer-O1fM0 framer-15o5j7y framer-v-15o5j7y")} style={{width: "100%"}}>
                     <FaqItem containerClass="framer-4w7nv2-container" question={"When are NUS FOPs held? "} answer={"Most NUS FOPs are held between June and Mid-August each year. They are usually based on campus grounds, but some activities may be carried out outside."} />
                     <FaqItem containerClass="framer-1khw5bb-container" question={"Where can Information about the various NUS FOPs be obtained?"} answer={"Every year during NUS Open Day Student Village, major NUSSU entities - i.e. NUSSU Executive Committee (EXCO), Faculty Clubs, Non-faculty clubs, Halls and Residences - will manning booths to share about their various initiatives and projects, in particular, orientation projects and camps for incoming students/freshmen. Attending NUS Open Day is a good opportunity for prospective NUS students to learn about these NUSSU FOPs as they can engage in a more personal and meaningful conversation with returning NUS students to get a first-hand account of their own freshmen experience and learn about NUS student life. General information about the various NUSSU FOPs organised by the major union entities can be obtained from the Union's website which will be regularly updated. For more detailed information about each NUSSU FOP or information about other NUS FOPs, students are advised to check the respective FOP/ FOP organising committee/club's website or Facebook pages for updates"} />

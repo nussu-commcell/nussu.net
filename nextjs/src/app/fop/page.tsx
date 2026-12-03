@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { DEFAULT_DESCRIPTION, OG_IMAGE, pageTitle } from "@/lib/site";
 import { FopShell } from "@/components/fop/FopShell";
 import { Stage } from "@/components/fop/Stage";
@@ -13,6 +13,12 @@ export const metadata: Metadata = {
   alternates: { canonical: "/fop" },
   openGraph: { type: "website", url: "/fop", title: pageTitle("FOP"), description: DEFAULT_DESCRIPTION, images: [OG_IMAGE] },
 };
+
+/**
+ * Framer's meta is `width=device-width` with no initial-scale. Next adds `initial-scale=1` by default,
+ * which stops phones from zooming out to fit /fop's 1280px-wide stage the way the Framer page does.
+ */
+export const viewport: Viewport = { width: "device-width", initialScale: undefined };
 
 /** Freshman Orientation Projects: standalone page (own header and burger), so it does not use <Page>. */
 export default function FopPage() {

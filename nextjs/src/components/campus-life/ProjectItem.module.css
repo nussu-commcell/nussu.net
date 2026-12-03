@@ -158,3 +158,9 @@
   .desktop { display: none; }
   .phone { display: flex; }
 }
+
+/* Framer switches the arrow position with the hover variant but only animates opacity and rotation, so it snaps. */
+.desktop:hover .arrowHolder {
+  right: 25px;
+  top: calc(50% - 30px);
+}

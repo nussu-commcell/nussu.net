@@ -26,6 +26,7 @@ export function Slideshow({ children, gap = 36, interval = 1.9 }: { children: Re
   const [dragging, setDragging] = useState(false);
   const p = useMotionValue(0);
   const anim = useRef<AnimationPlaybackControls | null>(null);
+  const isDragging = useRef(false);
   const unit = item + gap;
   const setW = n * unit;
   const x = useTransform(p, (v) => (setW ? wrap(-setW, -2 * setW, v) : 0));
@@ -80,11 +81,12 @@ export function Slideshow({ children, gap = 36, interval = 1.9 }: { children: Re
   const down = (e: PointerEvent) => {
     anim.current?.stop();
     drag.current = { x: e.clientX, p: p.get(), last: e.clientX, t: performance.now(), v: 0, moved: false };
+    isDragging.current = true;
     setDragging(true);
     (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId);
   };
   const move = (e: PointerEvent) => {
-    if (!dragging) return;
+    if (!isDragging.current) return;
     const d = drag.current;
     const now = performance.now();
     d.v = ((e.clientX - d.last) / Math.max(now - d.t, 1)) * 1000;
@@ -94,7 +96,8 @@ export function Slideshow({ children, gap = 36, interval = 1.9 }: { children: Re
     p.set(d.p + (e.clientX - d.x));
   };
   const up = (e: PointerEvent) => {
-    if (!dragging) return;
+    if (!isDragging.current) return;
+    isDragging.current = false;
     setDragging(false);
     const d = drag.current;
     const off = e.clientX - d.x;

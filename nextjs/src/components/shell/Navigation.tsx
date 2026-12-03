@@ -9,6 +9,7 @@ import { Burger } from "./nav/Burger";
 import { MenuOverlay } from "./nav/MenuOverlay";
 import styles from "./Navigation.module.css";
 
+export type MenuKind = "full" | "five" | "blog" | "work";
 export type NavVariant = "default" | "compact" | "home";
 
 /**
@@ -22,18 +23,22 @@ export function Navigation({
   variant = "default",
   current,
   bp3 = false,
+  menu,
 }: {
   variant?: NavVariant;
   current?: string | null;
   bp3?: boolean;
+  menu?: MenuKind;
 }) {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const close = useCallback(() => setOpen(false), []);
   const toggle = useCallback(() => setOpen((o) => !o), []);
   const active = current === undefined ? pathname : current;
+  // Live menus: six entries on the main pages, five on blog posts and the 404, a template menu on work pages.
+  const kind: MenuKind = menu ?? (pathname.startsWith("/work/") || pathname.startsWith("/blog/") ? "blog" : "full");
   const animated = variant !== "home";
-  const cls = [styles.nav, styles[variant], bp3 && styles.bp3, open && styles.open].filter(Boolean).join(" ");
+  const cls = [styles.nav, styles[variant], bp3 && styles.bp3, pathname === "/about" && styles.about, open && styles.open].filter(Boolean).join(" ");
 
   return (
     <>
@@ -79,7 +84,7 @@ export function Navigation({
           </div>
         </div>
       </motion.nav>
-      <MenuOverlay open={open} current={active} bp3={bp3} onClose={close} />
+      <MenuOverlay open={open} current={active} bp3={bp3} kind={kind} onClose={close} />
     </>
   );
 }

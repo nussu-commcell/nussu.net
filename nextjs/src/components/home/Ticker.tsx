@@ -16,13 +16,13 @@ const IMG2: AnimatedImageSource[] = [
 ];
 const IMG3: AnimatedImageSource[] = [
   { src: "IYnhbM7Tb5I2oag9oEhrgLaPI.jpg" },
-  { src: "mehh8W9FZFg87u093MCP1sXtHI.jpg" },
   { src: "9vL8atcUwYP8wCq5r2ol5nu0Wt4.jpg" },
+  { src: "mehh8W9FZFg87u093MCP1sXtHI.jpg" },
 ];
 const IMG4: AnimatedImageSource[] = [
   { src: "IBbIjup35eRkChFblahry38tkq8.jpg" },
-  { src: "cw7flTvpOFa1OqE8YuCGzhPVLLk.png" },
   { src: "9Fkg4aA2bDXVj7CRt1YZY5QlMA0.jpg" },
+  { src: "cw7flTvpOFa1OqE8YuCGzhPVLLk.png" },
 ];
 
 const SLOTS = 8;
