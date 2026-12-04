@@ -306,7 +306,12 @@
   position: static;
 }
 
+/* Pinned to the full height of the big link list (the holder is as tall as the list). */
 .panel {
+  /* measured: cap line of "Home" (72px, 140%) vs the 24px title; baseline of "YIH Reopening" vs the 16px text */
+  --rows-top: 18px;
+  --rows-bottom: 17px;
+  bottom: 0;
   left: 600px;
   position: absolute;
   right: 248px;
@@ -345,6 +350,8 @@
     width: 430px;
   }
   .panel {
+    --rows-top: 12.5px;
+    --rows-bottom: 11.5px;
     left: 486px;
   }
 }

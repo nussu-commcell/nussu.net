@@ -111,16 +111,24 @@
   }
 }
 
-/* ---------- Desktop panel rows ---------- */
+/* ---------- Desktop panel rows ----------
+ * No dividers; the rows spread over the full height of the big link list (the panel is pinned to it), so the first
+ * title's cap line meets the cap line of "Home" and the last description's baseline meets the baseline of
+ * "YIH Reopening". --rows-top / --rows-bottom take up the big links' extra leading (MenuOverlay.module.css sets them).
+ */
 .rows {
-  border-bottom: 1px solid var(--token-53bffd67-7f50-4dcf-acfc-b8c0ff38d33d, #303030);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: space-between;
   list-style: none;
   margin: 0;
-  padding: 0;
+  padding: var(--rows-top, 0px) 0 var(--rows-bottom, 0px);
 }
 
 .rowItem {
-  border-top: 1px solid var(--token-53bffd67-7f50-4dcf-acfc-b8c0ff38d33d, #303030);
+  flex: none;
 }
 
 .row {
@@ -128,7 +136,7 @@
   display: grid;
   gap: 4px 16px;
   grid-template-columns: minmax(0, 1fr) 24px;
-  padding: 18px 0;
+  padding: 0;
   text-decoration: none;
 }
 

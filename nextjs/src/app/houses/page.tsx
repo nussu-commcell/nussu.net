@@ -144,7 +144,7 @@ export default function HousesPage() {
         />
       </Block>
 
-      <Block id="open-house" top="none">
+      <Block id="open-house">
         <Split reverse image={PHOTOS.openHouse} title="Open House" actions={[{ label: "Open House", href: "/open-house" }]}>
           <p>
             Visit during <Link href="/open-house">Open House</Link> and ask residents what a normal week looks like.

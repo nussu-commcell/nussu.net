@@ -3,6 +3,7 @@ import type { ComponentType, CSSProperties, ReactNode } from "react";
 import { ArrowRight, ArrowUpRight, Check, ExternalLink, Globe, Mail, MessageSquareText, Phone, Info, TriangleAlert } from "lucide-react";
 import { Appear, Button } from "@/components/ds";
 import { Facebook, Instagram, Linkedin, Telegram, Tiktok, Youtube } from "./brand-icons";
+import { pageInfo } from "@/content/pages";
 import { photoForPath, type Photo } from "./photos";
 import s from "./Blocks.module.css";
 
@@ -80,8 +81,11 @@ export function Chips({ items, className }: { items: ChipItem[]; className?: str
 
 /**
  * One section of a page. `title` (h2, one to three plain words) and `intro` form the head; `action` sits on the
- * right. `tone`: "plain" (ground), "tint" (light grey band, full width) or "dark" (ink band). `top`/`bottom`
- * control the space; the last block on a page gets `bottom` (CtaBanner adds its own).
+ * right. `tone`: "plain" (ground), "tint" (light grey band, full width) or "dark" (ink band).
+ * Every block sits the same distance below the one before it (128px desktop, 104px tablet, 72px phone, measured
+ * between visible edges: content to content, or to the edge of a tint band), so a page has one vertical rhythm.
+ * There is no per-block override on purpose (Edward, 4 Dec 2026). The last block on a page gets `bottom`
+ * (CtaBanner adds its own).
  */
 export function Block({
   id,
@@ -89,7 +93,6 @@ export function Block({
   intro,
   action,
   tone = "plain",
-  top = "default",
   bottom = "none",
   children,
 }: {
@@ -98,14 +101,10 @@ export function Block({
   intro?: ReactNode;
   action?: Action;
   tone?: "plain" | "tint" | "dark";
-  top?: "default" | "small" | "none";
   bottom?: "default" | "none";
   children?: ReactNode;
 }) {
   const style = {
-    "--b-top": top === "none" ? "0px" : top === "small" ? "64px" : "128px",
-    "--b-top-t": top === "none" ? "0px" : top === "small" ? "56px" : "104px",
-    "--b-top-p": top === "none" ? "0px" : top === "small" ? "40px" : "72px",
     "--b-bottom": bottom === "default" ? "150px" : "0px",
     "--b-bottom-p": bottom === "default" ? "75px" : "0px",
   } as CSSProperties;
@@ -385,7 +384,7 @@ export function SplitBlock(props: Parameters<typeof Split>[0] & { id?: string; t
 
 export type StepItem = { title: string; text?: ReactNode };
 
-/** Numbered steps (01, 02...) under a 2px rule, 3 or 4 across. */
+/** Numbered steps (01, 02...), 3 or 4 across. */
 export function Steps({ items, columns }: { items: StepItem[]; columns?: 2 | 3 | 4 }) {
   const cols = columns ?? (items.length === 4 ? 4 : Math.min(items.length, 3));
   return (
@@ -638,11 +637,15 @@ export function CtaBanner({
 
 export type RelatedItem = { label: string; href: string; text?: string; image?: Photo };
 
-/** Related pages as small photo cards (photo picked from the target path when none is given). 4 across. */
+/**
+ * Related pages as small photo cards: 4 across (2x2 on tablets, one per row on phones). A card without its own
+ * text or photo takes them from content/pages.ts, so no card is ever missing a description.
+ */
 export function RelatedCards({ items, columns = 4 }: { items: RelatedItem[]; columns?: 3 | 4 }) {
   return (
     <ul className={s.grid} style={{ "--cols": columns, "--cols-t": 2, rowGap: 40 } as CSSProperties}>
-      {items.map((r) => {
+      {items.map((item) => {
+        const r = { ...item, text: item.text ?? pageInfo(item.href)?.text };
         const img = r.image ?? photoForPath(r.href);
         return (
           <Appear as="li" key={r.href} style={{ minWidth: 0 }}>

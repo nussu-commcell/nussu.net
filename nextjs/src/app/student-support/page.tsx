@@ -111,7 +111,7 @@ export default function StudentSupportPage() {
         image: PHOTOS.council,
       }}
     >
-      <Block top="small">
+      <Block>
         <Callout
           title="In danger right now?"
           action={{ label: "Call +65 6874 1616", href: "tel:+6568741616" }}

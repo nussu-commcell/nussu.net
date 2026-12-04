@@ -96,7 +96,7 @@ export default function HallsPage() {
         </Split>
       </Block>
 
-      <Block top="small">
+      <Block>
         <Stats
           items={[
             { value: "6", label: "Halls of residence" },
@@ -172,7 +172,7 @@ export default function HallsPage() {
         />
       </Block>
 
-      <Block id="open-house" top="small">
+      <Block id="open-house">
         <Split
           reverse
           image={PHOTOS.utown}

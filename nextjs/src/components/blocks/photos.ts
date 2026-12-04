@@ -3,6 +3,8 @@
  * 250 KB), converted from the photos of the original Framer pages (public/framer) and NUSSU's own Instagram posts.
  * Alt text says only what is in the picture, never which club or hall it shows unless the source says so.
  */
+import { pageInfo } from "@/content/pages";
+
 export type Photo = { src: string; alt: string; position?: string };
 
 const p = (file: string, alt: string, position?: string): Photo => ({ src: `/images/nussu/${file}.webp`, alt, position });
@@ -88,58 +90,7 @@ export type PhotoKey = keyof typeof PHOTOS;
 /** Logos already in /public/framer (from the About page). */
 export const LOGO = (file: string) => `/framer/${file}`;
 
-/** Photo for a page path: used by RelatedCards so every related link has a picture. */
-const PAGE_PHOTO: Record<string, PhotoKey> = {
-  "/": "campusSign",
-  "/about": "council",
-  "/resources": "library",
-  "/campus-life": "studentLifeFair",
-  "/freshman": "freshmenMascot",
-  "/student-support": "uhc",
-  "/welfare": "welfarePacks",
-  "/funding": "workshop",
-  "/academic-calendar": "studyLaptops",
-  "/sustainability": "treePlanting",
-  "/history": "council",
-  "/faq": "fieldFriends",
-  "/get-involved": "recruitment",
-  "/feedback": "workshopRoom",
-  "/partnerships": "boothGame",
-  "/committees": "workshop",
-  "/clubs": "studentLifeFair2",
-  "/halls": "orientationTeam",
-  "/houses": "utown",
-  "/colleges": "utownDusk",
-  "/events": "ragFlag",
-  "/yusof-ishak-house": "yih",
-  "/yih-reopening": "yih",
-  "/campus-guide": "nusSign",
-  "/freshman-guide": "orientationBeach",
-  "/open-house": "openHouse",
-  "/privacy": "nusFolder",
-  "/accessibility": "studentsWalking",
-  "/blog": "glowsticks",
-  "/fop": "freshmenMascot",
-  "/work/rag-flag": "ragFlag",
-  "/work/union-camp": "unionCamp",
-  "/work/student-life-fair": "studentLifeFair",
-  "/work/supernova": "supernova",
-  "/work/exam-welfare-pack": "welfarePacks",
-  "/work/freshman-welfare-gift": "freshmanGift",
-};
-
-const PREFIX_PHOTO: [string, PhotoKey][] = [
-  ["/clubs/", "studentLifeFair"],
-  ["/committees/", "workshop"],
-  ["/halls/", "orientationTeam"],
-  ["/houses/", "utown"],
-  ["/colleges/", "utownDusk"],
-  ["/events/", "ragDay"],
-  ["/blog/", "glowsticks"],
-  ["/work/", "stageFlags"],
-];
-
+/** Photo for a page path (RelatedCards uses it so every related link has a picture). The map lives in content/pages.ts. */
 export function photoForPath(href: string): Photo {
-  const key = PAGE_PHOTO[href] ?? PREFIX_PHOTO.find(([pre]) => href.startsWith(pre))?.[1] ?? "campusSign";
-  return PHOTOS[key];
+  return PHOTOS[pageInfo(href)?.photo ?? "campusSign"];
 }

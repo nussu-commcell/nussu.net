@@ -72,7 +72,7 @@ export default function PartnershipsPage() {
         image: PHOTOS.studentLifeFair2,
       }}
     >
-      <Block id="sponsors" title="Sponsors" top="small">
+      <Block id="sponsors" title="Sponsors">
         <FeatureGrid
           items={[
             {

@@ -46,7 +46,7 @@ export default function AccessibilityPage() {
         { label: "About NUSSU", href: "/about", text: "Who runs this site." },
       ]}
     >
-      <Block id="statement" top="small">
+      <Block id="statement">
         <Doc
           items={[
             {

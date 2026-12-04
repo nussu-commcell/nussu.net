@@ -180,7 +180,7 @@ export default function FaqPage() {
         image: PHOTOS.studentsWalking,
       }}
     >
-      <Block id="about" title="About" top="small">
+      <Block id="about" title="About">
         {list("About")}
       </Block>
 

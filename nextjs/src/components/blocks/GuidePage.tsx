@@ -3,6 +3,7 @@ import { Page } from "@/components/shell/Page";
 import { Breadcrumbs, FaqList, JsonLd, breadcrumbSchema, faqSchema, type Crumb, type FaqEntry } from "@/components/ds";
 import { Block, CtaBanner, LinkPills, PhotoHero, QuickFacts, RelatedCards, type Action, type Fact, type RelatedItem } from "./Blocks";
 import type { Photo } from "./photos";
+import { completeRelated } from "@/content/pages";
 
 export type Source = { label: string; href: string };
 
@@ -37,7 +38,7 @@ export function GuidePage({
   faq?: FaqEntry[];
   faqTitle?: string;
   sources?: Source[];
-  /** Line under the Sources title (default: where the facts come from). */
+  /** Optional line under the Sources title (none by default). */
   sourcesNote?: string;
   related?: RelatedItem[];
   relatedTitle?: string;
@@ -52,7 +53,7 @@ export function GuidePage({
       <JsonLd data={data} />
       <PhotoHero {...hero} breadcrumbs={<Breadcrumbs items={crumbs} />} />
       {facts && facts.length > 0 && (
-        <Block top="small">
+        <Block>
           <QuickFacts items={facts} />
         </Block>
       )}
@@ -63,13 +64,14 @@ export function GuidePage({
         </Block>
       )}
       {sources && sources.length > 0 && (
-        <Block id="sources" title="Sources" top="small" intro={sourcesNote ?? "Where the facts on this page come from."}>
+        <Block id="sources" title="Sources" intro={sourcesNote}>
           <LinkPills items={sources} />
         </Block>
       )}
       {related && related.length > 0 && (
         <Block id="related" title={relatedTitle}>
-          <RelatedCards items={related} columns={related.length % 3 === 0 ? 3 : 4} />
+          {/* Always four cards, so the rows are full (4 / 2x2 / 1 per row). */}
+          <RelatedCards items={completeRelated(related, path)} columns={4} />
         </Block>
       )}
       {cta ? <CtaBanner {...cta} /> : <Block bottom="default" />}

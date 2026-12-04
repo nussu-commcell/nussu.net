@@ -46,7 +46,7 @@ export default function PrivacyPage() {
         { label: "FAQ", href: "/faq", text: "Short answers about NUSSU." },
       ]}
     >
-      <Block id="policy" top="small">
+      <Block id="policy">
         <Doc
           items={[
             {

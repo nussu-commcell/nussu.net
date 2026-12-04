@@ -79,7 +79,7 @@ export default function FeedbackPage() {
         image: PHOTOS.council,
       }}
     >
-      <Block id="tell-nussu" title="Tell NUSSU" top="small">
+      <Block id="tell-nussu" title="Tell NUSSU">
         <Channels
           items={[
             { kind: "form", label: "Feedback Form", value: "Link in the site menu", href: FEEDBACK_URL },

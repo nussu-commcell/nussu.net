@@ -22,18 +22,25 @@
   font-family: "Manrope", "Manrope Placeholder", sans-serif;
 }
 
-/* ---------- Block: one section band ---------- */
+/* ---------- Block: one section band ----------
+ * One rhythm for the whole page: every section starts --rhythm below the visible edge of the one before it
+ * (128px desktop, 104px tablet, 72px phone). Plain blocks carry it as padding, tint and dark bands as margin so the
+ * band edge is what keeps the distance. The hero and the quick-facts panel follow the same value. */
+.vars {
+  --rhythm: 128px;
+}
+
 .block {
   display: flex;
   justify-content: center;
-  padding: var(--b-top, 128px) 0 var(--b-bottom, 0);
+  padding: var(--rhythm) 0 var(--b-bottom, 0);
   position: relative;
   width: 100%;
 }
 
 .tint {
   background-color: var(--surface);
-  margin-top: var(--b-top, 128px);
+  margin-top: var(--rhythm);
   padding-bottom: 112px;
   padding-top: 112px;
 }
@@ -41,7 +48,7 @@
 .dark {
   background-color: var(--ink);
   color: var(--ground);
-  margin-top: var(--b-top, 128px);
+  margin-top: var(--rhythm);
   padding-bottom: 112px;
   padding-top: 112px;
 }
@@ -699,15 +706,9 @@ a.feature:focus-visible,
 }
 
 .step {
-  border-top: 2px solid var(--ink);
   display: flex;
   flex-direction: column;
   gap: 14px;
-  padding-top: 24px;
-}
-
-.dark .step {
-  border-top-color: #444;
 }
 
 .stepNum {
@@ -1295,12 +1296,11 @@ a.feature:focus-visible,
   .heroWrap {
     width: 730px;
   }
-  .block {
-    padding-top: var(--b-top-t, 104px);
+  .vars {
+    --rhythm: 104px;
   }
   .tint,
   .dark {
-    margin-top: var(--b-top-t, 104px);
     padding-bottom: 88px;
     padding-top: 88px;
   }
@@ -1371,13 +1371,14 @@ a.feature:focus-visible,
   .wrap {
     gap: 32px;
   }
+  .vars {
+    --rhythm: 72px;
+  }
   .block {
-    padding-top: var(--b-top-p, 72px);
     padding-bottom: var(--b-bottom-p, 0);
   }
   .tint,
   .dark {
-    margin-top: var(--b-top-p, 72px);
     padding-bottom: 64px;
     padding-top: 64px;
   }

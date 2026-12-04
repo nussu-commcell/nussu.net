@@ -108,7 +108,7 @@ export default function CommitteesPage() {
         image: PHOTOS.recruitment,
       }}
     >
-      <Block id="the-committees" title="Committees" top="small">
+      <Block id="the-committees" title="Committees">
         <PhotoCards
           columns={2}
           items={committeeList.map((c) => ({

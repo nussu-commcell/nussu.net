@@ -138,7 +138,7 @@ Two kinds of page:
 | Content width | 1208px (>= 1280), 730px (810 to 1279), 90% (<= 809). About uses 84%, its stats block 80% on phones |
 | Side margin at 1440 | 116px |
 | Prose / Work text box | 900px max |
-| Section top padding | 150px (75px on phones). Sections carry space on top only; the last one adds 150px (75px) below. About stats: 240px |
+| Section top padding | 150px (75px on phones). Sections carry space on top only; the last one adds 150px (75px) below. About stats: 240px. New pages (`components/blocks`): one rhythm, 128px between the visible edges of consecutive sections (104px tablet, 72px phone), hero, facts, callouts, FAQ, sources, related and the closing band included; `Block` has no per-section override |
 | Section Name row | padding 20px 0, full width |
 | Gap Section Name to content | 24px (Section Wrapper) |
 | Menu Trigger | a 40px strip of ground colour that ends every body and hides the top of the sticky footer |
@@ -152,7 +152,7 @@ Two kinds of page:
 | Page intro | `height: 100vh`, content centred; title block 1208px (730, 90%); lead max 550px; scroll cue 50px from the bottom (75px phone) |
 | Blog intro | body padding-top 150px, intro padding 50px 0 80px |
 | Navigation | fixed, padding 40px 0 20px, bar 50px tall, max 1208px (730 on tablet, 90% phone). Logo 126x35. Linktree pill hidden on phones until the menu opens. Work and Blog use the compact variant (40px 0 0) |
-| Footer | sticky orange band, padding 80px 0 330px, inner 1208px: address and social links (`p-10y4s5p`), a sitemap of every page (5 columns, 3 on tablets, 2 on phones, 40px gutter, 1px ground rule on top of each column, section name as the underline link, pages as 16px links whose underline grows in on hover), then the copyright with Privacy and Accessibility in 13px at the very bottom. "GET IN TOUCH" ticker fills the bottom padding. Height comes from the content; `footer/StickyRoot` pins it with `bottom: min(0px, 100vh - height)` so a footer taller than the window is still seen in full. The page body (z-index 3) scrolls over it |
+| Footer | sticky orange band, padding 80px 0 330px (72px top on tablets, 64px 0 40px on phones), inner 1208px (84% laptop, 730px tablet, 90% phone). Volumet-style: a brand column on the left (320px; 210px tablet) with the NUSSU wordmark in white (the nav PNG through `filter: brightness(0) invert(1)`; its letters are transparent so the orange shows through), the address (`p-10y4s5p`), the four social icons and the Student welfare / Student life underline links; the sitemap on the right in 3 columns (two rows: Home, About, Campus Life / Resources, Freshman), section name as the underline link with no rule above it, pages as 16px links (15px tablet) whose underline grows in on hover. Phones stack the brand column above a 2-column sitemap. Then the copyright with Privacy and Accessibility in 13px at the very bottom. "GET IN TOUCH" ticker fills the bottom padding. Height comes from the content; `footer/StickyRoot` pins it with `bottom: min(0px, 100vh - height)` so a footer taller than the window is still seen in full. The page body (z-index 3) scrolls over it |
 
 The Page frame (`shell/Page.tsx`): Navigation (fixed), `<main>` (z-index 3, ground colour), then the sticky Footer (z-index 1).
 Nothing inside may create a stacking context above `main`. Props: `laptop`, `nav` ("default" | "compact" | "home"),
@@ -251,7 +251,7 @@ Code paths are under `src/components/`. "Kit" names the component to use on a ne
 | # | Pattern | Looks like | Code | Screenshot | Kit |
 |---|---|---|---|---|---|
 | 1 | Page frame | Fixed nav, `main`, sticky orange footer | `shell/Page.tsx`, `Navigation.tsx`, `Footer.tsx` | `page-intro-1440.png`, `footer-1440.png` | `<Page laptop>` |
-| 2 | Navigation and menu | Logo, burger, Linktree pill; overlay on #111 with 72px links, address, feedback link. Desktop with a mouse: hovering or focusing a section shows its pages (title and grey description, 1px #303030 rules) in a panel column beside the links. Tablets, phones and touch: a chevron folds each section's pages open under it | `shell/Navigation.tsx`, `shell/nav/MenuOverlay.tsx` | `menu-overlay-1440.png`, `menu-overlay-390.png` | in `Page` |
+| 2 | Navigation and menu | Logo, burger, Linktree pill; overlay on #111 with 72px links, address, feedback link. Desktop with a mouse: hovering or focusing a section shows its pages (title and grey description) in a panel column beside the links, no rules, spread over the full height of the link list (first title on the cap line of "Home", last description on the baseline of "YIH Reopening"). Tablets, phones and touch: a chevron folds each section's pages open under it | `shell/Navigation.tsx`, `shell/nav/MenuOverlay.tsx` | `menu-overlay-1440.png`, `menu-overlay-390.png` | in `Page` |
 | 3 | Page intro (hero) | Full height, eyebrow, 117px Frutiger title, grey lead, scroll cue | `campus-life/Intro.tsx`, `about/Intro.tsx`, `resources/ResourcesBody.tsx` | `page-intro-1440.png`, `page-intro-390.png` | `PageIntro` |
 | 4 | Home hero | Rotated photo ticker behind a difference-blend headline | `home/Intro.tsx`, `home/Ticker.tsx` | `home-hero-1440.png`, `home-hero-390.png` | not generalised |
 | 5 | Article intro | Date, 64px title, orange chip | `blog/BlogPostView.tsx` | `blog-intro-1440.png` | `PageIntro variant="article"` |

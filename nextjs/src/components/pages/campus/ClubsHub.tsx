@@ -103,7 +103,7 @@ export function ClubsHub() {
         />
       </Block>
 
-      <Block id="numbers" top="small">
+      <Block id="numbers">
         <Stats
           items={[
             { value: "200+", label: "Student organisations at Student Life Fair" },

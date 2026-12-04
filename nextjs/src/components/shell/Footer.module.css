@@ -56,136 +56,109 @@
 }
 
 .section {
-  align-content: center;
-  align-items: center;
   display: flex;
   flex: none;
   flex-direction: column;
-  flex-wrap: nowrap;
-  gap: 24px;
-  height: min-content;
-  justify-content: center;
-  overflow: hidden;
-  padding: 0;
+  gap: 0;
   position: relative;
   width: 1208px;
+  z-index: 2;
 }
 
-.sectionName {
-  align-content: center;
-  align-items: center;
-  display: flex;
-  flex: none;
-  flex-direction: row;
-  flex-wrap: nowrap;
-  gap: 24px;
-  height: min-content;
-  justify-content: flex-start;
-  min-height: 19px;
-  overflow: visible;
-  padding: 0;
-  position: relative;
+/*
+ * Volumet-style layout: a brand column on the left (white wordmark, address, social icons, text links) and the
+ * sitemap on the right in a neat grid. The first heading's text and the top of the wordmark share one top line.
+ */
+.top {
+  align-items: start;
+  display: grid;
+  gap: 48px 72px;
+  grid-template-columns: 320px minmax(0, 1fr);
   width: 100%;
 }
 
-.info {
-  align-content: flex-end;
-  align-items: flex-end;
-  display: flex;
-  flex: none;
-  flex-direction: row;
-  flex-wrap: nowrap;
-  gap: 0;
-  height: min-content;
-  justify-content: flex-start;
-  overflow: hidden;
-  padding: 50px 0 0;
-  position: relative;
-  width: 100%;
-}
-
-.address {
-  align-content: flex-start;
+.brand {
   align-items: flex-start;
   display: flex;
-  flex: 1 0 0;
   flex-direction: column;
-  flex-wrap: nowrap;
-  gap: 16px;
-  height: min-content;
-  justify-content: flex-start;
-  overflow: visible;
-  padding: 0;
-  position: relative;
-  width: 1px;
+  gap: 28px;
+  min-width: 0;
+  /* the heading's 22px text sits ~10px into its 180% line box; this puts the wordmark on the same top line */
+  padding-top: 10px;
+}
+
+.logo {
+  display: block;
+  flex: none;
+  line-height: 0;
+  width: 152px;
+}
+
+.logo img {
+  -webkit-filter: brightness(0) invert(1);
+  display: block;
+  filter: brightness(0) invert(1);
+  height: auto;
+  width: 100%;
+}
+
+.logo:focus-visible {
+  outline: 2px solid var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa);
+  outline-offset: 6px;
 }
 
 .addressText {
-  flex: none;
-  height: auto;
-  max-width: 200px;
+  margin-top: -6px;
+  max-width: 280px;
   position: relative;
   white-space: pre-wrap;
-  width: auto;
   word-break: break-word;
   word-wrap: break-word;
 }
 
-.social {
-  align-content: flex-end;
-  align-items: flex-end;
-  display: flex;
-  flex: 1 0 0;
-  flex-direction: column;
-  flex-wrap: nowrap;
-  gap: 16px;
-  height: min-content;
-  justify-content: center;
-  overflow: visible;
-  padding: 0;
-  position: relative;
-  width: 1px;
+.addressText p {
+  --framer-paragraph-spacing: 0px;
 }
 
-.icons,
+.icons {
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: flex-start;
+}
+
 .links {
-  align-content: flex-start;
   align-items: flex-start;
   display: flex;
-  flex: none;
   flex-direction: row;
-  flex-wrap: nowrap;
-  gap: 32px;
-  height: min-content;
-  justify-content: flex-end;
-  overflow: visible;
-  padding: 0;
-  position: relative;
-  width: 100%;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+  justify-content: flex-start;
+  margin-top: -8px;
 }
 
 .iconLink {
-  align-content: center;
   align-items: center;
+  border-radius: 50%;
   display: flex;
   flex: none;
-  flex-direction: row;
-  flex-wrap: nowrap;
-  gap: 10px;
-  height: min-content;
   justify-content: center;
-  overflow: visible;
-  padding: 0;
   position: relative;
   text-decoration: none;
-  width: min-content;
+}
+
+.iconLink:focus-visible {
+  outline: 2px solid var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa);
+  outline-offset: 3px;
 }
 
 .icon {
   flex: none;
-  height: 44px;
+  height: 40px;
   position: relative;
-  width: 44px;
+  width: 40px;
 }
 
 .linkHolder {
@@ -196,17 +169,14 @@
 }
 
 .copy {
-  align-content: flex-end;
-  align-items: flex-end;
+  align-items: center;
   display: flex;
   flex: none;
   flex-direction: row;
   flex-wrap: nowrap;
-  height: min-content;
+  gap: 24px;
   justify-content: space-between;
-  min-width: 100px;
-  overflow: hidden;
-  padding: 50px 0 0;
+  margin-top: 80px;
   position: relative;
   width: 100%;
 }
@@ -217,7 +187,6 @@
   max-width: 600px;
   position: relative;
   white-space: pre-wrap;
-  width: auto;
   word-break: break-word;
   word-wrap: break-word;
 }
@@ -285,46 +254,48 @@
   width: 84%;
 }
 
-/* Phone */
+.laptop .top {
+  gap: 48px 56px;
+  grid-template-columns: 320px minmax(0, 1fr);
+}
+
+/* Phone: the brand column stacks above the sitemap. */
 .phone {
-  padding: 80px 0 40px;
+  padding: 64px 0 40px;
 }
 
 .phone .section {
   width: 90%;
 }
 
-.phone .info {
-  align-content: flex-start;
-  align-items: flex-start;
-  flex-direction: column;
-  gap: 30px;
-  padding: 25px 0 0;
+.phone .top {
+  gap: 48px;
+  grid-template-columns: minmax(0, 1fr);
 }
 
-.phone .address {
-  flex: none;
-  order: 0;
-  width: 100%;
+.phone .brand {
+  gap: 22px;
+  padding-top: 0;
 }
 
-.phone .social {
-  align-content: flex-start;
-  align-items: flex-start;
-  flex: none;
-  gap: 2px;
-  max-width: 100%;
-  order: 2;
-  width: 100%;
+.phone .logo {
+  width: 132px;
+}
+
+.phone .addressText {
+  margin-top: 0;
 }
 
 .phone .icons {
-  gap: 20px;
+  gap: 12px;
+}
+
+.phone .links {
+  margin-top: -4px;
 }
 
 /* Tablet */
 .tablet {
-  align-content: center;
   align-items: center;
   background-color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
   display: flex;
@@ -334,80 +305,30 @@
   height: auto;
   justify-content: flex-start;
   overflow: hidden;
-  padding: 40px 0 330px;
+  padding: 72px 0 330px;
   position: relative;
   width: 100%;
-}
-
-.tabletBox {
-  align-content: center;
-  align-items: center;
-  display: flex;
-  flex: none;
-  flex-direction: column;
-  flex-wrap: nowrap;
-  gap: 10px;
-  height: auto;
-  justify-content: center;
-  overflow: visible;
-  padding: 0;
-  position: relative;
-  width: 880px;
 }
 
 .tablet .section {
   width: 730px;
 }
 
-.tablet .info {
-  padding: 25px 0 0;
+.tablet .top {
+  gap: 48px 40px;
+  grid-template-columns: 210px minmax(0, 1fr);
 }
 
-.tablet .address {
-  order: 0;
+.tablet .brand {
+  gap: 24px;
 }
 
-.tabletSide {
-  align-content: flex-end;
-  align-items: flex-end;
-  display: flex;
-  flex: none;
-  flex-direction: column;
-  flex-wrap: nowrap;
-  height: min-content;
-  justify-content: flex-end;
-  order: 1;
-  overflow: visible;
-  padding: 0;
-  position: relative;
-  width: min-content;
+.tablet .logo {
+  width: 136px;
 }
 
-.tabletSocial {
-  align-content: flex-end;
-  align-items: flex-end;
-  display: flex;
-  flex: none;
-  flex-direction: column;
-  flex-wrap: nowrap;
-  gap: 2px;
-  height: min-content;
-  justify-content: center;
-  max-width: 150px;
-  order: 0;
-  overflow: visible;
-  padding: 0;
-  position: relative;
-  width: 150px;
-}
-
-.tabletSocial .icons {
-  width: 100px;
-}
-
-.tabletSocial .icon {
-  height: 41px;
-  width: 41px;
+.tablet .copy {
+  margin-top: 64px;
 }
 
 .tablet .tickerWrap {
@@ -457,15 +378,13 @@
 }
 
 /*
- * Sitemap: one column per section on the content grid (5 / 3 / 2 columns, 40px gutter like the project grid).
- * Each column opens with a 1px ground-coloured rule, then the section name as the footer's underline link, then
- * its pages as small links whose underline grows in on hover (the same 0.6s spring).
+ * Sitemap: one column per section in a 3-column grid (two rows), 2 columns on phones. The section name is the
+ * footer's underline link, then its pages as small links whose underline grows in on hover (the same 0.6s spring).
  */
 .sitemap {
   display: grid;
-  gap: 48px 40px;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  padding: 64px 0 0;
+  gap: 56px 40px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   position: relative;
   width: 100%;
   z-index: 2;
@@ -473,12 +392,10 @@
 
 .group {
   align-items: flex-start;
-  border-top: 1px solid var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa);
   display: flex;
   flex-direction: column;
   gap: 16px;
   min-width: 0;
-  padding: 20px 0 0;
 }
 
 .groupLinks {
@@ -546,10 +463,6 @@
   letter-spacing: 0.04em;
 }
 
-.copy {
-  align-items: center;
-}
-
 .srOnly {
   border: 0;
   clip: rect(0 0 0 0);
@@ -561,11 +474,13 @@
   width: 1px;
 }
 
-/* Tablet: 3 columns (Home, About, Campus Life / Resources, Freshman). */
+/* Tablet: 3 narrower columns beside the brand column. */
 .tablet .sitemap {
-  gap: 40px 24px;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  padding-top: 48px;
+  gap: 44px 20px;
+}
+
+.tablet .siteLink .smallText {
+  font-size: 15px;
 }
 
 /* Phone: 2 columns; the legal links go under the copyright, still the last line. */
@@ -577,7 +492,6 @@
 
 .phone .group {
   gap: 12px;
-  padding-top: 16px;
 }
 
 .phone .groupLinks {
@@ -592,7 +506,7 @@
   align-items: flex-start;
   flex-direction: column;
   gap: 10px;
-  padding-top: 40px;
+  margin-top: 56px;
 }
 
 .phone .legal {

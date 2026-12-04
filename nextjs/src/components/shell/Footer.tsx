@@ -82,8 +82,9 @@ function TextLinks() {
 }
 
 /**
- * Sitemap: every page, one column per section. The section name is the footer's own underline link (it opens
- * the hub); its pages sit under it as small links. 5 columns on desktop and laptop, 3 on tablets, 2 on phones.
+ * Sitemap: every page, one column per section, on the right of the brand column. The section name is the footer's
+ * own underline link (it opens the hub); its pages sit under it as small links. 3 columns on desktop, laptop and
+ * tablets (two rows, Volumet-style), 2 on phones.
  */
 function Sitemap() {
   return (
@@ -108,6 +109,40 @@ function Sitemap() {
   );
 }
 
+/** Left column: the NUSSU wordmark in white, the address, the social icons and the two Instagram text links. */
+function Brand() {
+  return (
+    <div className={styles.brand} data-section="Brand">
+      <Link href="/" className={styles.logo} aria-label="NUSSU home">
+        {/* The wordmark's letters are transparent, so a white filter leaves the orange showing through them. */}
+        <img src="/framer/qupX9Wo64wAOHY9aGIlwZ1Zp5kU.png" width={742} height={205} alt="" loading="lazy" decoding="async" />
+      </Link>
+      <div className={styles.addressText} data-section="Address">
+        <p className="p-10y4s5p" style={light}>
+          {ADDRESS}
+        </p>
+      </div>
+      <IconLinks />
+      <TextLinks />
+    </div>
+  );
+}
+
+/** The content every variant shares: brand column and sitemap side by side (stacked on phones), then the copyright. */
+function FooterBody({ small }: { small?: boolean }) {
+  return (
+    <div className={styles.section} data-section="Section">
+      <div className={styles.top}>
+        <Brand />
+        <Sitemap />
+      </div>
+      <div className={styles.copy} data-section="Info">
+        <Copyright small={small} />
+      </div>
+    </div>
+  );
+}
+
 function TickerItem() {
   return (
     <div className={styles.tickerItem} data-section="Scrolling Text">
@@ -122,26 +157,7 @@ function TickerItem() {
 function FooterMain({ kind }: { kind: "desktop" | "laptop" | "phone" }) {
   return (
     <footer className={kind === "desktop" ? styles.footer : `${styles.footer} ${styles[kind]}`} data-section={kind === "laptop" ? "Desktop 2" : kind[0].toUpperCase() + kind.slice(1)}>
-      <div className={styles.section} data-section="Section">
-        <div className={styles.sectionName} data-section="Section Name" />
-        <div className={styles.info} data-section="Info">
-          <div className={styles.address} data-section="Address">
-            <div className={styles.addressText}>
-              <p className="p-10y4s5p" style={light}>
-                {ADDRESS}
-              </p>
-            </div>
-          </div>
-          <div className={styles.social} data-section="Social">
-            <IconLinks />
-            <TextLinks />
-          </div>
-        </div>
-        <Sitemap />
-        <div className={styles.copy} data-section="Info">
-          <Copyright small={kind === "phone"} />
-        </div>
-      </div>
+      <FooterBody small={kind === "phone"} />
       {kind !== "phone" && (
         <div className={styles.tickerWrap}>
           <div className={styles.tickerBox}>
@@ -158,30 +174,7 @@ function FooterMain({ kind }: { kind: "desktop" | "laptop" | "phone" }) {
 function FooterTablet() {
   return (
     <footer className={styles.tablet} data-section="Tablet">
-      <div className={styles.tabletBox}>
-        <div className={styles.section} data-section="Section">
-          <div className={styles.sectionName} data-section="Section Name" />
-          <div className={styles.info} data-section="Info">
-            <div className={styles.address} data-section="Address">
-              <div className={styles.addressText}>
-                <p className="p-10y4s5p" style={light}>
-                  {ADDRESS}
-                </p>
-              </div>
-            </div>
-            <div className={styles.tabletSide}>
-              <div className={styles.tabletSocial} data-section="Social">
-                <IconLinks />
-                <TextLinks />
-              </div>
-            </div>
-          </div>
-          <Sitemap />
-          <div className={styles.copy} data-section="Info">
-            <Copyright />
-          </div>
-        </div>
-      </div>
+      <FooterBody />
       <div className={styles.tickerWrap}>
         <div className={styles.tickerBox}>
           <Ticker>
