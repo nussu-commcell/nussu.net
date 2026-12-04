@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Block, GuidePage, LinkPills, PHOTOS, PhotoCards, PostList, type CardItem } from "@/components/blocks";
+import { Block, GuideFrame, CentredHero, LinkPills, PHOTOS, PhotoCards, PostList, type CardItem } from "@/components/blocks";
 import { HUB_GUIDES } from "@/content/guides";
 import { latestPosts } from "@/content/blog";
 import { SEO, seoMetadata } from "@/lib/seo";
@@ -187,20 +187,11 @@ const WELLBEING: CardItem[] = [
 
 export default function ResourcesPage() {
   return (
-    <GuidePage
+    <GuideFrame
       path={PATH}
       current={PATH}
       crumbs={[{ label: "Home", href: "/" }, ...SEO[PATH].crumbs]}
-      hero={{
-        eyebrow: "Since 1949",
-        title: "Resources",
-        lead: "Here you will find guides to help kickstart your journey in NUS and Singapore.",
-        actions: [
-          { label: "Weekly updates", href: "/blog" },
-          { label: "Student support", href: "/student-support", variant: "outline" },
-        ],
-        image: PHOTOS.library,
-      }}
+      hero={<CentredHero title="Resources" lead="Here you will find guides to help kickstart your journey in NUS and Singapore." />}
       related={HUB_GUIDES[PATH]}
       relatedTitle="Guides"
       relatedCount={8}
@@ -225,6 +216,6 @@ export default function ResourcesPage() {
       <Block id="wellbeing" title="Wellbeing" intro="Health, counselling and safety support from NUS.">
         <PhotoCards columns={3} items={WELLBEING} />
       </Block>
-    </GuidePage>
+    </GuideFrame>
   );
 }

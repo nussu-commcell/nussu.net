@@ -415,7 +415,7 @@
 /* ---------- Feature grid ---------- */
 .grid {
   display: grid;
-  gap: 24px;
+  gap: 32px;
   grid-template-columns: repeat(var(--cols, 3), minmax(0, 1fr));
   list-style: none;
   margin: 0;
@@ -1202,7 +1202,7 @@ a.feature:focus-visible,
 /* ---------- Logo wall ---------- */
 .logos {
   display: grid;
-  gap: 16px;
+  gap: 24px;
   grid-template-columns: repeat(var(--cols, 7), minmax(0, 1fr));
   list-style: none;
   margin: 0;
@@ -1437,7 +1437,7 @@ a.feature:focus-visible,
     grid-template-columns: minmax(0, 1fr);
   }
   .grid {
-    gap: 16px;
+    gap: 24px;
   }
   .feature {
     padding: 24px;
@@ -1512,7 +1512,7 @@ a.feature:focus-visible,
   }
   .logos {
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 10px;
+    gap: 14px;
   }
   .logo {
     border-radius: 12px;

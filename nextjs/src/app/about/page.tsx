@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { CalendarDays, Eye, Landmark, Megaphone, Target, UsersRound, Building2, Library } from "lucide-react";
-import { Block, FeatureGrid, Figure, GuidePage, LogoTiles, MessageQuote, PHOTOS, PeopleGrid, Stats, Chips, type LogoTile } from "@/components/blocks";
+import { Block, FeatureGrid, Figure, GuideFrame, CentredHero, LogoTiles, MessageQuote, PHOTOS, PeopleGrid, Stats, Chips, type LogoTile } from "@/components/blocks";
 import { ASSOCIATES, CLUBS, COMMITTEES, HOLDERS, IMG, MESSAGE, MISSION, STATS, VISION, WORDS, type Club } from "@/components/about/data";
 import { HUB_GUIDES } from "@/content/guides";
 import { SITE_URL } from "@/lib/site";
@@ -24,22 +24,12 @@ const aboutSchema = {
 
 export default function AboutPage() {
   return (
-    <GuidePage
+    <GuideFrame
       path={PATH}
       current={PATH}
       crumbs={[{ label: "Home", href: "/" }, ...SEO[PATH].crumbs]}
       schema={[aboutSchema]}
-      hero={{
-        eyebrow: "Since 1949",
-        title: "About",
-        lead: "NUSSU amplifies students' voices and fosters collaboration with the university administration.",
-        actions: [
-          { label: "Get involved", href: "/get-involved" },
-          { label: "History", href: "/history", variant: "outline" },
-        ],
-        image: { ...PHOTOS.council, position: "center 40%" },
-        photoTag: { label: "The NUSSU Council", tone: "light" },
-      }}
+      hero={<CentredHero title="About" lead="NUSSU amplifies students' voices and fosters collaboration with the university administration" />}
       related={HUB_GUIDES[PATH]}
       relatedTitle="Guides"
       relatedCount={8}
@@ -123,6 +113,6 @@ export default function AboutPage() {
       <Block id="associates" title="Associate bodies" intro="Halls and residential colleges." >
         <LogoTiles items={tiles(ASSOCIATES)} />
       </Block>
-    </GuidePage>
+    </GuideFrame>
   );
 }

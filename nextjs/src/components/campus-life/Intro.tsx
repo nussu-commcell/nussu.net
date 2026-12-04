@@ -3,19 +3,26 @@ import { motion } from "motion/react";
 import styles from "./Intro.module.css";
 import { Appear } from "./Appear";
 
-/** Campus Life "Intro": sticky full-height title block with the SCROLL indicator. */
-export function Intro() {
+/**
+ * The live site's main-page hero (Campus Life, About, Resources): full-height centred block with the
+ * "SINCE — Y:1949" line, the big title, a grey lead and the SCROLL indicator.
+ */
+export function Intro({
+  title = "Campus Life",
+  lead = "Find and attend events, browse and join organizations, and showcase your involvement.",
+  eyebrow = "SINCE — Y:1949",
+}: { title?: string; lead?: string; eyebrow?: string } = {}) {
   return (
     <div className={styles.intro} data-section="Intro">
       <Appear className={styles.mainText} dataSection="Main Text">
         <div className={styles.topText} data-section="Top Text">
           <div className={styles.topLine}>
-            <p className="p-1jkodg8" style={{ ["--framer-text-alignment" as string]: "center" }}>SINCE — Y:1949</p>
+            <p className="p-1jkodg8" style={{ ["--framer-text-alignment" as string]: "center" }}>{eyebrow}</p>
           </div>
         </div>
         <div className={styles.middleText} data-section="Middle Text">
           <div className={styles.h1Wrap}>
-            <h1 className="p-1qmdvxg" style={{ ["--framer-text-alignment" as string]: "center" }}>Campus Life</h1>
+            <h1 className="p-1qmdvxg" style={{ ["--framer-text-alignment" as string]: "center" }}>{title}</h1>
           </div>
         </div>
         <div className={styles.bottomText} data-section="Bottom Text">
@@ -27,7 +34,7 @@ export function Intro() {
                 ["--framer-text-color" as string]: "var(--token-0afd1640-42dc-4cc1-b5d4-5e8497504d30, rgb(128, 128, 128))",
               }}
             >
-              {" Find and attend events, browse and join organizations, and showcase your involvement."}
+              {lead}
             </p>
           </div>
         </div>

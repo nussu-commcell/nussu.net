@@ -6,3 +6,4 @@ export { LanyardHero } from "./LanyardHero";
 export { GuideFrame } from "./GuideFrame";
 export * from "./PageBlocks";
 export { PhotoGallery, ExploreTiles, type GalleryPhoto, type ExploreItem } from "./PhotoGallery";
+export { Intro as CentredHero } from "@/components/campus-life/Intro";
