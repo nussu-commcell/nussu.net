@@ -1,12 +1,9 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Page } from "@/components/shell/Page";
-import { WorkDetail } from "@/components/work/WorkDetail";
+import { EventPage } from "@/components/work/EventPage";
 import { work, workBySlug } from "@/content/work";
-import { JsonLd } from "@/components/ds/JsonLd";
-import { RelatedLinks } from "@/components/ds/RelatedLinks";
 import { SITE_URL } from "@/lib/site";
-import { SEO, abs, breadcrumbsFor, orgRef, seoMetadata } from "@/lib/seo";
+import { SEO, abs, orgRef, seoMetadata } from "@/lib/seo";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => work.map((w) => ({ slug: w.slug }));
@@ -61,13 +58,5 @@ function workSchema(item: NonNullable<ReturnType<typeof workBySlug>>) {
 export default async function WorkPage({ params }: { params: Promise<{ slug: string }> }) {
   const item = workBySlug((await params).slug);
   if (!item) notFound();
-  return (
-    <>
-    <Page nav="compact">
-      <WorkDetail item={item} />
-      <RelatedLinks title="Run by" links={item.runBy} top="none" bottom="default" />
-    </Page>
-    <JsonLd data={[breadcrumbsFor(`/work/${item.slug}`), workSchema(item)]} />
-    </>
-  );
+  return <EventPage item={item} schema={[workSchema(item)]} />;
 }
