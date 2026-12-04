@@ -18,46 +18,49 @@ export const HOLDERS: Holder[] = [
   { name: "Treruangrachada Anantaya Kylin", role: "Student Welfare Secretary", email: "nussu.studentwelfaresec@u.nus.edu", img: { file: "4NlD4Sc5nFuEp9qdXaAqwf4U.jpg", w: 3437, h: 4296 }, nameSize: 24 },
 ];
 
-export type Committee = { href: string; name: string; img: Img; radius: number };
-export const COMMITTEES: Committee[] = [
-  { href: "https://www.instagram.com/nussuwelfare/", name: "NUSSU Student Welfare", img: { file: "x9aOPvXkt69JUgIFEksI7Ffl31k.jpg", w: 225, h: 225 }, radius: 12 },
-  { href: "https://www.instagram.com/nusstudentlife/", name: "NUSSU Student Life ", img: { file: "qEdNPUSHEnVKEKPUAIEP9OsiyHw.jpg", w: 150, h: 150 }, radius: 14 },
-  { href: "https://www.instagram.com/nussubizcom/", name: "NUSSU Business Committee", img: { file: "IfmlJ0FkDelq2z4qiFxkjNbCfE.jpg", w: 150, h: 150 }, radius: 12 },
-  { href: "https://www.instagram.com/nussutheridge/", name: "NUSSU The Ridge", img: { file: "UK3ntgyQzsfw1odDoLboyuauIKM.jpg", w: 150, h: 150 }, radius: 12 },
-  { href: "https://www.instagram.com/nussuvpc/", name: "NUSSU Videography & Photography Committee", img: { file: "wJZMN85VIEKkJxzzSfOa2AdiI.jpg", w: 150, h: 150 }, radius: 12 },
+/** A logo card. `href` is a site path (/clubs/<slug>, /halls/<slug>, ...) or, for a body with no page, its official page off the site. */
+export type Club = { name: string; href?: string; img: Img; fit: "cover" | "contain"; fixed?: boolean };
+
+/** NUSSU Committees. Each links to its /committees page; the Videography & Photography Committee has no page yet, so it links to its Instagram.
+ *  The six NUSSU units (ISR, commIT, ARCEU, Global Relations, NVE, Special Projects) have no logo yet, so they are not shown. */
+export const COMMITTEES: Club[] = [
+  { name: "NUSSU Student Welfare", href: "/committees/student-welfare", img: { file: "x9aOPvXkt69JUgIFEksI7Ffl31k.jpg", w: 225, h: 225 }, fit: "cover" },
+  { name: "NUSSU Student Life", href: "/committees/student-life", img: { file: "qEdNPUSHEnVKEKPUAIEP9OsiyHw.jpg", w: 150, h: 150 }, fit: "cover" },
+  { name: "NUSSU Business Committee", href: "/committees/bizcom", img: { file: "IfmlJ0FkDelq2z4qiFxkjNbCfE.jpg", w: 150, h: 150 }, fit: "cover" },
+  { name: "NUSSU The Ridge", href: "/committees/the-ridge", img: { file: "UK3ntgyQzsfw1odDoLboyuauIKM.jpg", w: 150, h: 150 }, fit: "cover" },
+  { name: "NUSSU Videography & Photography Committee", href: "https://www.instagram.com/nussuvpc/", img: { file: "wJZMN85VIEKkJxzzSfOa2AdiI.jpg", w: 150, h: 150 }, fit: "cover" },
 ];
 
-export type Club = { name: string; img: Img; fit: "cover" | "contain"; fixed?: boolean };
 /** NUSSU Constituent Clubs. Cards flagged `fixed` have a fixed 224px picture in Framer (the others fill the cell). */
 export const CLUBS: Club[] = [
-  { name: "Students' Arts & Social Sciences Club", img: { file: "S4QIfZtFKD2rsOQlxzDILX4zVM.png", w: 225, h: 225 }, fit: "cover", fixed: true },
-  { name: "Students' Business Club", img: { file: "xwXgQSpCZGpIVOoGWQkjqxwF7Q.jpg", w: 139, h: 107 }, fit: "contain" },
-  { name: "Students' Computing Club", img: { file: "NIzTpsiHrqW9whNzZublMPIDss.png", w: 641, h: 740 }, fit: "contain" },
-  { name: "Dental Club", img: { file: "8SloJOpFwZHP4bifbvPAXNlGew.jpg", w: 214, h: 236 }, fit: "cover" },
-  { name: "Students' Sports Club", img: { file: "tKuVcELSa4a0TQLJ0MbP4DS2U.jpg", w: 255, h: 255 }, fit: "cover" },
-  { name: "Law Club", img: { file: "dTBKyJKRDgYulvr06n34II7Quyc.png", w: 225, h: 225 }, fit: "cover" },
-  { name: "Medicine & Nursing Club", img: { file: "Vph6xUEECAGsP0LgX1RY4TmTyAI.jpg", w: 189, h: 180 }, fit: "contain" },
-  { name: "Students' Science Club", img: { file: "ouNM63VjhixrbHHxtG25PqfNzN0.png", w: 1920, h: 1080 }, fit: "cover" },
-  { name: "College of Design and Engineering Club", img: { file: "9hzfQHaZquTMgLSIvP1RWph1mZE.png", w: 300, h: 300 }, fit: "cover" },
-  { name: "Students' Political Association", img: { file: "gJgpSuGPHdzPOUVQnqGDfrT2lUY.png", w: 225, h: 225 }, fit: "cover" },
-  { name: "Cultural Activities Club", img: { file: "WraMY1EiR8N8voCyQqnOVxEmWg.jpg", w: 189, h: 169 }, fit: "contain" },
-  { name: "YST Conservatory Club", img: { file: "D3w9kNXzhY70LObl03RPpjFg.jpg", w: 200, h: 200 }, fit: "cover" },
-  { name: "Students' Community Service Club", img: { file: "yoPaAoYROVjEmBsH5mxeJrxvpz0.png", w: 1200, h: 1000 }, fit: "contain" },
-  { name: "NUS College Club", img: { file: "WFivccMIy646IEY4oZ97NZPtJDk.png", w: 150, h: 82 }, fit: "contain" },
+  { name: "Students' Arts & Social Sciences Club", href: "/clubs/arts-and-social-sciences", img: { file: "S4QIfZtFKD2rsOQlxzDILX4zVM.png", w: 225, h: 225 }, fit: "cover", fixed: true },
+  { name: "Students' Business Club", href: "/clubs/business", img: { file: "xwXgQSpCZGpIVOoGWQkjqxwF7Q.jpg", w: 139, h: 107 }, fit: "contain" },
+  { name: "Students' Computing Club", href: "/clubs/computing", img: { file: "NIzTpsiHrqW9whNzZublMPIDss.png", w: 641, h: 740 }, fit: "contain" },
+  { name: "Dental Club", href: "/clubs/dental", img: { file: "8SloJOpFwZHP4bifbvPAXNlGew.jpg", w: 214, h: 236 }, fit: "cover" },
+  { name: "Students' Sports Club", href: "/clubs/sports", img: { file: "tKuVcELSa4a0TQLJ0MbP4DS2U.jpg", w: 255, h: 255 }, fit: "cover" },
+  { name: "Law Club", href: "/clubs/law", img: { file: "dTBKyJKRDgYulvr06n34II7Quyc.png", w: 225, h: 225 }, fit: "cover" },
+  { name: "Medicine & Nursing Club", href: "/clubs/medicine-and-nursing", img: { file: "Vph6xUEECAGsP0LgX1RY4TmTyAI.jpg", w: 189, h: 180 }, fit: "contain" },
+  { name: "Students' Science Club", href: "/clubs/science", img: { file: "ouNM63VjhixrbHHxtG25PqfNzN0.png", w: 1920, h: 1080 }, fit: "cover" },
+  { name: "College of Design and Engineering Club", href: "/clubs/design-and-engineering", img: { file: "9hzfQHaZquTMgLSIvP1RWph1mZE.png", w: 300, h: 300 }, fit: "cover" },
+  { name: "Students' Political Association", href: "/clubs/political-association", img: { file: "gJgpSuGPHdzPOUVQnqGDfrT2lUY.png", w: 225, h: 225 }, fit: "cover" },
+  { name: "Cultural Activities Club", href: "/clubs/cultural-activities", img: { file: "WraMY1EiR8N8voCyQqnOVxEmWg.jpg", w: 189, h: 169 }, fit: "contain" },
+  { name: "YST Conservatory Club", href: "/clubs/conservatory", img: { file: "D3w9kNXzhY70LObl03RPpjFg.jpg", w: 200, h: 200 }, fit: "cover" },
+  { name: "Students' Community Service Club", href: "/clubs/community-service", img: { file: "yoPaAoYROVjEmBsH5mxeJrxvpz0.png", w: 1200, h: 1000 }, fit: "contain" },
+  { name: "NUS College Club", href: "/clubs/nus-college", img: { file: "WFivccMIy646IEY4oZ97NZPtJDk.png", w: 150, h: 82 }, fit: "contain" },
 ];
 
 /** NUSSU Associate Bodies. Cards flagged `fixed` have a fixed 224px picture in Framer (the others fill the cell). */
 export const ASSOCIATES: Club[] = [
-  { name: "Eusoff Hall", img: { file: "XB69XceLNMdvyUJ6BsxMer4JHzg.png", w: 480, h: 553 }, fit: "cover", fixed: true },
-  { name: "Kent Ridge Hall", img: { file: "RBigQyjZSUdsBKx5kWqrQG5U.png", w: 225, h: 225 }, fit: "cover", fixed: true },
-  { name: "King Edward VII Hall", img: { file: "MvoUot1xFlorlHEvVlbIXvMOtqE.png", w: 224, h: 224 }, fit: "contain" },
-  { name: "Raffles Hall", img: { file: "dcGP3TjJitzIYMyR5Srpln4uhA.png", w: 225, h: 225 }, fit: "cover" },
-  { name: "Sheares Hall", img: { file: "NSyqi0YXPlvmv7aN75yqKYjcJhk.png", w: 300, h: 262 }, fit: "cover" },
-  { name: "Temasek Hall", img: { file: "E8tsK5OfpXkM525IvUc50wr9ug.png", w: 225, h: 225 }, fit: "cover" },
-  { name: "College of Alice & Peter Tan", img: { file: "2T2waka2NJdgSnAV2HZBqQbuKFY.jpg", w: 900, h: 818 }, fit: "cover" },
-  { name: "Residential College 4", img: { file: "SP8Zkd67bcY9ZQPk5tlxELSzhM.jpg", w: 224, h: 224 }, fit: "cover" },
-  { name: "Tembusu College", img: { file: "pjb21sYh1JXTm5vX1xSuVnOG0.jpg", w: 400, h: 400 }, fit: "contain" },
-  { name: "Ridge View Residential College", img: { file: "U2n9tuRvJAsDM1Z3KLm3m94hLk.jpg", w: 225, h: 222 }, fit: "cover" },
+  { name: "Eusoff Hall", href: "/halls/eusoff", img: { file: "XB69XceLNMdvyUJ6BsxMer4JHzg.png", w: 480, h: 553 }, fit: "cover", fixed: true },
+  { name: "Kent Ridge Hall", href: "/halls/kent-ridge", img: { file: "RBigQyjZSUdsBKx5kWqrQG5U.png", w: 225, h: 225 }, fit: "cover", fixed: true },
+  { name: "King Edward VII Hall", href: "/halls/king-edward-vii", img: { file: "MvoUot1xFlorlHEvVlbIXvMOtqE.png", w: 224, h: 224 }, fit: "contain" },
+  { name: "Raffles Hall", href: "/halls/raffles", img: { file: "dcGP3TjJitzIYMyR5Srpln4uhA.png", w: 225, h: 225 }, fit: "cover" },
+  { name: "Sheares Hall", href: "/halls/sheares", img: { file: "NSyqi0YXPlvmv7aN75yqKYjcJhk.png", w: 300, h: 262 }, fit: "cover" },
+  { name: "Temasek Hall", href: "/halls/temasek", img: { file: "E8tsK5OfpXkM525IvUc50wr9ug.png", w: 225, h: 225 }, fit: "cover" },
+  { name: "College of Alice & Peter Tan", href: "/colleges/capt", img: { file: "2T2waka2NJdgSnAV2HZBqQbuKFY.jpg", w: 900, h: 818 }, fit: "cover" },
+  { name: "Residential College 4", href: "/colleges/rc4", img: { file: "SP8Zkd67bcY9ZQPk5tlxELSzhM.jpg", w: 224, h: 224 }, fit: "cover" },
+  { name: "Tembusu College", href: "/colleges/tembusu", img: { file: "pjb21sYh1JXTm5vX1xSuVnOG0.jpg", w: 400, h: 400 }, fit: "contain" },
+  { name: "Ridge View Residential College", href: "/colleges/rvrc", img: { file: "U2n9tuRvJAsDM1Z3KLm3m94hLk.jpg", w: 225, h: 222 }, fit: "cover" },
 ];
 
 /** President's Message, one string of rich text (br, strong, em, a) per paragraph block. Links open in a new tab. */
