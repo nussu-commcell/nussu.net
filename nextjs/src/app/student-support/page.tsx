@@ -303,7 +303,7 @@ export default function StudentSupportPage() {
         />
         <Channels
           items={[
-            { kind: "form", label: "Feedback form", value: "In the footer of every page", href: FEEDBACK_URL },
+            { kind: "form", label: "Feedback form", value: "Online form", href: FEEDBACK_URL },
             {
               label: "Student Welfare Secretary",
               value: "nussu.studentwelfaresec@u.nus.edu",

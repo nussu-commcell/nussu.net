@@ -202,7 +202,7 @@ export default function GetInvolvedPage() {
             { label: "BizCom", value: "@nussubizcom", href: "https://www.instagram.com/nussubizcom/" },
             { label: "ISR", value: "@nussuisr", href: "https://www.instagram.com/nussuisr/" },
             { label: "The Ridge", value: "@nussutheridge", href: "https://www.instagram.com/nussutheridge/" },
-            { kind: "form", label: "Feedback form", value: "In the footer of every page", href: FEEDBACK_URL },
+            { kind: "form", label: "Feedback form", value: "Online form", href: FEEDBACK_URL },
           ]}
         />
       </Block>

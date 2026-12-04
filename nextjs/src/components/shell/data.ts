@@ -62,7 +62,6 @@ export const FOOTER_SITEMAP: readonly { label: string; href: string; links: read
       { label: "Committees", href: "/committees" },
       { label: "Get involved", href: "/get-involved" },
       { label: "Feedback", href: "/feedback" },
-      { label: "Feedback form", href: FEEDBACK_URL, external: true },
       { label: "Partnerships", href: "/partnerships" },
     ],
   },

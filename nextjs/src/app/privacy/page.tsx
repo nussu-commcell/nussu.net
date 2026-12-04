@@ -145,7 +145,7 @@ export default function PrivacyPage() {
                   <Channels
                     columns={2}
                     items={[
-                      { kind: "form", label: "Feedback form", value: "In the footer of every page", href: FEEDBACK_URL },
+                      { kind: "form", label: "Feedback form", value: "Online form", href: FEEDBACK_URL },
                       { kind: "web", label: "Role mailboxes", value: "On the About page", href: "/about" },
                     ]}
                   />
