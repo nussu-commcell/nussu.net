@@ -5,3 +5,4 @@ export * as Brand from "./brand-icons";
 export { LanyardHero } from "./LanyardHero";
 export { GuideFrame } from "./GuideFrame";
 export * from "./PageBlocks";
+export { PhotoGallery, ExploreTiles, type GalleryPhoto, type ExploreItem } from "./PhotoGallery";

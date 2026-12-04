@@ -1,8 +1,8 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { HandHeart, Music, Store, Tent, DoorOpen } from "lucide-react";
-import { Block, Callout, Channels, GuidePage, PHOTOS, PhotoCards, Schedule, type ScheduleGroup } from "@/components/blocks";
-import { Lanyard } from "@/components/freshman/Lanyard";
+import { Block, Callout, Channels, GuideFrame, LanyardHero, PHOTOS, PhotoCards, Schedule, type ScheduleGroup } from "@/components/blocks";
+import { Breadcrumbs } from "@/components/ds";
 import { FRESHMAN_FAQ } from "@/components/freshman/faq-data";
 import { HUB_GUIDES } from "@/content/guides";
 import { SEO, seoMetadata } from "@/lib/seo";
@@ -41,21 +41,22 @@ const SCHEDULE: ScheduleGroup[] = [
 
 export default function FreshmanPage() {
   return (
-    <GuidePage
+    <GuideFrame
       path={PATH}
       current={PATH}
       crumbs={[{ label: "Home", href: "/" }, ...SEO[PATH].crumbs]}
-      hero={{
-        eyebrow: "NUS FOP 2026",
-        title: "Freshman",
-        lead: "Welcome to NUS! Discover student life, exciting events, and all the resources you need. Join us at the NUS Freshmen Orientation Programme 2026: live, learn and play, and find out how to get the best out of an NUS education.",
-        actions: [
-          { label: "NUS orientation site", href: ORIENTATION },
-          { label: "Telegram channel", href: TELEGRAM, variant: "outline" },
-        ],
-        media: <Lanyard />,
-        photoTag: { label: "Drag the card", tone: "light" },
-      }}
+      hero={
+        <LanyardHero
+          eyebrow="NUS FOP 2026"
+          title="Freshman"
+          lead="Welcome to NUS! Discover student life, exciting events, and all the resources you need. Join us at the NUS Freshmen Orientation Programme 2026: live, learn and play, and find out how to get the best out of an NUS education."
+          actions={[
+            { label: "NUS orientation site", href: ORIENTATION },
+            { label: "Telegram channel", href: TELEGRAM, variant: "outline" },
+          ]}
+          breadcrumbs={<Breadcrumbs items={[{ label: "Home", href: "/" }, ...SEO[PATH].crumbs]} />}
+        />
+      }
       facts={[
         { icon: Tent, label: "Camps", value: "2 June to 7 August" },
         { icon: HandHeart, label: "RAG & Flag", value: "8 August, UTown Green" },
@@ -131,6 +132,6 @@ export default function FreshmanPage() {
           camps. Plan your visit on the <Link href="/open-house">Open House page</Link>.
         </Callout>
       </Block>
-    </GuidePage>
+    </GuideFrame>
   );
 }

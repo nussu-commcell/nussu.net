@@ -29,3 +29,12 @@
   position: absolute;
   inset: 0;
 }
+.freeStill {
+  position: absolute;
+  top: 38%;
+  left: 50%;
+  width: min(300px, 50%);
+  transform: translateX(-50%) rotate(-4deg);
+  border-radius: 14px;
+  transition: opacity 0.35s ease;
+}
