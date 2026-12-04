@@ -25,6 +25,7 @@ export function GuidePage({
   sourcesNote,
   related,
   relatedTitle = "Related pages",
+  relatedCount = 4,
   cta,
   schema = [],
 }: {
@@ -42,6 +43,8 @@ export function GuidePage({
   sourcesNote?: string;
   related?: RelatedItem[];
   relatedTitle?: string;
+  /** Cards in the related block: 4 (one row) on guides, 8 (two rows) on hubs. */
+  relatedCount?: 4 | 8;
   cta?: { title: string; text?: ReactNode; primary: Action; secondary?: Action; image?: Photo };
   schema?: object[];
 }) {
@@ -70,8 +73,8 @@ export function GuidePage({
       )}
       {related && related.length > 0 && (
         <Block id="related" title={relatedTitle}>
-          {/* Always four cards, so the rows are full (4 / 2x2 / 1 per row). */}
-          <RelatedCards items={completeRelated(related, path)} columns={4} />
+          {/* Four or eight cards, so the rows are full (4 / 2x2 / 1 per row). */}
+          <RelatedCards items={completeRelated(related, path, relatedCount)} columns={4} />
         </Block>
       )}
       {cta ? <CtaBanner {...cta} /> : <Block bottom="default" />}

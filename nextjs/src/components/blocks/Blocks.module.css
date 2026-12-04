@@ -1530,3 +1530,523 @@ a.feature:focus-visible,
     padding: 18px;
   }
 }
+
+/* ---------- Hero stage (media instead of a photo) ---------- */
+.heroStage {
+  background-color: var(--surface);
+}
+
+/* ---------- Schedule (designed timeline) ----------
+ * Three columns on desktop: the date (right aligned), the rail with its dot, the card. The rail is drawn piece by
+ * piece from each dot to the next one, so it starts at the first phase marker and stops at the last event. */
+.sched {
+  --date-w: 220px;
+  --rail-w: 48px;
+  --dot-y: 37px;
+  --item-gap: 16px;
+  --group-gap: 48px;
+  --phase-h: 32px;
+  --phase-gap: 20px;
+  --line: #d6d6d3;
+  display: flex;
+  flex-direction: column;
+  gap: var(--group-gap);
+  width: 100%;
+}
+
+.schedGroup {
+  display: flex;
+  flex-direction: column;
+  gap: var(--phase-gap);
+}
+
+.schedPhase,
+.schedItem {
+  display: grid;
+  grid-template-columns: var(--date-w) var(--rail-w) minmax(0, 1fr);
+  position: relative;
+}
+
+.schedPhase {
+  align-items: center;
+  height: var(--phase-h);
+}
+
+.schedPhase::before,
+.schedItem::before {
+  background-color: var(--line);
+  content: "";
+  left: calc(var(--date-w) + var(--rail-w) / 2 - 1px);
+  position: absolute;
+  width: 2px;
+}
+
+.schedPhase::before {
+  bottom: calc(-1 * (var(--phase-gap) + var(--dot-y)));
+  top: 50%;
+}
+
+.schedItem::before {
+  bottom: calc(-1 * (var(--item-gap) + var(--dot-y)));
+  top: var(--dot-y);
+}
+
+.schedGroup:not(:last-child) .schedItem:last-child::before {
+  bottom: calc(-1 * (var(--group-gap) + var(--phase-h) / 2));
+}
+
+.schedGroup:last-child .schedItem:last-child::before {
+  display: none;
+}
+
+.schedPhaseRange {
+  color: var(--grey);
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  line-height: 1.4;
+  padding-right: 4px;
+  text-align: right;
+}
+
+.schedPhaseDot {
+  background-color: var(--blue);
+  border-radius: 3px;
+  height: 12px;
+  justify-self: center;
+  position: relative;
+  width: 12px;
+  z-index: 1;
+}
+
+.schedHi .schedPhaseDot {
+  background-color: var(--orange);
+}
+
+.schedPhaseName {
+  display: flex;
+}
+
+.schedList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--item-gap);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.schedItem {
+  align-items: start;
+}
+
+.schedDate {
+  color: var(--ink);
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.35;
+  margin: 0;
+  padding: 25px 4px 0 0;
+  text-align: right;
+}
+
+.schedHi .schedDate {
+  color: var(--orange);
+}
+
+.schedDot {
+  background-color: var(--ground);
+  border: 3px solid var(--blue);
+  border-radius: 50%;
+  box-sizing: border-box;
+  height: 14px;
+  justify-self: center;
+  margin-top: calc(var(--dot-y) - 7px);
+  position: relative;
+  width: 14px;
+  z-index: 1;
+}
+
+.schedHi .schedDot {
+  background-color: var(--orange);
+  border-color: var(--orange);
+}
+
+.schedCard {
+  background-color: var(--surface);
+  border-radius: 16px;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  padding: 24px 28px;
+  text-decoration: none;
+  transition: background-color 0.6s var(--spring);
+}
+
+.schedHi .schedCard {
+  background-color: var(--orange-tint);
+}
+
+.schedTitle {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.35;
+  margin: 0;
+}
+
+.schedMeta {
+  align-items: center;
+  color: var(--soft);
+  display: flex;
+  flex-wrap: wrap;
+  font-size: 15px;
+  font-weight: 500;
+  gap: 8px 12px;
+  line-height: 1.4;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.schedMeta li {
+  align-items: center;
+  display: inline-flex;
+  gap: 6px;
+}
+
+.schedMeta svg {
+  color: var(--orange);
+  flex: none;
+  height: 16px;
+  width: 16px;
+}
+
+.schedHi .schedMeta svg {
+  color: var(--ink);
+}
+
+.schedMeta .schedMetaDate {
+  display: none;
+}
+
+.schedMeta .schedTag {
+  background-color: #e6e6e3;
+  border-radius: 4px;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  padding: 3px 10px;
+}
+
+/* Nothing but the (desktop-hidden) date: hide the row. */
+.schedMeta:not(:has(> li:not(.schedMetaDate))) {
+  display: none;
+}
+
+.schedText {
+  color: var(--text);
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.schedMore {
+  align-items: center;
+  color: var(--blue);
+  display: inline-flex;
+  font-size: 15px;
+  font-weight: 700;
+  gap: 8px;
+}
+
+.schedLink:focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: 3px;
+}
+
+@media (hover: hover) {
+  a.schedLink:hover {
+    background-color: var(--orange);
+  }
+  a.schedLink:hover .schedMeta,
+  a.schedLink:hover .schedMore,
+  a.schedLink:hover .schedMeta svg {
+    color: var(--ink);
+  }
+}
+
+/* ---------- Poster panel ---------- */
+.poster {
+  align-items: center;
+  background-color: var(--surface);
+  border-radius: 20px;
+  display: grid;
+  gap: 56px;
+  grid-template-columns: minmax(0, 520px) minmax(0, 1fr);
+  padding: 40px;
+  width: 100%;
+}
+
+.posterMedia {
+  border-radius: 12px;
+  margin: 0;
+  overflow: hidden;
+}
+
+.posterMedia img {
+  display: block;
+  height: auto;
+  width: 100%;
+}
+
+.posterText {
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+.posterTitle {
+  font-size: 32px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.posterSteps {
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  font-size: 17px;
+  gap: 14px;
+  line-height: 1.55;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.posterSteps li {
+  align-items: start;
+  display: grid;
+  gap: 14px;
+  grid-template-columns: 32px minmax(0, 1fr);
+}
+
+.posterNum {
+  align-items: center;
+  background-color: var(--orange);
+  border-radius: 50%;
+  color: var(--ink);
+  display: flex;
+  font-size: 15px;
+  font-weight: 700;
+  height: 32px;
+  justify-content: center;
+  margin-top: -3px;
+  width: 32px;
+}
+
+@media (min-width: 810px) and (max-width: 1279.98px) {
+  .sched {
+    --date-w: 160px;
+    --rail-w: 40px;
+  }
+  .schedDate {
+    font-size: 17px;
+    padding-top: 27px;
+  }
+  .schedTitle {
+    font-size: 20px;
+  }
+  .poster {
+    gap: 32px;
+    grid-template-columns: minmax(0, 1fr);
+    padding: 32px;
+  }
+  .posterMedia {
+    max-width: 520px;
+  }
+}
+
+@media (max-width: 809.98px) {
+  .sched {
+    --date-w: 0px;
+    --rail-w: 26px;
+    --dot-y: 29px;
+    --item-gap: 12px;
+    --group-gap: 40px;
+    --phase-gap: 16px;
+  }
+  .schedPhase,
+  .schedItem {
+    column-gap: 10px;
+    grid-template-columns: var(--rail-w) minmax(0, 1fr);
+  }
+  .schedPhase::before,
+  .schedItem::before {
+    left: calc(var(--rail-w) / 2 - 1px);
+  }
+  .schedPhase {
+    grid-template-columns: var(--rail-w) auto minmax(0, 1fr);
+  }
+  .schedPhaseDot {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .schedPhaseName {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .schedPhaseRange {
+    font-size: 14px;
+    grid-column: 3;
+    grid-row: 1;
+    padding: 0 0 0 4px;
+    text-align: left;
+  }
+  .schedDate {
+    display: none;
+  }
+  .schedCard {
+    border-radius: 14px;
+    gap: 10px;
+    padding: 18px 20px;
+  }
+  .schedTitle {
+    font-size: 18px;
+  }
+  .schedMeta {
+    font-size: 14px;
+    gap: 8px 12px;
+  }
+  .schedMeta .schedMetaDate {
+    color: var(--ink);
+    display: inline-flex;
+    font-weight: 600;
+  }
+  .schedHi .schedMeta .schedMetaDate {
+    color: var(--orange);
+  }
+  .schedMeta:not(:has(> li:not(.schedMetaDate))) {
+    display: flex;
+  }
+  .poster {
+    gap: 24px;
+    grid-template-columns: minmax(0, 1fr);
+    padding: 20px;
+  }
+  .posterTitle {
+    font-size: 24px;
+  }
+  .posterSteps {
+    font-size: 16px;
+  }
+  .heroStage {
+    aspect-ratio: 1 / 1;
+  }
+}
+
+/* ---------- PostList: date, title, tag, arrow; rule between rows ---------- */
+.posts {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+.posts li + li {
+  border-top: 1px solid #d9d9d6;
+}
+
+.post {
+  align-items: center;
+  color: inherit;
+  column-gap: 32px;
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr) auto 22px;
+  padding: 32px 0;
+  text-decoration: none;
+}
+
+.postDate {
+  color: var(--grey);
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+.postTitle {
+  color: var(--ink);
+  font-size: 26px;
+  font-weight: 400;
+  line-height: 1.3;
+  min-width: 0;
+  transition: color 0.6s var(--spring), transform 0.6s var(--spring);
+}
+
+.postTag {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.postArrow {
+  color: var(--orange);
+  opacity: 0;
+  transition: opacity 0.6s var(--spring), transform 0.6s var(--spring);
+}
+
+@media (hover: hover) {
+  .post:hover .postTitle {
+    color: var(--orange);
+    transform: translateX(12px);
+  }
+  .post:hover .postArrow {
+    opacity: 1;
+  }
+}
+
+.post:focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: 2px;
+}
+
+@media (min-width: 810px) and (max-width: 1279.98px) {
+  .post {
+    column-gap: 24px;
+    grid-template-columns: 160px minmax(0, 1fr) auto 22px;
+  }
+  .postTitle {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 809.98px) {
+  .post {
+    gap: 8px 12px;
+    grid-template-columns: minmax(0, 1fr) auto;
+    padding: 22px 0;
+  }
+  .postDate {
+    font-size: 14px;
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .postTitle {
+    font-size: 19px;
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+  .postTag {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .postArrow {
+    display: none;
+  }
+}

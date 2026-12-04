@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { ComponentType, CSSProperties, ReactNode } from "react";
-import { ArrowRight, ArrowUpRight, Check, ExternalLink, Globe, Mail, MessageSquareText, Phone, Info, TriangleAlert } from "lucide-react";
+import { ArrowRight, ArrowUpRight, CalendarDays, Check, ExternalLink, Globe, Mail, MapPin, MessageSquareText, Phone, Info, TriangleAlert } from "lucide-react";
 import { Appear, Button } from "@/components/ds";
 import { Facebook, Instagram, Linkedin, Telegram, Tiktok, Youtube } from "./brand-icons";
 import { pageInfo } from "@/content/pages";
@@ -155,7 +155,8 @@ function titleSize(title: string) {
 /**
  * Page hero: breadcrumbs, eyebrow, the one h1 (Frutiger Bold), grey lead, chips and buttons on the left; a real
  * photo on the right (16:10 on tablets, 4:3 on phones, after the text). `logo` puts the body's crest in a white
- * tile over the photo. `photoTag` is a chip in the photo's top corner.
+ * tile over the photo. `photoTag` is a chip in the photo's top corner. `media` replaces the photo with any element
+ * (the Freshman lanyard) on a flat grey stage, square on phones too.
  */
 export function PhotoHero({
   eyebrow,
@@ -163,6 +164,7 @@ export function PhotoHero({
   lead,
   actions,
   image,
+  media,
   logo,
   photoTag,
   breadcrumbs,
@@ -172,7 +174,8 @@ export function PhotoHero({
   lead?: ReactNode;
   chips?: ChipItem[];
   actions?: Action[];
-  image: Photo;
+  image?: Photo;
+  media?: ReactNode;
   logo?: { src: string; alt: string };
   photoTag?: ChipItem;
   breadcrumbs?: ReactNode;
@@ -193,8 +196,11 @@ export function PhotoHero({
             {/* Hero chips removed (Edward, 4 Dec 2026); `chips` stays in the props so callers still compile. */}
             <Actions items={actions} className={s.heroActions} />
           </Appear>
-          <Appear effect="info" className={s.heroMedia} as="div">
-            <img src={image.src} alt={image.alt} decoding="async" fetchPriority="high" style={image.position ? { objectPosition: image.position } : undefined} />
+          <Appear effect="info" className={cx(s.heroMedia, media != null && s.heroStage)} as="div">
+            {media ??
+              (image && (
+                <img src={image.src} alt={image.alt} decoding="async" fetchPriority="high" style={image.position ? { objectPosition: image.position } : undefined} />
+              ))}
             {photoTag && (
               <span className={s.heroTag}>
                 <Chip item={typeof photoTag === "string" ? { label: photoTag, tone: "light" } : photoTag} />
@@ -418,6 +424,137 @@ export function Timeline({ items }: { items: TimeItem[] }) {
         </Appear>
       ))}
     </ol>
+  );
+}
+
+/* ------------------------------------------------------------------ Schedule */
+
+export type ScheduleItem = {
+  date: string;
+  title: string;
+  place?: string;
+  /** Who it is for or who runs it, shown as soft chips. */
+  tags?: string[];
+  text?: ReactNode;
+  href?: string;
+  more?: string;
+};
+export type ScheduleGroup = { phase: string; range?: string; highlight?: boolean; items: ScheduleItem[] };
+
+/**
+ * A designed timeline: phases in order, each a chip and its date range, then the events on a vertical rail. Dates
+ * sit left of the rail on desktop and above the card on phones; each card carries the title, place (map pin) and
+ * tags. `highlight` phases get orange dots and an orange tint (the NUSSU events after the camps).
+ */
+export function Schedule({ groups }: { groups: ScheduleGroup[] }) {
+  return (
+    <div className={s.sched}>
+      {groups.map((g) => (
+        <section className={cx(s.schedGroup, g.highlight && s.schedHi)} key={g.phase} aria-label={g.phase}>
+          <Appear className={s.schedPhase}>
+            <span className={s.schedPhaseRange}>{g.range}</span>
+            <span className={s.schedPhaseDot} aria-hidden />
+            <span className={s.schedPhaseName}>
+              <Chip item={{ label: g.phase, tone: g.highlight ? "orange" : "blue" }} />
+            </span>
+          </Appear>
+          <ol className={s.schedList}>
+            {g.items.map((it) => {
+              const card = (
+                <>
+                  <h3 className={s.schedTitle}>{it.title}</h3>
+                  <ul className={s.schedMeta}>
+                      <li className={s.schedMetaDate}>
+                        <CalendarDays aria-hidden />
+                        {it.date}
+                      </li>
+                      {it.place && (
+                        <li>
+                          <MapPin aria-hidden />
+                          {it.place}
+                        </li>
+                      )}
+                      {it.tags?.map((t) => (
+                        <li key={t} className={s.schedTag}>
+                          {t}
+                        </li>
+                      ))}
+                  </ul>
+                  {it.text && <div className={s.schedText}>{it.text}</div>}
+                  {it.href && (
+                    <span className={s.schedMore}>
+                      {it.more ?? "Find out more"}
+                      <ArrowRight size={16} aria-hidden />
+                    </span>
+                  )}
+                </>
+              );
+              return (
+                <Appear as="li" className={s.schedItem} key={it.title}>
+                  <p className={s.schedDate}>{it.date}</p>
+                  <span className={s.schedDot} aria-hidden />
+                  {it.href ? (
+                    <SmartLink href={it.href} className={cx(s.schedCard, s.schedLink)}>
+                      {card}
+                    </SmartLink>
+                  ) : (
+                    <div className={s.schedCard}>{card}</div>
+                  )}
+                </Appear>
+              );
+            })}
+          </ol>
+        </section>
+      ))}
+    </div>
+  );
+}
+
+/* ------------------------------------------------------------------ PosterPanel */
+
+/**
+ * A poster or flyer in a grey panel with its message beside it: chip, title, text and numbered steps (how to
+ * redeem, how to sign up), plus an optional button. Stacks on tablets and phones.
+ */
+export function PosterPanel({
+  image,
+  chip,
+  title,
+  children,
+  steps,
+  action,
+}: {
+  image: Photo;
+  chip?: ChipItem;
+  title: string;
+  children?: ReactNode;
+  steps?: ReactNode[];
+  action?: Action;
+}) {
+  return (
+    <Appear className={s.poster}>
+      <figure className={s.posterMedia}>
+        <img src={image.src} alt={image.alt} loading="lazy" decoding="async" />
+      </figure>
+      <div className={s.posterText}>
+        {chip && <Chip item={chip} />}
+        <h3 className={s.posterTitle}>{title}</h3>
+        {children && <div className={s.body}>{children}</div>}
+        {steps && steps.length > 0 && (
+          <ol className={s.posterSteps}>
+            {steps.map((st, i) => (
+              <li key={i}>
+                <span className={s.posterNum} aria-hidden>
+                  {i + 1}
+                </span>
+                <span>{st}</span>
+              </li>
+            ))}
+          </ol>
+        )}
+        <Actions items={action ? [action] : undefined} />
+      </div>
+    </Appear>
   );
 }
 
@@ -736,6 +873,37 @@ export function Doc({ items }: { items: { title: string; body: ReactNode }[] }) 
 /** Rich body text in block style (paragraphs, links), for use inside a Block. */
 export function BodyText({ children, className }: { children: ReactNode; className?: string }) {
   return <Appear className={cx(s.body, className)} style={{ maxWidth: 900 }}>{children}</Appear>;
+}
+
+/* ------------------------------------------------------------------ PostList */
+
+export type PostItem = { title: string; date: string; href: string; tag?: string };
+
+/**
+ * A short list of posts: date, title and an orange tag per row, a rule between rows and an arrow that slides in on
+ * hover. Dates stack above the title on phones.
+ */
+export function PostList({ items }: { items: PostItem[] }) {
+  return (
+    <Appear as="div" style={{ width: "100%" }}>
+      <ul className={s.posts}>
+        {items.map((it) => (
+          <li key={it.href}>
+            <SmartLink href={it.href} className={s.post}>
+              <span className={s.postDate}>{it.date}</span>
+              <span className={s.postTitle}>{it.title}</span>
+              {it.tag && (
+                <span className={s.postTag}>
+                  <Chip item={{ label: it.tag, tone: "orange" }} />
+                </span>
+              )}
+              <ArrowRight className={s.postArrow} size={22} aria-hidden />
+            </SmartLink>
+          </li>
+        ))}
+      </ul>
+    </Appear>
+  );
 }
 
 export const blockStyles = s;

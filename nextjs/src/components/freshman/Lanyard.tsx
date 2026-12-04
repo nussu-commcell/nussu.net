@@ -46,7 +46,7 @@ export function Lanyard() {
       <picture className={`${s.still} ${ready ? s.stillHidden : ""}`}>
         <source media="(max-width: 809.98px)" srcSet="/framer/lanyard-card-sm.webp" />
         <source media="(max-width: 1439.98px)" srcSet="/framer/lanyard-card-md.webp" />
-        <img src="/framer/lanyard-card-lg.webp" alt="" width={1680} height={952} style={{ display: "block", width: "100%", height: "100%" }} />
+        <img src="/framer/lanyard-card-lg.webp" alt="" width={1680} height={952} style={{ display: "block", width: "100%", height: "100%", objectFit: "cover" }} />
       </picture>
       {enabled ? (
         <div className={s.live}>
