@@ -18,6 +18,9 @@ export function PostList({ posts }: { posts: BlogPost[] }) {
         <li key={p.slug} className={s.item}>
           <Link href={`/blog/${p.slug}`} className={s.row}>
             <span className={s.date}>{p.date}</span>
+            <span className={s.thumb} aria-hidden>
+              {p.cover && <img src={p.cover.src} width={p.cover.w} height={p.cover.h} alt="" loading="lazy" decoding="async" />}
+            </span>
             <span className={s.main}>
               <span className={s.title}>{p.title}</span>
               {p.topics.length > 0 && <span className={s.topics}>{p.topics.join(", ")}</span>}

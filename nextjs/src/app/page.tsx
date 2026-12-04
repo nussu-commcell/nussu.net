@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Page } from "@/components/shell/Page";
-import { FollowUs, Info, Intro, KeyEvents } from "@/components/home";
+import { AllBlogs, FollowUs, Info, Intro, KeyEvents } from "@/components/home";
 import { JsonLd } from "@/components/ds/JsonLd";
 import { breadcrumbsFor, seoMetadata } from "@/lib/seo";
 
@@ -13,6 +13,7 @@ export default function Home() {
       <Intro />
       <KeyEvents />
       <Info />
+      <AllBlogs />
       <FollowUs />
     </Page>
     <JsonLd data={breadcrumbsFor("/")} />

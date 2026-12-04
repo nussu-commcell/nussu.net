@@ -20,11 +20,14 @@ export function Button({
   children,
   variant = "solid",
   arrow = false,
+  rel,
 }: {
   href: string;
   children: ReactNode;
   variant?: "solid" | "outline" | "light" | "outlineLight" | "dark" | "outlineDark";
   arrow?: boolean;
+  /** Replaces the default rel="noopener" on http links, e.g. "nofollow noopener noreferrer" for third-party sign-ups. */
+  rel?: string;
 }) {
   const cls = `${styles.button} ${styles[variant]}`;
   const body = (
@@ -35,7 +38,7 @@ export function Button({
   );
   if (/^https?:\/\//.test(href)) {
     return (
-      <a className={cls} href={href} target="_blank" rel="noopener">
+      <a className={cls} href={href} target="_blank" rel={rel ?? "noopener"}>
         {body}
       </a>
     );

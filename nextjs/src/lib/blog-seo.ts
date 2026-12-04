@@ -48,7 +48,7 @@ export function postSchema(post: BlogPost) {
     inLanguage: "en-SG",
     url,
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
-    image: abs(post.banner ?? ogFor(post).url),
+    image: abs(post.cover?.src ?? post.banner ?? ogFor(post).url),
     author: orgRef,
     publisher: orgRef,
     isPartOf: { "@type": "Blog", "@id": abs("/blog"), name: "NUSSU weekly updates" },

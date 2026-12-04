@@ -1,135 +1,109 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { SectionName } from "@/components/ds";
-import { type BlogPost, longDate, postByCode } from "@/content/blog";
-import { SECTIONS, itemsFor, type BroadcastItem } from "@/content/broadcast-items";
+import { Button, SectionName } from "@/components/ds";
+import type { BlogPost } from "@/content/blog";
+import { issueSections, type IssueItem } from "@/content/issue-items";
 import s from "./Broadcast.module.css";
 
-const URL_RE = /(https?:\/\/[^\s)]*[^\s).,;!?])/g;
-const DAY = 864e5;
-/** Evaluated once per build: archive sign-ups are judged against the build date. */
-const BUILD_TIME = Date.now();
+const INLINE_RE = /(\*\*[^*]+\*\*|\[[^\]]+\]\([^)\s]+\)|https?:\/\/[^\s)]*[^\s).,;!?])/g;
+const MD_LINK = /^\[([^\]]+)\]\(([^)\s]+)\)$/;
+const REL = "nofollow noopener noreferrer";
 
-/** Plain text with bare web addresses turned into links. */
-function linkify(text: string): ReactNode[] {
-  return text.split(URL_RE).map((part, i) =>
-    i % 2 === 1 ? (
-      <a key={i} href={part} rel="nofollow noopener noreferrer" target="_blank">
-        {part.replace(/^https?:\/\/(www\.)?/, "")}
+/** One paragraph: [label](url) and bare web addresses become links, **x** becomes bold. */
+function inline(text: string): ReactNode[] {
+  return text.split(INLINE_RE).map((part, i) => {
+    if (i % 2 === 0) return part;
+    if (part.startsWith("**")) return <strong key={i}>{part.slice(2, -2)}</strong>;
+    const md = MD_LINK.exec(part);
+    const href = md ? md[2] : part;
+    const label = md ? md[1] : part.replace(/^https?:\/\/(www\.)?/, "");
+    const external = /^https?:\/\//.test(href);
+    return (
+      <a key={i} href={href} {...(external ? { target: "_blank", rel: REL } : {})}>
+        {label}
       </a>
-    ) : (
-      part
-    ),
-  );
+    );
+  });
 }
 
-/** Sign-ups and applications whose deadline has passed (or whose issue is old and gives none) are archive. */
-function isClosed(item: BroadcastItem, issueISO: string, today: number) {
-  if (item.sec !== "recruitment") return false;
-  if (item.deadline) return new Date(item.deadline + "T23:59:59Z").getTime() < today;
-  return new Date(issueISO + "T00:00:00Z").getTime() + 60 * DAY < today;
-}
+const entityLabel = (href: string) => (href.startsWith("/clubs") ? "Club page" : href.startsWith("/halls") ? "Hall page" : "Committee page");
 
-function Item({ item, post, today }: { item: BroadcastItem; post: BlogPost; today: number }) {
-  const closed = isClosed(item, post.iso, today);
-  const meta = [item.org, item.dates, item.venue].filter(Boolean).join(", ");
-  const repeatOf = item.repeat ? postByCode(item.repeat) : undefined;
+function Item({ item, post, first }: { item: IssueItem; post: BlogPost; first: boolean }) {
+  const alt = (n: number) =>
+    `Poster${item.title ? ` for ${item.title}` : item.org ? ` from ${item.org}` : ` in the issue of ${post.date}`}${item.images.length > 1 ? `, image ${n + 1}` : ""}`;
   return (
-    <article id={item.id} className={s.item}>
-      <h3 className={s.itemTitle}>{item.title}</h3>
-      <p className={s.meta}>
-        {meta}
-        {closed && <span className={s.badge}>Closed</span>}
-      </p>
-      {item.deadline && (
-        <p className={s.meta}>
-          Deadline: <strong>{longDate(item.deadline)}</strong>
-        </p>
-      )}
-      {repeatOf ? (
-        <p className={s.repeat}>
-          Repeated from <Link href={`/blog/${repeatOf.slug}#${item.repeatId}`}>{repeatOf.date}</Link>.
-        </p>
-      ) : (
-        <div className={s.text}>
-          {item.body?.map((b, i) =>
-            Array.isArray(b) ? (
-              <ul key={i}>
-                {b.map((li, j) => (
-                  <li key={j}>{linkify(li)}</li>
-                ))}
-              </ul>
-            ) : (
-              <p key={i}>{linkify(b)}</p>
-            ),
-          )}
+    <article className={`${s.item} ${item.images.length ? "" : s.itemText}`}>
+      {item.images.length > 0 && (
+        <div className={s.posters}>
+          {item.images.map((im, n) => (
+            <a key={im.src} className={s.poster} href={im.src} target="_blank" rel="noopener" aria-label={`Open the full poster${item.title ? ` for ${item.title}` : ""}`}>
+              <img
+                src={im.src}
+                width={im.w}
+                height={im.h}
+                alt={alt(n)}
+                loading={first && n === 0 ? "eager" : "lazy"}
+                decoding="async"
+              />
+            </a>
+          ))}
         </div>
       )}
-      {!closed && item.links && item.links.length > 0 && (
-        <ul className={s.links} aria-label="Links from the organiser">
-          {item.links.map((l) => (
-            <li key={l.u}>
-              <a href={l.u} rel="nofollow noopener noreferrer" target="_blank">
-                {l.l}
-              </a>
-            </li>
-          ))}
-        </ul>
-      )}
-      {(item.entity || item.work) && (
-        <p className={s.related}>
-          On this site:{" "}
-          {[...(item.entity ? [item.entity] : []), ...(item.work ?? [])].map((r, i) => (
-            <span key={r.href}>
-              {i > 0 && ", "}
-              <Link href={r.href}>{r.label}</Link>
-            </span>
-          ))}
-        </p>
-      )}
+      <div className={s.copy}>
+        {item.title && <h3 className={s.itemTitle}>{item.title}</h3>}
+        {(item.org || item.entity) && (
+          <p className={s.meta}>
+            {item.org}
+            {item.entity && (
+              <Link href={item.entity.href} className={s.entity}>
+                {entityLabel(item.entity.href)}
+              </Link>
+            )}
+          </p>
+        )}
+        {item.text.length > 0 && (
+          <div className={s.text}>
+            {item.text.map((p, i) => (
+              <p key={i}>{inline(p)}</p>
+            ))}
+          </div>
+        )}
+        {item.ctas.length > 0 && (
+          <div className={s.ctas}>
+            {item.ctas.map((c, i) => (
+              <Button key={c.url + i} href={c.url} variant={i === 0 ? "solid" : "outline"} arrow rel={REL}>
+                {c.label}
+              </Button>
+            ))}
+          </div>
+        )}
+      </div>
     </article>
   );
 }
 
-/** The parsed text of one issue: lead, sections of items, source and takedown line. */
+/** One weekly issue in full: sections, then a card per item with its poster, text and sign-up links. */
 export function BroadcastBody({ post }: { post: BlogPost }) {
-  const items = itemsFor(post.code);
-  const today = BUILD_TIME;
-  const nussu = items.filter((i) => i.kind === "NUSSU body").length;
-  const repeats = items.length - post.newCount;
+  const sections = issueSections(post.code);
   return (
     <div className={s.article}>
-      {post.banner && (
-        <img
-          className={s.banner}
-          src={post.banner}
-          width={800}
-          height={300}
-          alt={`This Week with NUSSU banner for ${post.date}`}
-          decoding="async"
-        />
-      )}
       <p className={s.lead}>
-        This issue of This Week with NUSSU went out on {post.date}
-        {post.label ? `, for ${post.label}` : ""}. It carries {items.length} {items.length === 1 ? "item" : "items"}
-        {nussu > 0 ? `, ${nussu} from NUSSU and its bodies` : ""}
-        {repeats > 0 ? `. ${repeats} ${repeats === 1 ? "repeats" : "repeat"} an earlier issue` : ""}.
+        Events, recruitment and notices from NUSSU, clubs, halls and other NUS groups, as emailed to students on {post.date}
+        {post.label ? ` for ${post.label}` : ""}.{" "}
+        <a href={post.legacyUrl} rel="noopener noreferrer" target="_blank">
+          Read the original email
+        </a>
       </p>
-      <p className={s.source}>
-        Source: <a href={post.legacyUrl} rel="noopener noreferrer" target="_blank">This Week with NUSSU, original issue</a>
-      </p>
-      {SECTIONS.map(({ key, name }) => {
-        const list = items.filter((i) => i.sec === key);
-        if (!list.length) return null;
-        return (
-          <section key={key} className={s.section} aria-label={name}>
-            <SectionName>{name}</SectionName>
-            {list.map((item) => (
-              <Item key={item.id} item={item} post={post} today={today} />
+      {sections.map((sec, si) => (
+        <section key={sec.name || "all"} className={s.section} aria-label={sec.name || undefined}>
+          {sec.name && <SectionName>{sec.name}</SectionName>}
+          <div className={s.items}>
+            {sec.items.map((item, i) => (
+              <Item key={`${item.title}-${i}`} item={item} post={post} first={si === 0 && i === 0} />
             ))}
-          </section>
-        );
-      })}
+          </div>
+        </section>
+      ))}
       <p className={s.note}>
         Each item is written by the group named on it. To correct or remove one, use the <Link href="/feedback">feedback page</Link>. More
         in the <Link href="/events">events guide</Link> and the <Link href="/blog">blog archive</Link>.
