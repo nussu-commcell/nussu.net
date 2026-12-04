@@ -38,7 +38,10 @@ export function Navigation({
   // Live menus: six entries on the main pages, five on blog posts and the 404, a template menu on work pages.
   const kind: MenuKind = menu ?? (pathname.startsWith("/work/") || pathname.startsWith("/blog/") ? "blog" : "full");
   const animated = variant !== "home";
-  const cls = [styles.nav, styles[variant], bp3 && styles.bp3, pathname === "/about" && styles.about, open && styles.open].filter(Boolean).join(" ");
+  // Pages rebuilt from Framer keep Framer's nav offset; every new page uses the home page's offset.
+  const framerPage = ["/", "/about", "/resources", "/freshman", "/campus-life", "/yih-reopening"].includes(pathname) || pathname.startsWith("/work/") || pathname.startsWith("/blog/");
+  const guide = variant === "default" && !framerPage;
+  const cls = [styles.nav, styles[variant], guide && styles.guide, bp3 && styles.bp3, pathname === "/about" && styles.about, open && styles.open].filter(Boolean).join(" ");
 
   return (
     <>

@@ -12,7 +12,12 @@ const INK = "var(--token-2e55662e-d6bf-4329-b432-3c735e37723b, #111)";
  * current page (ink, `aria-current="page"`). The separator is a 10px grey rule, in line with the site's thin
  * lines. Pair with `breadcrumbSchema()` from ./JsonLd for the BreadcrumbList markup.
  */
+// Edward, 4 Dec 2026: no visible breadcrumbs on the site. The component renders nothing; pages keep the
+// BreadcrumbList JSON-LD from breadcrumbSchema() for search engines. Set SHOW to true to bring them back.
+const SHOW = false;
+
 export function Breadcrumbs({ items }: { items: Crumb[] }) {
+  if (!SHOW) return null;
   return (
     <nav className={styles.nav} aria-label="Breadcrumb" data-section="Breadcrumbs">
       <ol className={styles.list}>

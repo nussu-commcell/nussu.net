@@ -162,7 +162,6 @@ export function PhotoHero({
   eyebrow,
   title,
   lead,
-  chips = [],
   actions,
   image,
   logo,
@@ -192,7 +191,7 @@ export function PhotoHero({
               {title}
             </h1>
             {lead && <p className={s.lead}>{lead}</p>}
-            <Chips items={chips} />
+            {/* Hero chips removed (Edward, 4 Dec 2026); `chips` stays in the props so callers still compile. */}
             <Actions items={actions} className={s.heroActions} />
           </Appear>
           <Appear effect="info" className={s.heroMedia} as="div">

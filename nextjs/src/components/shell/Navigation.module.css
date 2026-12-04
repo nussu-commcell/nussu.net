@@ -29,6 +29,12 @@
   padding: 40px 0 0;
 }
 
+/* New (non-Framer) pages: same bar height as the home page, so the logo and burger sit at the
+   home page's position (logo top 35px) instead of the old pages' 48px. */
+.guide {
+  padding: 27px 0 20px;
+}
+
 .home {
   align-content: center;
   align-items: center;
