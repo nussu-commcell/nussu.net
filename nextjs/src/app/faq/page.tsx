@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
-import { Page } from "@/components/shell/Page";
+import { CalendarDays, Landmark, MapPin, Users } from "lucide-react";
 import { ADDRESS } from "@/components/shell/data";
-import { Breadcrumbs, FaqList, JsonLd, PageIntro, RelatedLinks, Section, breadcrumbSchema, faqSchema, type FaqEntry } from "@/components/ds";
-import { ABOUT_CRUMB, HOME_CRUMB, roleLink } from "@/components/pages/about/data";
+import { FaqList, faqSchema, type FaqEntry } from "@/components/ds";
+import { Block, Channels, GuidePage, PHOTOS, Split, Stats } from "@/components/blocks";
+import { ABOUT_CRUMB, HOME_CRUMB, mailbox, roleLink } from "@/components/pages/about/data";
 import { pageMetadata, titleFor } from "@/components/pages/about/meta";
 import { faqEntries, type Qa } from "@/components/pages/about/rich";
 
@@ -66,7 +67,7 @@ const groups: { name: string; items: Qa[] }[] = [
       },
       {
         q: "Who is on the Executive Committee?",
-        a: "The Council elects eight Exco Representatives to the constitutional positions: President, Vice President (Internal), Vice President (External), Vice President (Student Life), General Secretary, Communications Secretary, Financial Secretary and Student Welfare Secretary. Names and mailboxes are on the [About page](/about), which lists the Student Life office as Student Life Secretary. See [Committees](/committees).",
+        a: "The Council elects eight Exco Representatives to the constitutional positions: President, Vice President (Internal), Vice President (External), Student Life Secretary, General Secretary, Communications Secretary, Financial Secretary and Student Welfare Secretary. Names and mailboxes are on the [About page](/about), which lists the Student Life office as Student Life Secretary. See [Committees](/committees).",
       },
       {
         q: "How is the Executive Committee chosen?",
@@ -136,35 +137,122 @@ const groups: { name: string; items: Qa[] }[] = [
 
 const all: FaqEntry[] = groups.flatMap((g) => faqEntries(g.items));
 
+const list = (name: string) => <FaqList items={faqEntries(groups.find((g) => g.name === name)!.items)} capitalize={false} />;
+const gap = { marginTop: 56 } as const;
+
 export default function FaqPage() {
   return (
-    <Page laptop current="/about">
-      <JsonLd data={[breadcrumbSchema(crumbs, PATH), faqSchema(all)]} />
+    <GuidePage
+      path={PATH}
+      current="/about"
+      crumbs={crumbs}
+      schema={[faqSchema(all)]}
+      hero={{
+        eyebrow: "About",
+        title: "NUSSU FAQ",
+        lead: "Short answers about the NUS Students' Union, written for students.",
+        chips: groups.map((g) => g.name),
+        actions: [
+          { label: "Give feedback", href: "/feedback" },
+          { label: "About NUSSU", href: "/about", variant: "outlineLight" },
+        ],
+        image: PHOTOS.fieldFriends,
+      }}
+      facts={[
+        { icon: Users, label: "Students represented", value: "Over 30,000 full-time undergraduates" },
+        { icon: Landmark, label: "Constituent clubs", value: "14" },
+        { icon: CalendarDays, label: "Since", value: "1949" },
+        { icon: MapPin, label: "Based at", value: "Yusof Ishak House" },
+      ]}
+      related={[
+        { label: "About NUSSU", href: "/about", text: "Structure, roles, funds and constituent clubs." },
+        { label: "History", href: "/history", text: "From 1949 to the reopening of Yusof Ishak House." },
+        { label: "Student Support", href: "/student-support", text: "Funds, health and counselling across NUS." },
+        { label: "Freshman guide", href: "/freshman-guide", text: "Orientation and your first weeks." },
+        { label: "Get involved", href: "/get-involved", text: "Ways to join the team." },
+        { label: "Feedback", href: "/feedback", text: "Tell NUSSU what needs to change." },
+      ]}
+      cta={{
+        title: "Ask NUSSU",
+        text: "Tell NUSSU what needs to change.",
+        primary: { label: "Give feedback", href: "/feedback" },
+        secondary: { label: "Get involved", href: "/get-involved" },
+        image: PHOTOS.studentsWalking,
+      }}
+    >
+      <Block id="about" title="About" top="small">
+        {list("About")}
+      </Block>
 
-      <PageIntro
-        variant="article"
-        eyebrow="About"
-        title="NUSSU FAQ"
-        lead="Short answers about the NUS Students' Union, written for students."
-        breadcrumbs={<Breadcrumbs items={crumbs} />}
-      />
+      <Block id="explainers" title="Explainers" tone="tint" intro="Two slides from NUSSU's own Instagram explainers: what NUSSU is and what it does, and the NUSSU Council.">
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 400px))", gap: 32 }}>
+          {[PHOTOS.explainer2, PHOTOS.explainer3].map((p) => (
+            <img key={p.src} src={p.src} alt={p.alt} loading="lazy" decoding="async" style={{ width: "100%", height: "auto", borderRadius: 20, display: "block" }} />
+          ))}
+        </div>
+      </Block>
 
-      {groups.map((g, i) => (
-        <Section key={g.name} name={g.name} top={i === 0 ? "none" : "default"}>
-          <FaqList items={faqEntries(g.items)} />
-        </Section>
-      ))}
+      <Block id="membership" title="Membership">
+        {list("Membership")}
+      </Block>
 
-      <RelatedLinks
-        links={[
-          { label: "About NUSSU", href: "/about", text: "Structure, roles, funds and constituent clubs." },
-          { label: "History", href: "/history", text: "From 1949 to the reopening of Yusof Ishak House." },
-          { label: "Student Support", href: "/student-support", text: "Funds, health and counselling across NUS." },
-          { label: "Freshman guide", href: "/freshman-guide", text: "Orientation and your first weeks." },
-          { label: "Get involved", href: "/get-involved", text: "Ways to join the team." },
-          { label: "Feedback", href: "/feedback", text: "Tell NUSSU what needs to change." },
-        ]}
-      />
-    </Page>
+      <Block id="council" title="Council" tone="tint">
+        <Split
+          reverse
+          image={PHOTOS.council}
+          level={3}
+          points={[
+            "The Council is the Union's top governing authority.",
+            "It is made up of representatives of the Executive Committee and the 14 constituent clubs (10 faculty clubs and 4 non-faculty clubs).",
+            "It works with the associate bodies from the hostels.",
+          ]}
+        />
+        <div style={gap}>
+          <Stats
+            items={[
+              { value: "14", label: "Constituent clubs on the Council" },
+              { value: "10", label: "Faculty clubs" },
+              { value: "4", label: "Non-faculty clubs" },
+              { value: "8", label: "Exco Representatives elected by the Council" },
+            ]}
+          />
+        </div>
+        <div style={gap}>{list("Council")}</div>
+      </Block>
+
+      <Block id="funds" title="Funds">
+        {list("Funds")}
+      </Block>
+
+      <Block id="events" title="Events" tone="tint">
+        {list("Events")}
+        <div style={gap}>
+          <Channels
+            columns={2}
+            items={[
+              { label: "NUSSU", value: "@mynussu", href: "https://www.instagram.com/mynussu/" },
+              { label: "Student life", value: "@nusstudentlife", href: "https://www.instagram.com/nusstudentlife/" },
+              { label: "Welfare", value: "@nussuwelfare", href: "https://www.instagram.com/nussuwelfare/" },
+              { label: "Telegram channel", value: "t.me/nushappenings", href: "https://t.me/nushappenings" },
+            ]}
+          />
+        </div>
+      </Block>
+
+      <Block id="support" title="Support">
+        {list("Support")}
+        <div style={gap}>
+          <Channels
+            items={[
+              { kind: "email", label: "President", value: mailbox("President"), href: `mailto:${mailbox("President")}` },
+              { kind: "email", label: "Vice-President (Internal)", value: mailbox("Vice-President (Internal)"), href: `mailto:${mailbox("Vice-President (Internal)")}` },
+              { kind: "email", label: "Vice-President (External)", value: mailbox("Vice-President (External)"), href: `mailto:${mailbox("Vice-President (External)")}` },
+              { kind: "email", label: "Student Welfare Secretary", value: mailbox("Student Welfare Secretary"), href: `mailto:${mailbox("Student Welfare Secretary")}` },
+              { kind: "email", label: "Student Life Secretary", value: mailbox("Student Life Secretary"), href: `mailto:${mailbox("Student Life Secretary")}` },
+            ]}
+          />
+        </div>
+      </Block>
+    </GuidePage>
   );
 }

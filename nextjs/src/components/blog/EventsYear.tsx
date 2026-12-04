@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { Page } from "@/components/shell/Page";
-import { Breadcrumbs, Button, CardGrid, EntityCard, JsonLd, PageIntro, RelatedLinks, Section, breadcrumbSchema } from "@/components/ds";
+import { CalendarRange, Megaphone, Newspaper, Users } from "lucide-react";
+import { Block, GuidePage, PHOTOS, PhotoCards, photoForPath } from "@/components/blocks";
 import { monthName, postsInYear, shortDate, type BlogPost, posts as allPosts } from "@/content/blog";
 import { itemsFor, type BroadcastItem } from "@/content/broadcast-items";
 import { workBySlug } from "@/content/work";
@@ -114,55 +114,69 @@ export function EventsYear({ year }: { year: number }) {
     },
   };
   const otherYears = EVENT_YEARS.filter((y) => y !== year);
+  const heroPhoto = year === 2026 ? PHOTOS.supernovaStage : year === 2025 ? PHOTOS.concertNight : PHOTOS.stageFlags;
   return (
-    <Page laptop current="/campus-life">
-      <JsonLd data={[breadcrumbSchema(crumbs, path), schema]} />
-      <PageIntro
-        variant="article"
-        eyebrow="Campus Life"
-        title={`NUS Events ${year}`}
-        lead={`${nussu.length} items from NUSSU and ${others.length} events from clubs, halls, student groups and NUS offices, taken from ${issues.length} weekly issues sent between ${shortDate(first.iso)} and ${shortDate(last.iso)}.`}
-        breadcrumbs={<Breadcrumbs items={crumbs} />}
-        actions={
-          <>
-            {otherYears.map((y) => (
-              <Button key={y} href={`/events/${y}`} variant="outline">
-                {`Events ${y}`}
-              </Button>
-            ))}
-          </>
-        }
-      />
-
+    <GuidePage
+      path={path}
+      current="/campus-life"
+      crumbs={crumbs}
+      schema={[schema]}
+      hero={{
+        eyebrow: "Campus Life",
+        title: `NUS Events ${year}`,
+        lead: `${nussu.length} items from NUSSU and ${others.length} events from clubs, halls, student groups and NUS offices, taken from ${issues.length} weekly issues sent between ${shortDate(first.iso)} and ${shortDate(last.iso)}.`,
+        chips: [{ label: String(year), tone: "orange" }, "From the weekly issues"],
+        actions: otherYears.map((y, i) => ({ label: `Events ${y}`, href: `/events/${y}`, variant: i === 0 ? ("solid" as const) : ("outline" as const) })),
+        image: heroPhoto,
+      }}
+      facts={[
+        { icon: Megaphone, label: "From NUSSU", value: `${nussu.length} items` },
+        { icon: Users, label: "Other events", value: `${others.length} from clubs, halls and groups` },
+        { icon: Newspaper, label: "Weekly issues", value: String(issues.length) },
+        { icon: CalendarRange, label: "Sent between", value: `${shortDate(first.iso)} and ${shortDate(last.iso)}` },
+      ]}
+      related={[
+        { label: "Events", href: "/events", text: "RAG & Flag, Union Camp, Supernova and other NUSSU events" },
+        { label: "Blog", href: "/blog", text: `All ${allPosts.length} weekly issues` },
+        ...otherYears.map((y) => ({ label: `NUS Events ${y}`, href: `/events/${y}`, image: y === 2026 ? PHOTOS.supernovaStage : y === 2025 ? PHOTOS.concertNight : PHOTOS.stageFlags })),
+        { label: "Clubs", href: "/clubs", text: "The 14 constituent clubs" },
+      ]}
+      cta={{
+        title: "Every weekly issue",
+        text: `All ${allPosts.length} weekly NUSSU issues are on the blog.`,
+        primary: { label: "Weekly posts", href: "/blog" },
+        secondary: { label: "All events", href: "/events" },
+        image: PHOTOS.glowsticks,
+      }}
+    >
       {workCards.length > 0 && (
-        <Section name="Signature" top="none">
-          <CardGrid columns={workCards.length === 3 ? 3 : 2}>
-            {workCards.map(({ slug, n }) => {
+        <Block id="signature" title="Signature">
+          <PhotoCards
+            columns={workCards.length === 3 ? 3 : workCards.length === 4 ? 4 : 2}
+            items={workCards.map(({ slug, n }) => {
               const w = workBySlug(slug)!;
-              return (
-                <EntityCard
-                  key={slug}
-                  href={`/work/${slug}`}
-                  title={WORK_NAMES[slug] ?? w.title.trim()}
-                  text={`Mentioned in ${n} ${n === 1 ? "issue" : "issues"} in ${year}.`}
-                  tag="NUSSU event"
-                  image={{ src: w.cover.src, alt: w.cover.alt, position: "center" }}
-                />
-              );
+              return {
+                title: WORK_NAMES[slug] ?? w.title.trim(),
+                text: `Mentioned in ${n} ${n === 1 ? "issue" : "issues"} in ${year}.`,
+                image: { ...photoForPath(`/work/${slug}`), alt: w.cover.alt },
+                chips: [{ label: "NUSSU event", tone: "orange" as const }],
+                href: `/work/${slug}`,
+                more: "Read more",
+              };
             })}
-          </CardGrid>
-        </Section>
+          />
+        </Block>
       )}
 
-      <Section name="From NUSSU" top={workCards.length ? "default" : "none"}>
+      <Block id="from-nussu" title="From NUSSU" tone="tint">
         <Months months={byMonth(nussu)} />
-      </Section>
+      </Block>
 
-      <Section name="Other events">
+      <Block id="other-events" title="Other events">
         <Months months={byMonth(others)} />
-      </Section>
+      </Block>
 
-      <Section name="Issues">
+      <Block id="issues" title="Issues" tone="tint">
         <ul className={s.issues}>
           {issues.map((p) => (
             <li key={p.slug}>
@@ -173,17 +187,7 @@ export function EventsYear({ year }: { year: number }) {
             </li>
           ))}
         </ul>
-      </Section>
-
-      <RelatedLinks
-        links={[
-          { label: "Events", href: "/events", text: "RAG & Flag, Union Camp, Supernova and other NUSSU events" },
-          { label: "Blog", href: "/blog", text: `All ${allPosts.length} weekly issues` },
-          ...otherYears.map((y) => ({ label: `NUS Events ${y}`, href: `/events/${y}` })),
-          { label: "Clubs", href: "/clubs", text: "The 14 constituent clubs" },
-        ]}
-        bottom="default"
-      />
-    </Page>
+      </Block>
+    </GuidePage>
   );
 }

@@ -334,7 +334,7 @@ Edward is part of NUSSU and answered in chat. These count as confirmed by NUSSU.
 - Q21 Other units: ISR, commIT, ARCEU, NVE, Special Projects and the Global Relations Unit are NUSSU bodies; list them with the other bodies.
 - Q4 Union Camp 2026: same timing as 2025 (Camp Fortuna, 11 to 13 Jul, 3D2N). Edward will share Telegram details.
 - Q6 FOP FAQ: write the answers from NUS's official orientation information (search NUS sites).
-- Q12 Student Life Fair 2025: 13 to 15 August 2025.
+- Q12 Student Life Fair 2025: 13 to 15 August 2025 (Edward reconfirmed 4 Dec 2026 over the Telegram chats saying 13 to 14).
 - Q2 RAG & Flag totals: search online. If no published figure exists, leave the figure out (no invented numbers).
 - Q5 Welfare packs: search online.
 - Q8 Elections: students do not vote. The Executive Committee is selected internally. Search online for the process.
@@ -573,3 +573,4 @@ Contradictions
 - Sharing Session of 12 Aug 2026: 7pm at the NUSSU Clubroom (Instagram) against 7:30pm at MPR5 (Student Life Cell channel).
 - Cell lists differ across sources (section 11 against the 47th chart). Use the 47th chart.
 - The "Medicine and Nursing 24" Telegram chat is not the NUS club and was not used.
+- Student Life role title (Edward, 4 Dec 2026): "Student Life Secretary" (the Instagram explainer's "Vice President (Student Life)" is not used).

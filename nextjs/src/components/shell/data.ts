@@ -15,53 +15,101 @@ export const NAV_LINKS = [
   { label: "YIH Reopening", href: "/yih-reopening" },
 ] as const;
 
-/** Second line of links under a menu entry (content plan, section 11). Keyed by the parent href. */
-export type NavChild = { label: string; href: string };
+/** A section's pages, shown in the menu overlay (panel on desktop, accordion on tablets and phones). Keyed by the parent href. */
+export type NavChild = { label: string; href: string; text: string };
 export const NAV_CHILDREN: Record<string, readonly NavChild[]> = {
   "/about": [
-    { label: "History", href: "/history" },
-    { label: "FAQ", href: "/faq" },
-    { label: "Committees", href: "/committees" },
-    { label: "Get involved", href: "/get-involved" },
-    { label: "Feedback", href: "/feedback" },
-    { label: "Partnerships", href: "/partnerships" },
+    { label: "History", href: "/history", text: "Where NUSSU comes from" },
+    { label: "FAQ", href: "/faq", text: "Quick answers about the Union" },
+    { label: "Committees", href: "/committees", text: "The teams that run NUSSU" },
+    { label: "Get involved", href: "/get-involved", text: "Committees, camps, clubs and volunteering" },
+    { label: "Feedback", href: "/feedback", text: "Tell NUSSU what to improve" },
+    { label: "Partnerships", href: "/partnerships", text: "Sponsors, giveaways and events" },
   ],
   "/campus-life": [
-    { label: "Clubs", href: "/clubs" },
-    { label: "Events", href: "/events" },
-    { label: "Yusof Ishak House", href: "/yusof-ishak-house" },
-    { label: "Campus guide", href: "/campus-guide" },
-    { label: "Campus tour", href: "/campus-tour" },
+    { label: "Clubs", href: "/clubs", text: "The 14 constituent clubs" },
+    { label: "Events", href: "/events", text: "RAG & Flag, Supernova and more" },
+    { label: "Yusof Ishak House", href: "/yusof-ishak-house", text: "The Union's home on campus" },
+    { label: "Campus guide", href: "/campus-guide", text: "Find your way around NUS" },
+    { label: "Campus tour", href: "/campus-tour", text: "Visit the campus on your own" },
   ],
   "/resources": [
-    { label: "Student support", href: "/student-support" },
-    { label: "Welfare", href: "/welfare" },
-    { label: "Funding", href: "/funding" },
-    { label: "Academic calendar", href: "/academic-calendar" },
-    { label: "Sustainability", href: "/sustainability" },
+    { label: "Student support", href: "/student-support", text: "Where to get help" },
+    { label: "Welfare", href: "/welfare", text: "Free packs, gifts and workshops" },
+    { label: "Funding", href: "/funding", text: "Money and licences for student groups" },
+    { label: "Academic calendar", href: "/academic-calendar", text: "Semesters, Recess Week and exams" },
+    { label: "Sustainability", href: "/sustainability", text: "A guide for student-led events" },
   ],
   "/freshman": [
-    { label: "Freshman guide", href: "/freshman-guide" },
-    { label: "FOP", href: "/fop" },
-    { label: "Open House", href: "/open-house" },
-    { label: "Halls", href: "/halls" },
-    { label: "Houses", href: "/houses" },
-    { label: "Colleges", href: "/colleges" },
+    { label: "Freshman guide", href: "/freshman-guide", text: "Your first weeks at NUS" },
+    { label: "FOP", href: "/fop", text: "Find your orientation camps" },
+    { label: "Open House", href: "/open-house", text: "Visit NUS and meet the Union" },
+    { label: "Halls", href: "/halls", text: "The six NUS halls" },
+    { label: "Houses", href: "/houses", text: "Helix, LightHouse, Pioneer and Valour" },
+    { label: "Colleges", href: "/colleges", text: "The five residential colleges" },
   ],
 };
 
-/** Footer "Guides" column and legal row (content plan, section 11). */
-export const FOOTER_GUIDES = [
-  { label: "Clubs", href: "/clubs" },
-  { label: "Halls", href: "/halls" },
-  { label: "Colleges", href: "/colleges" },
-  { label: "Committees", href: "/committees" },
-  { label: "Events", href: "/events" },
-  { label: "Yusof Ishak House", href: "/yusof-ishak-house" },
-  { label: "Open House", href: "/open-house" },
-  { label: "Student support", href: "/student-support" },
-  { label: "FAQ", href: "/faq" },
-] as const;
+/** Footer sitemap: every page, grouped by section. The group name links to the hub. `external` opens a new tab. */
+export type FooterLink = { label: string; href: string; external?: boolean };
+export const FOOTER_SITEMAP: readonly { label: string; href: string; links: readonly FooterLink[] }[] = [
+  {
+    label: "Home",
+    href: "/",
+    links: [{ label: "Linktree", href: LINKTREE_URL, external: true }],
+  },
+  {
+    label: "About",
+    href: "/about",
+    links: [
+      { label: "History", href: "/history" },
+      { label: "FAQ", href: "/faq" },
+      { label: "Committees", href: "/committees" },
+      { label: "Get involved", href: "/get-involved" },
+      { label: "Feedback", href: "/feedback" },
+      { label: "Feedback form", href: FEEDBACK_URL, external: true },
+      { label: "Partnerships", href: "/partnerships" },
+    ],
+  },
+  {
+    label: "Campus Life",
+    href: "/campus-life",
+    links: [
+      { label: "Clubs", href: "/clubs" },
+      { label: "Events", href: "/events" },
+      { label: "Yusof Ishak House", href: "/yusof-ishak-house" },
+      { label: "Campus guide", href: "/campus-guide" },
+      { label: "Campus tour", href: "/campus-tour" },
+      { label: "YIH Reopening", href: "/yih-reopening" },
+      { label: "Blog", href: "/blog" },
+    ],
+  },
+  {
+    label: "Resources",
+    href: "/resources",
+    links: [
+      { label: "Student support", href: "/student-support" },
+      { label: "Welfare", href: "/welfare" },
+      { label: "Funding", href: "/funding" },
+      { label: "Academic calendar", href: "/academic-calendar" },
+      { label: "Sustainability", href: "/sustainability" },
+    ],
+  },
+  {
+    label: "Freshman",
+    href: "/freshman",
+    links: [
+      { label: "Freshman guide", href: "/freshman-guide" },
+      { label: "FOP", href: "/fop" },
+      { label: "Open House", href: "/open-house" },
+      { label: "Halls", href: "/halls" },
+      { label: "Houses", href: "/houses" },
+      { label: "Colleges", href: "/colleges" },
+    ],
+  },
+];
+
+/** Legal row: small links at the very bottom of the footer, beside the copyright. */
 export const FOOTER_LEGAL = [
   { label: "Privacy", href: "/privacy" },
   { label: "Accessibility", href: "/accessibility" },

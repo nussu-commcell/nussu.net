@@ -284,3 +284,67 @@
     width: 200px;
   }
 }
+
+/*
+ * Desktop panel layout (1280 up, 1440 up on three-breakpoint pages, mouse only):
+ *   big links (540px) | 60px | the active section's pages (fills) | 48px | Feedback Form over the address (200px).
+ * The panel is placed against this holder, so the link column and its entries must not be positioned.
+ */
+.panelMode {
+  overflow: visible;
+}
+
+.panelMode .left {
+  flex: none;
+  max-width: none;
+  overflow: visible;
+  position: static;
+  width: 540px;
+}
+
+.panelMode .left > div {
+  position: static;
+}
+
+.panel {
+  left: 600px;
+  position: absolute;
+  right: 248px;
+  top: 0;
+}
+
+.panelMode .right {
+  flex: none;
+  flex-direction: column;
+  gap: 24px;
+  width: 200px;
+}
+
+.panelMode .address,
+.panelMode .workAddress {
+  align-content: flex-start;
+  align-items: flex-start;
+  flex: none;
+  flex-direction: column;
+  gap: 24px;
+  justify-content: flex-end;
+  width: 100%;
+}
+
+.panelMode .contact {
+  padding-bottom: 0;
+}
+
+.panelMode .workContact {
+  width: 100%;
+}
+
+/* 1280 to 1439 the big links are 56px: "YIH Reopening" plus the 50px slide needs 430px. */
+@media (max-width: 1439px) {
+  .panelMode .left {
+    width: 430px;
+  }
+  .panel {
+    left: 486px;
+  }
+}

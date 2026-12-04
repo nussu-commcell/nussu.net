@@ -84,7 +84,7 @@ export function Navigation({
           </div>
         </div>
       </motion.nav>
-      <MenuOverlay open={open} current={active} bp3={bp3} kind={kind} onClose={close} />
+      <MenuOverlay open={open} current={active} path={pathname} bp3={bp3} kind={kind} onClose={close} />
     </>
   );
 }

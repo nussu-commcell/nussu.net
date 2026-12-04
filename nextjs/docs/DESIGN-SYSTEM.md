@@ -152,7 +152,7 @@ Two kinds of page:
 | Page intro | `height: 100vh`, content centred; title block 1208px (730, 90%); lead max 550px; scroll cue 50px from the bottom (75px phone) |
 | Blog intro | body padding-top 150px, intro padding 50px 0 80px |
 | Navigation | fixed, padding 40px 0 20px, bar 50px tall, max 1208px (730 on tablet, 90% phone). Logo 126x35. Linktree pill hidden on phones until the menu opens. Work and Blog use the compact variant (40px 0 0) |
-| Footer | sticky orange band, 724px tall at desktop (650 laptop and tablet), padding 80px 0 330px, inner 1208px, address and links in `p-10y4s5p`, "GET IN TOUCH" ticker behind. The page body (z-index 3) scrolls over it |
+| Footer | sticky orange band, padding 80px 0 330px, inner 1208px: address and social links (`p-10y4s5p`), a sitemap of every page (5 columns, 3 on tablets, 2 on phones, 40px gutter, 1px ground rule on top of each column, section name as the underline link, pages as 16px links whose underline grows in on hover), then the copyright with Privacy and Accessibility in 13px at the very bottom. "GET IN TOUCH" ticker fills the bottom padding. Height comes from the content; `footer/StickyRoot` pins it with `bottom: min(0px, 100vh - height)` so a footer taller than the window is still seen in full. The page body (z-index 3) scrolls over it |
 
 The Page frame (`shell/Page.tsx`): Navigation (fixed), `<main>` (z-index 3, ground colour), then the sticky Footer (z-index 1).
 Nothing inside may create a stacking context above `main`. Props: `laptop`, `nav` ("default" | "compact" | "home"),
@@ -216,7 +216,9 @@ the project card.
 |---|---|
 | Project card (Home, Campus Life, Work related) | Picture grows from 100% x 100% to 109% x 110% at left -4.46429%, top -5.02137%; shade `rgba(0,0,0,.4)` (Work: `rgba(34,34,34,.5)`) fades in; the 60px arrow tile goes from opacity 0 and -135deg to opacity 1 and 0deg and from `right 94px, top 52%` to `right 25px, top 50%`; the title fades in. On phones the title is always visible and hover only shows the arrow |
 | Navigation Link (footer, "View All Projects") | 1px underline shrinks from full width to 2px and fades to 0 |
-| Menu link | label slides right (padding-left 0 to 50px) and turns orange |
+| Menu link | label slides right (padding-left 0 to 50px) and turns orange; a 30px orange rule draws in the space. The section shown in the panel keeps the slide and the rule |
+| Menu panel row | rows rise 16px one after another (UI spring, 0.035s apart); on hover the title and description slide 16px, the title turns orange and an orange arrow comes in |
+| Menu fold (tablet, phone) | height opens on the UI spring; the chevron turns 180deg and goes orange |
 | Linktree pill | background blue to orange, text to ink |
 | Burger | bars reshape on hover (grey), cross into an X when open |
 | Stat number | colour orange to `#111` and the gap to its label 16px to 0 |
@@ -249,7 +251,7 @@ Code paths are under `src/components/`. "Kit" names the component to use on a ne
 | # | Pattern | Looks like | Code | Screenshot | Kit |
 |---|---|---|---|---|---|
 | 1 | Page frame | Fixed nav, `main`, sticky orange footer | `shell/Page.tsx`, `Navigation.tsx`, `Footer.tsx` | `page-intro-1440.png`, `footer-1440.png` | `<Page laptop>` |
-| 2 | Navigation and menu | Logo, burger, Linktree pill; overlay on #111 with 72px links, address, feedback link | `shell/Navigation.tsx`, `shell/nav/MenuOverlay.tsx` | `menu-overlay-1440.png`, `menu-overlay-390.png` | in `Page` |
+| 2 | Navigation and menu | Logo, burger, Linktree pill; overlay on #111 with 72px links, address, feedback link. Desktop with a mouse: hovering or focusing a section shows its pages (title and grey description, 1px #303030 rules) in a panel column beside the links. Tablets, phones and touch: a chevron folds each section's pages open under it | `shell/Navigation.tsx`, `shell/nav/MenuOverlay.tsx` | `menu-overlay-1440.png`, `menu-overlay-390.png` | in `Page` |
 | 3 | Page intro (hero) | Full height, eyebrow, 117px Frutiger title, grey lead, scroll cue | `campus-life/Intro.tsx`, `about/Intro.tsx`, `resources/ResourcesBody.tsx` | `page-intro-1440.png`, `page-intro-390.png` | `PageIntro` |
 | 4 | Home hero | Rotated photo ticker behind a difference-blend headline | `home/Intro.tsx`, `home/Ticker.tsx` | `home-hero-1440.png`, `home-hero-390.png` | not generalised |
 | 5 | Article intro | Date, 64px title, orange chip | `blog/BlogPostView.tsx` | `blog-intro-1440.png` | `PageIntro variant="article"` |
@@ -275,7 +277,7 @@ Code paths are under `src/components/`. "Kit" names the component to use on a ne
 | 25 | Work page | Title, description, info row, gallery, related, "View All Projects" | `work/WorkDetail.tsx` | `work-content-1440.png`, `work-content-390.png`, `work-related-1440.png` | `Prose`, `InfoList`, `CardGrid` |
 | 26 | Buttons and links | Blue pill (orange on hover), outline pill, underline link | `shell/Navigation.tsx`, `yih/Yih.module.css`, `shell/footer/UnderlineLink.tsx`, `work/NavLink.tsx` | `page-intro-1440.png`, `yih-hero-1440.png` | `Button` |
 | 27 | Social embeds | Three Instagram posts in a white row | `home/FollowUs.tsx` | `follow-us-1440.png`, `follow-us-390.png` | none |
-| 28 | Footer | Orange band, address, icons, text links, copyright, ticker | `shell/Footer.tsx` | `footer-1440.png`, `footer-390.png` | in `Page` |
+| 28 | Footer | Orange band, address, icons, text links, sitemap of every page, copyright and small legal links, ticker | `shell/Footer.tsx` | `footer-1440.png`, `footer-390.png` | in `Page` |
 
 ## 8. Component recipes
 

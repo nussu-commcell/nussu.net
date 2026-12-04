@@ -6,13 +6,14 @@
 .root {
   align-content: flex-end;
   align-items: flex-end;
-  bottom: 0;
+  /* Revealed from below while it fits the window; a taller footer pins by its top so all of it can be seen. */
+  bottom: min(0px, calc(100vh - var(--fh, 0px)));
   display: flex;
   flex: none;
   flex-direction: row;
   flex-wrap: nowrap;
   gap: 10px;
-  height: 926px; /* 724px + 202px for the Guides block */
+  height: auto; /* the content sets it; StickyRoot writes it to --fh */
   justify-content: center;
   overflow: visible;
   padding: 0;
@@ -103,8 +104,7 @@
   width: 100%;
 }
 
-.address,
-.contact {
+.address {
   align-content: flex-start;
   align-items: flex-start;
   display: flex;
@@ -236,7 +236,7 @@
   overflow: hidden;
   padding: 0;
   position: absolute;
-  top: 659px; /* 457px + the Guides block (202px), so the ticker keeps its place under the content */
+  bottom: -183px; /* anchored to the bottom: it fills the 330px bottom padding whatever the content above it */
   transform: translateX(-50%);
   width: 100%;
   z-index: 1;
@@ -308,15 +308,6 @@
   width: 100%;
 }
 
-.phone .contact {
-  align-content: flex-end;
-  align-items: flex-end;
-  flex: none;
-  gap: 2px;
-  order: 1;
-  width: 100%;
-}
-
 .phone .social {
   align-content: flex-start;
   align-items: flex-start;
@@ -331,10 +322,6 @@
   gap: 20px;
 }
 
-.phone .contact .linkHolder {
-  order: 0;
-}
-
 /* Tablet */
 .tablet {
   align-content: center;
@@ -344,7 +331,7 @@
   flex-direction: column;
   flex-wrap: nowrap;
   gap: 0;
-  height: 911px; /* 679px + 232px for the Guides block */
+  height: auto;
   justify-content: flex-start;
   overflow: hidden;
   padding: 40px 0 330px;
@@ -360,7 +347,7 @@
   flex-direction: column;
   flex-wrap: nowrap;
   gap: 10px;
-  height: 641px; /* 409px + 232px for the Guides block */
+  height: auto;
   justify-content: center;
   overflow: visible;
   padding: 0;
@@ -387,8 +374,8 @@
   flex: none;
   flex-direction: column;
   flex-wrap: nowrap;
-  height: 158px;
-  justify-content: space-between;
+  height: min-content;
+  justify-content: flex-end;
   order: 1;
   overflow: visible;
   padding: 0;
@@ -423,23 +410,6 @@
   width: 41px;
 }
 
-.tabletContact {
-  align-content: flex-end;
-  align-items: flex-end;
-  display: flex;
-  flex: none;
-  flex-direction: column;
-  flex-wrap: nowrap;
-  gap: 2px;
-  height: min-content;
-  justify-content: flex-start;
-  order: 1;
-  overflow: visible;
-  padding: 0;
-  position: relative;
-  width: 290px;
-}
-
 .tablet .tickerWrap {
   bottom: -150px;
   left: 0;
@@ -468,17 +438,11 @@
   .bp3 .vTablet {
     display: block;
   }
-  .bp3 {
-    height: 882px; /* 650px + 232px for the Guides block */
-  }
 }
 
 @media (min-width: 810px) and (max-width: 1279px) {
   .vTablet {
     display: block;
-  }
-  .root {
-    height: 882px;
   }
 }
 
@@ -492,65 +456,149 @@
   }
 }
 
-/* Guides column and legal row: a name line (name left, Privacy and Accessibility right), then the hub links in a grid. */
-.guides {
-  align-content: flex-start;
-  align-items: flex-start;
-  display: flex;
-  flex: none;
-  flex-direction: column;
-  flex-wrap: nowrap;
-  gap: 12px;
-  height: min-content;
-  justify-content: flex-start;
-  overflow: visible;
-  padding: 40px 0 0;
+/*
+ * Sitemap: one column per section on the content grid (5 / 3 / 2 columns, 40px gutter like the project grid).
+ * Each column opens with a 1px ground-coloured rule, then the section name as the footer's underline link, then
+ * its pages as small links whose underline grows in on hover (the same 0.6s spring).
+ */
+.sitemap {
+  display: grid;
+  gap: 48px 40px;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  padding: 64px 0 0;
   position: relative;
   width: 100%;
   z-index: 2;
 }
 
-.guidesHead {
-  align-items: center;
+.group {
+  align-items: flex-start;
+  border-top: 1px solid var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa);
   display: flex;
-  flex-direction: row;
-  gap: 24px;
-  justify-content: space-between;
-  width: 100%;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+  padding: 20px 0 0;
 }
 
-.guideGrid {
-  display: grid;
-  gap: 4px 32px;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  width: 100%;
+.groupLinks {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
 }
 
+.siteLink,
+.legalLink {
+  --spring: linear(0, 0.0981, 0.2624, 0.4154, 0.5418, 0.6424, 0.7212, 0.7828, 0.8308, 0.8683, 0.8974, 0.9201, 0.9378, 0.9515, 0.9623, 0.9706, 0.9771, 0.9822, 0.9861, 0.9892, 0.9916, 0.9934, 0.9949, 0.996, 1);
+  align-items: center;
+  color: var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa);
+  display: inline-flex;
+  gap: 4px;
+  text-decoration: none;
+}
+
+.smallText {
+  background: linear-gradient(currentColor, currentColor) left 100% / 0 1px no-repeat;
+  font-family: "Manrope", "Manrope Placeholder", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  line-height: 1.6;
+  transition: background-size 0.6s var(--spring);
+}
+
+.ext {
+  fill: currentColor;
+  flex: none;
+  height: 14px;
+  width: 14px;
+}
+
+@media (hover: hover) {
+  .siteLink:hover .smallText,
+  .legalLink:hover .smallText {
+    background-size: 100% 1px;
+  }
+}
+
+.siteLink:focus-visible,
+.legalLink:focus-visible {
+  outline: 2px solid var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa);
+  outline-offset: 3px;
+}
+
+/* Legal row: Privacy and Accessibility, very small, where "Singapore" used to be. */
 .legal {
   display: flex;
+  flex: none;
   flex-direction: row;
   flex-wrap: wrap;
-  gap: 4px 32px;
+  gap: 4px 24px;
   justify-content: flex-end;
 }
 
-.tablet .guides {
-  padding-top: 25px;
+.legal .smallText {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
 }
 
-.tablet .guideGrid {
+.copy {
+  align-items: center;
+}
+
+.srOnly {
+  border: 0;
+  clip: rect(0 0 0 0);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+/* Tablet: 3 columns (Home, About, Campus Life / Resources, Freshman). */
+.tablet .sitemap {
+  gap: 40px 24px;
   grid-template-columns: repeat(3, minmax(0, 1fr));
+  padding-top: 48px;
 }
 
-.phone .guides {
-  padding-top: 25px;
-}
-
-.phone .guideGrid {
-  gap: 2px 20px;
+/* Phone: 2 columns; the legal links go under the copyright, still the last line. */
+.phone .sitemap {
+  gap: 36px 20px;
   grid-template-columns: repeat(2, minmax(0, 1fr));
+  padding-top: 40px;
+}
+
+.phone .group {
+  gap: 12px;
+  padding-top: 16px;
+}
+
+.phone .groupLinks {
+  gap: 4px;
+}
+
+.phone .smallText {
+  font-size: 15px;
+}
+
+.phone .copy {
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 40px;
 }
 
 .phone .legal {
-  gap: 2px 20px;
+  justify-content: flex-start;
+}
+
+.phone .legal .smallText {
+  font-size: 12px;
 }

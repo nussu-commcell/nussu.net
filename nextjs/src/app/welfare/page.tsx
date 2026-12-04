@@ -1,13 +1,19 @@
 import Link from "next/link";
-import { ResourceGuide } from "@/components/pages/resources/ResourceGuide";
+import { Brain, CalendarDays, Gift, HeartPulse, Package, Shirt, Users, Wallet } from "lucide-react";
 import { resourceMetadata } from "@/components/pages/resources/meta";
+import type { FaqEntry } from "@/components/ds";
 import {
-  CardGrid,
-  EntityCard,
-  Prose,
-  Section,
-  type FaqEntry,
-} from "@/components/ds";
+  Block,
+  Callout,
+  Channels,
+  FeatureGrid,
+  GuidePage,
+  PHOTOS,
+  PhotoCards,
+  Split,
+  Stats,
+  Timeline,
+} from "@/components/blocks";
 
 const PATH = "/welfare";
 
@@ -40,37 +46,37 @@ const faq: FaqEntry[] = [
 
 export default function WelfarePage() {
   return (
-    <ResourceGuide
+    <GuidePage
       path={PATH}
-      label="Student Welfare"
-      lead="NUSSU looks after student wellbeing through free packs, workshops and funds. The Student Welfare Cell runs them, led by the Student Welfare Secretary."
+      current="/resources"
+      crumbs={[{ label: "Home", href: "/" }, { label: "Resources", href: "/resources" }, { label: "Student Welfare" }]}
+      hero={{
+        eyebrow: "Resources",
+        title: "Student Welfare",
+        lead: "NUSSU looks after student wellbeing through free packs, workshops and funds. The Student Welfare Cell runs them, led by the Student Welfare Secretary.",
+        chips: ["Exam packs", "Freshman gift", "Resilience Fund", "Projects"],
+        actions: [
+          { label: "Email the Welfare Cell", href: "mailto:nussu.studentwelfaresec@u.nus.edu" },
+          { label: "Student support", href: "/student-support", variant: "outlineLight" },
+        ],
+        image: PHOTOS.welfarePacks,
+      }}
+      facts={[
+        { icon: Package, label: "Exam Welfare Pack", value: "10 major faculties" },
+        { icon: Shirt, label: "Freshman Welfare Gift", value: "Free T-shirt at UTown" },
+        { icon: Wallet, label: "Resilience Fund", value: "Up to $400 (2026)" },
+        { icon: CalendarDays, label: "Back to School 2026", value: "2 September, UTown Town Plaza" },
+      ]}
       faq={faq}
       sources={[
         { label: "NUSSU About", href: "https://nussu.net/about" },
-        {
-          label: "NUSSU Exam Welfare Pack",
-          href: "https://nussu.net/work/exam-welfare-pack",
-        },
-        {
-          label: "NUSSU Freshman Welfare Gift",
-          href: "https://nussu.net/work/freshman-welfare-gift",
-        },
-        {
-          label: "NUSSU welfare pack at Open House 2026, Instagram",
-          href: "https://www.instagram.com/reel/DVjPRAAyFH3/",
-        },
+        { label: "NUSSU Exam Welfare Pack", href: "https://nussu.net/work/exam-welfare-pack" },
+        { label: "NUSSU Freshman Welfare Gift", href: "https://nussu.net/work/freshman-welfare-gift" },
+        { label: "NUSSU welfare pack at Open House 2026, Instagram", href: "https://www.instagram.com/reel/DVjPRAAyFH3/" },
       ]}
       related={[
-        {
-          label: "Student support",
-          href: "/student-support",
-          text: "Who to ask about money, health, safety and study.",
-        },
-        {
-          label: "Funding",
-          href: "/funding",
-          text: "Council Funding, Space Credits and software licences.",
-        },
+        { label: "Student support", href: "/student-support", text: "Who to ask about money, health, safety and study." },
+        { label: "Funding", href: "/funding", text: "Council Funding, Space Credits and software licences." },
         { label: "Open House", href: "/open-house" },
         { label: "Exam Welfare Pack", href: "/work/exam-welfare-pack" },
         { label: "Freshman Welfare Gift", href: "/work/freshman-welfare-gift" },
@@ -79,132 +85,168 @@ export default function WelfarePage() {
       cta={{
         title: "Contact Welfare",
         text: "nussu.studentwelfaresec@u.nus.edu",
-        primary: {
-          label: "Email the Welfare Cell",
-          href: "mailto:nussu.studentwelfaresec@u.nus.edu",
-        },
+        primary: { label: "Email the Welfare Cell", href: "mailto:nussu.studentwelfaresec@u.nus.edu" },
         secondary: { label: "Student support", href: "/student-support" },
+        image: PHOTOS.freshmanGift2,
       }}
     >
-      <Section name="Exam pack">
-        <Prose>
-          <p>
-            The Exam Welfare Pack is a morale boost for the exam period. NUSSU
-            distributes it to the 10 major faculties, who pass it on to
-            students. The edition described on the event page included food,
-            cosmetics and e-vouchers. Read more on the{" "}
-            <Link href="/work/exam-welfare-pack">Exam Welfare Pack page</Link>.
-          </p>
-        </Prose>
-      </Section>
+      <Block id="exam-pack">
+        <Split
+          image={PHOTOS.welfareQueue}
+          title="Exam pack"
+          chips={[{ label: "10 major faculties", tone: "orange", icon: Package }]}
+          points={[
+            "NUSSU distributes the pack to the 10 major faculties, who pass it on to students.",
+            "The edition described on the event page included food, cosmetics and e-vouchers.",
+          ]}
+          actions={[{ label: "Exam Welfare Pack page", href: "/work/exam-welfare-pack" }]}
+        >
+          <p>The Exam Welfare Pack is a morale boost for the exam period.</p>
+        </Split>
+      </Block>
 
-      <Section name="Recent packs">
-        <Prose>
-          <p>
-            For the November 2026 exams, the pack held cleansers, a microfibre cloth, a notepad, drinks, snacks and sweets. Each faculty posted
-            its own collection dates and venues, and some, such as the Science Club, asked students to show a matriculation card. Earlier in 2026,
-            Welfare Projects ran Exam Perk-Me-Ups at the NUSSU Students&rsquo; Lounge on Level 4 of Yusof Ishak House, with coffee, tea, Milo and
-            snacks, on 21 and 23 April.
-          </p>
-        </Prose>
-      </Section>
+      <Block id="recent-packs" title="Recent packs" tone="tint" intro="What the packs and exam-season treats held in 2026.">
+        <Timeline
+          items={[
+            {
+              label: "21 and 23 April",
+              title: "Exam Perk-Me-Ups",
+              text: "Welfare Projects ran them at the NUSSU Students' Lounge on Level 4 of Yusof Ishak House, with coffee, tea, Milo and snacks.",
+            },
+            {
+              label: "13 August",
+              title: "Student Life Fair 2026",
+              text: "A free NUSSU welfare pack was given out at the Stephen Riady Centre.",
+            },
+            {
+              label: "November 2026 exams",
+              title: "The exam pack",
+              text: "The pack held cleansers, a microfibre cloth, a notepad, drinks, snacks and sweets. Each faculty posted its own collection dates and venues, and some, such as the Science Club, asked students to show a matriculation card.",
+            },
+          ]}
+        />
+      </Block>
 
-      <Section name="Back to School">
-        <Prose>
-          <p>
-            Welfare Projects opens the year with an annual Back to School event at UTown Town Plaza. The 2026 edition was on 2 September, from 11am to
-            4pm, with booths from clubs and NUS offices such as the University Health Centre, NUS Mixed Martial Arts and NUS Bakers &amp; Cooks. The 2025
-            edition on 25 August ran from 2pm to 6pm with free treats and a Freshman Welfare Shirt, and the 2024 edition came with Wellness Workshops.
-            At Student Life Fair 2026, a free NUSSU welfare pack was given out at the Stephen Riady Centre on 13 August.
-          </p>
-          <p>Welfare Projects recruits each August for its internal and external main committee and sub-committee roles. Follow @nussuwelfare for the call.</p>
-        </Prose>
-      </Section>
+      <Block id="back-to-school" title="Back to School" intro="Welfare Projects opens the year with an annual Back to School event at UTown Town Plaza.">
+        <Timeline
+          items={[
+            {
+              label: "2 September 2026",
+              title: "11am to 4pm",
+              text: "Booths from clubs and NUS offices such as the University Health Centre, NUS Mixed Martial Arts and NUS Bakers & Cooks.",
+            },
+            {
+              label: "25 August 2025",
+              title: "2pm to 6pm",
+              text: "Free treats and a Freshman Welfare Shirt.",
+            },
+            { label: "2024", title: "Wellness Workshops", text: "The 2024 edition came with Wellness Workshops." },
+          ]}
+        />
+        <Callout tone="info" title="Join Welfare Projects" icon={Users}>
+          Welfare Projects recruits each August for its internal and external main committee and sub-committee roles. Follow{" "}
+          <a href="https://www.instagram.com/nussuwelfare/" target="_blank" rel="noopener">
+            @nussuwelfare
+          </a>{" "}
+          for the call.
+        </Callout>
+      </Block>
 
-      <Section name="Freshman gift">
-        <Prose>
+      <Block id="freshman-gift" tone="tint">
+        <Split
+          reverse
+          image={PHOTOS.freshmanGift}
+          title="Freshman gift"
+          chips={[{ label: "Free T-shirt", tone: "orange", icon: Gift }]}
+          points={[
+            "Incoming freshmen get a free T-shirt by showing their NUS admin card.",
+            "It is given out at UTown.",
+          ]}
+          actions={[
+            { label: "Freshman Welfare Gift page", href: "/work/freshman-welfare-gift" },
+            { label: "Freshman page", href: "/freshman", variant: "outline" },
+          ]}
+        >
           <p>
-            Incoming freshmen get a free T-shirt by showing their NUS admin
-            card. It is given out at UTown. Read more on the{" "}
-            <Link href="/work/freshman-welfare-gift">
-              Freshman Welfare Gift page
-            </Link>
-            , and see the <a href="/freshman">Freshman page</a> for the
-            orientation programme.
+            See the <Link href="/freshman">Freshman page</Link> for the orientation programme.
           </p>
-        </Prose>
-      </Section>
+        </Split>
+      </Block>
 
-      <Section name="Projects">
-        <Prose>
-          <p>
-            Welfare Projects is a subcommittee of the Welfare Cell. It plans
-            activities for physical, mental and social wellbeing, from treasure
-            hunts to midterm welfare and wellness workshops. Follow
-            @nussuwelfare on Instagram for dates.
-          </p>
-        </Prose>
-      </Section>
+      <Block
+        id="projects"
+        title="Projects"
+        intro="Welfare Projects is a subcommittee of the Welfare Cell. It plans activities for physical, mental and social wellbeing, from treasure hunts to midterm welfare and wellness workshops."
+      >
+        <FeatureGrid
+          items={[
+            { icon: HeartPulse, title: "Physical wellbeing", text: "Welfare Projects plans activities for physical wellbeing." },
+            { icon: Brain, title: "Mental wellbeing", text: "Welfare Projects plans activities for mental wellbeing." },
+            { icon: Users, title: "Social wellbeing", text: "Welfare Projects plans activities for social wellbeing." },
+          ]}
+        />
+        <Channels
+          columns={2}
+          items={[{ label: "Welfare projects", value: "@nussuwelfare", href: "https://www.instagram.com/nussuwelfare/" }]}
+        />
+      </Block>
 
-      <Section name="Resilience Fund">
-        <Prose>
-          <p>
-            The NUSSU Students&rsquo; Resilience Fund reimbursed up to $400 for
-            certifications from online courses taken between 1 January and 31
-            August 2026. Applications opened on 2 February 2026. The Union also
-            works with NUS offices on longer-term policy support. The forms and
-            terms are on the <a href="/resources">Resources page</a>.
-          </p>
-        </Prose>
-      </Section>
+      <Block id="resilience-fund" title="Resilience Fund" tone="tint">
+        <Stats
+          items={[
+            { value: "$400", label: "Most reimbursed for online course certifications" },
+            { value: "2 Feb 2026", label: "Applications opened" },
+            { value: "1 Jan to 31 Aug", label: "Online courses covered in 2026" },
+          ]}
+        />
+        <Callout tone="info" icon={Wallet} title="Forms and terms" action={{ label: "Resources page", href: "/resources", variant: "outline" }}>
+          The NUSSU Students&rsquo; Resilience Fund reimbursed up to $400 for certifications from online courses taken between 1 January and
+          31 August 2026. The Union also works with NUS offices on longer-term policy support. The forms and terms are on the{" "}
+          <Link href="/resources">Resources page</Link>.
+        </Callout>
+      </Block>
 
-      <Section name="Open House">
-        <Prose>
-          <p>
-            At the 2026 Open House Student Village, NUSSU gave visitors a
-            welfare pack. See the <a href="/open-house">Open House guide</a>.
-          </p>
-        </Prose>
-      </Section>
+      <Block id="welfare-events" title="Welfare events">
+        <PhotoCards
+          columns={2}
+          items={[
+            {
+              href: "/work/exam-welfare-pack",
+              title: "Exam Welfare Pack",
+              text: "Snacks, skincare and e-vouchers for exam season.",
+              image: { src: "/framer/EyED9Aho2BHaF2F7397gVxZ2DFY.jpg", alt: "Two NUSSU volunteers holding paper welfare bags" },
+              chips: [{ label: "Welfare", tone: "orange" }],
+              more: "Exam Welfare Pack",
+            },
+            {
+              href: "/work/freshman-welfare-gift",
+              title: "Freshman Welfare Gift",
+              text: "A free T-shirt for every incoming freshman.",
+              image: { src: "/framer/Z9plf2eNI5KtqXFaSjiJAIRSU.jpg", alt: "Students collecting welfare gift bags from a NUSSU table at UTown" },
+              chips: [{ label: "Welfare", tone: "orange" }],
+              more: "Freshman Welfare Gift",
+            },
+          ]}
+        />
+        <Callout tone="info" title="At Open House 2026" action={{ label: "Open House guide", href: "/open-house", variant: "outline" }}>
+          At the 2026 Open House Student Village, NUSSU gave visitors a welfare pack.
+        </Callout>
+      </Block>
 
-      <Section name="Welfare events">
-        <CardGrid columns={2}>
-          <EntityCard
-            href="/work/exam-welfare-pack"
-            title="Exam Welfare Pack"
-            text="Snacks, skincare and e-vouchers for exam season."
-            tag="Welfare"
-            image={{
-              src: "/framer/EyED9Aho2BHaF2F7397gVxZ2DFY.jpg",
-              alt: "Two NUSSU volunteers holding paper welfare bags",
-            }}
-          />
-          <EntityCard
-            href="/work/freshman-welfare-gift"
-            title="Freshman Welfare Gift"
-            text="A free T-shirt for every incoming freshman."
-            tag="Welfare"
-            image={{
-              src: "/framer/Z9plf2eNI5KtqXFaSjiJAIRSU.jpg",
-              alt: "Students collecting welfare gift bags from a NUSSU table at UTown",
-            }}
-          />
-        </CardGrid>
-      </Section>
-
-      <Section name="Help">
-        <Prose>
-          <p>
-            For money, health and safety problems, see{" "}
-            <a href="/student-support">Student Support</a>. To reach the Welfare
-            Cell, email{" "}
-            <a href="mailto:nussu.studentwelfaresec@u.nus.edu">
-              nussu.studentwelfaresec@u.nus.edu
-            </a>
-            .
-          </p>
-        </Prose>
-      </Section>
-    </ResourceGuide>
+      <Block id="help" title="Help" tone="tint">
+        <Channels
+          columns={2}
+          items={[
+            {
+              kind: "email",
+              label: "Student Welfare Secretary",
+              value: "nussu.studentwelfaresec@u.nus.edu",
+              href: "mailto:nussu.studentwelfaresec@u.nus.edu",
+            },
+            { kind: "web", label: "Money, health and safety", value: "Student Support", href: "/student-support" },
+          ]}
+        />
+      </Block>
+    </GuidePage>
   );
 }

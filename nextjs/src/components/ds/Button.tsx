@@ -13,7 +13,7 @@ function ArrowRight() {
 /**
  * Pill button, the Linktree pill of the Navigation as a component.
  * Internal hrefs use next/link; "http", "mailto" and "tel" links are plain anchors (http opens a new tab).
- * `arrow` adds the right arrow icon.
+ * `arrow` adds the right arrow icon. "dark" and "outlineDark" are for the orange CtaBanner (ink pill, blue on hover).
  */
 export function Button({
   href,
@@ -23,7 +23,7 @@ export function Button({
 }: {
   href: string;
   children: ReactNode;
-  variant?: "solid" | "outline" | "light" | "outlineLight";
+  variant?: "solid" | "outline" | "light" | "outlineLight" | "dark" | "outlineDark";
   arrow?: boolean;
 }) {
   const cls = `${styles.button} ${styles[variant]}`;

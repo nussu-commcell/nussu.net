@@ -1,14 +1,14 @@
-import { ResourceGuide } from "@/components/pages/resources/ResourceGuide";
+import Link from "next/link";
+import { CalendarClock, CalendarDays, ClipboardList, FileText, Plane, Tent } from "lucide-react";
 import { resourceMetadata } from "@/components/pages/resources/meta";
-import { Button, Prose, Section, type FaqEntry } from "@/components/ds";
+import type { FaqEntry } from "@/components/ds";
+import { Block, Callout, FeatureGrid, GuidePage, PHOTOS, Split, Steps } from "@/components/blocks";
 
 const PATH = "/academic-calendar";
 /** The NUS Registrar owns the dates. This page links to them and never copies them. */
 const REGISTRAR_CALENDAR = "https://www.nus.edu.sg/registrar/calendar";
-const LOA =
-  "https://www.nus.edu.sg/registrar/administrative-policies-procedures/undergraduate/leave-of-absence";
-const EXAMS =
-  "https://www.nus.edu.sg/registrar/academic-activities/examination";
+const LOA = "https://www.nus.edu.sg/registrar/administrative-policies-procedures/undergraduate/leave-of-absence";
+const EXAMS = "https://www.nus.edu.sg/registrar/academic-activities/examination";
 
 export const metadata = resourceMetadata({
   path: PATH,
@@ -37,12 +37,39 @@ const faq: FaqEntry[] = [
   },
 ];
 
+const ext = { target: "_blank", rel: "noopener" } as const;
+
 export default function AcademicCalendarPage() {
   return (
-    <ResourceGuide
+    <GuidePage
       path={PATH}
-      label="Academic Calendar"
-      lead="How the NUS year is laid out, with a link to the official calendar. The Registrar owns the dates and they change, so this page does not copy them."
+      current="/resources"
+      crumbs={[{ label: "Home", href: "/" }, { label: "Resources", href: "/resources" }, { label: "Academic Calendar" }]}
+      hero={{
+        eyebrow: "Resources",
+        title: "Academic Calendar",
+        lead: "How the NUS year is laid out, with a link to the official calendar. The Registrar owns the dates and they change, so this page does not copy them.",
+        chips: ["Semesters", "Recess Week", "Exams", "Leave"],
+        actions: [
+          { label: "NUS Registrar calendar", href: REGISTRAR_CALENDAR },
+          { label: "Student support", href: "/student-support", variant: "outlineLight" },
+        ],
+        image: PHOTOS.studyLaptops,
+      }}
+      facts={[
+        { icon: CalendarDays, label: "The NUS year", value: "Two semesters and a special term" },
+        { icon: CalendarClock, label: "Leave of absence deadline", value: "Last day of Recess Week" },
+        { icon: ClipboardList, label: "Student feedback", value: "Two weeks before each Semester Examination" },
+        {
+          icon: FileText,
+          label: "Official dates",
+          value: (
+            <a href={REGISTRAR_CALENDAR} {...ext}>
+              NUS Registrar calendar
+            </a>
+          ),
+        },
+      ]}
       faq={faq}
       sources={[
         { label: "NUS Registrar academic calendar", href: REGISTRAR_CALENDAR },
@@ -55,16 +82,8 @@ export default function AcademicCalendarPage() {
         },
       ]}
       related={[
-        {
-          label: "Student support",
-          href: "/student-support",
-          text: "Who to ask about study, money, health and safety.",
-        },
-        {
-          label: "Freshman guide",
-          href: "/freshman-guide",
-          text: "The orientation timeline for new students.",
-        },
+        { label: "Student support", href: "/student-support", text: "Who to ask about study, money, health and safety." },
+        { label: "Freshman guide", href: "/freshman-guide", text: "The orientation timeline for new students." },
         { label: "Freshman", href: "/freshman" },
         { label: "Resources", href: "/resources" },
         { label: "NUSSU FAQ", href: "/faq" },
@@ -74,80 +93,94 @@ export default function AcademicCalendarPage() {
         text: "Study problems have their own routes. Student Support shows who to ask.",
         primary: { label: "Student support", href: "/student-support" },
         secondary: { label: "All resources", href: "/resources" },
+        image: PHOTOS.studentsWalking,
       }}
     >
-      <Section name="Official calendar">
-        <Prose>
+      <Block id="official-calendar">
+        <Split
+          image={PHOTOS.library}
+          title="Official calendar"
+          actions={[{ label: "NUS Registrar calendar", href: REGISTRAR_CALENDAR }]}
+        >
           <p>
-            The NUS Registrar publishes the academic calendar. Always check it
-            for exact dates before you plan a trip, an internship or a leave of
-            absence.
+            The NUS Registrar publishes the academic calendar. Always check it for exact dates before you plan a trip, an internship or
+            a leave of absence.
           </p>
-        </Prose>
-        <div>
-          <Button href={REGISTRAR_CALENDAR} arrow>
-            NUS Registrar calendar
-          </Button>
-        </div>
-      </Section>
+        </Split>
+      </Block>
 
-      <Section name="Semesters">
-        <Prose>
-          <p>
-            For most schools the NUS year has two semesters and a special term.
-            NUSSU&rsquo;s Resources page describes it the same way. The
-            Registrar sets the start and end of each, so use the official
-            calendar for the dates.
-          </p>
-        </Prose>
-      </Section>
+      <Block id="semesters" title="Semesters" tone="tint">
+        <FeatureGrid
+          items={[
+            { icon: CalendarDays, title: "Two semesters", text: "For most schools the NUS year has two semesters." },
+            { icon: Tent, title: "A special term", text: "Alongside the two semesters. NUSSU's Resources page describes the year the same way." },
+            { icon: CalendarClock, title: "Dates change", text: "The Registrar sets the start and end of each, so use the official calendar for the dates." },
+          ]}
+        />
+      </Block>
 
-      <Section name="Recess Week">
-        <Prose>
-          <p>
-            Recess Week matters because the deadline to apply for a leave of
-            absence is the last day of Recess Week. Plan ahead if you think you
-            may need one.
-          </p>
-        </Prose>
-      </Section>
+      <Block id="recess-week" title="Recess Week">
+        <Callout
+          icon={CalendarClock}
+          title="The leave of absence deadline is the last day of Recess Week"
+          action={{ label: "Leave of absence page", href: LOA }}
+        >
+          Plan ahead if you think you may need one.
+        </Callout>
+      </Block>
 
-      <Section name="Exams">
-        <Prose>
-          <p>
-            Students check their own examination timetable on the{" "}
-            <a href={EXAMS} target="_blank" rel="noopener">
-              Registrar&rsquo;s examination page
-            </a>
-            . The NUS student feedback exercise runs two weeks before each
-            Semester Examination.
-          </p>
-        </Prose>
-      </Section>
+      <Block id="exams" tone="tint">
+        <Split
+          reverse
+          image={PHOTOS.studyWriting}
+          title="Exams"
+          points={[
+            "Students check their own examination timetable on the Registrar's examination page.",
+            "The NUS student feedback exercise runs two weeks before each Semester Examination.",
+          ]}
+          actions={[{ label: "Examination page", href: EXAMS }]}
+        />
+      </Block>
 
-      <Section name="Orientation">
-        <Prose>
-          <p>
-            Orientation camps for new students run over the summer before
-            Semester 1. In 2026 they ran from June into August. See the{" "}
-            <a href="/freshman-guide">Freshman guide</a> for what each camp is.
-          </p>
-        </Prose>
-      </Section>
+      <Block id="leave" title="Leave">
+        <Steps
+          items={[
+            { title: "Plan ahead", text: "The deadline is the last day of Recess Week." },
+            {
+              title: "Apply",
+              text: (
+                <>
+                  Use the{" "}
+                  <a href={LOA} {...ext}>
+                    Registrar&rsquo;s leave of absence page
+                  </a>{" "}
+                  before the last day of Recess Week.
+                </>
+              ),
+            },
+            {
+              title: "Other study problems",
+              text: (
+                <>
+                  See <Link href="/student-support">Student Support</Link>.
+                </>
+              ),
+            },
+          ]}
+        />
+      </Block>
 
-      <Section name="Leave">
-        <Prose>
-          <p>
-            Apply for a leave of absence before the last day of Recess Week,
-            through the{" "}
-            <a href={LOA} target="_blank" rel="noopener">
-              Registrar&rsquo;s leave of absence page
-            </a>
-            . For other study problems, see{" "}
-            <a href="/student-support">Student Support</a>.
-          </p>
-        </Prose>
-      </Section>
-    </ResourceGuide>
+      <Block id="orientation" tone="tint">
+        <Callout
+          tone="info"
+          icon={Plane}
+          title="Orientation"
+          action={{ label: "Freshman guide", href: "/freshman-guide", variant: "outline" }}
+        >
+          Orientation camps for new students run over the summer before Semester 1. In 2026 they ran from June into August. See the
+          Freshman guide for what each camp is.
+        </Callout>
+      </Block>
+    </GuidePage>
   );
 }

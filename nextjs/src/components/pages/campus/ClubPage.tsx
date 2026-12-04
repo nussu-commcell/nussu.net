@@ -1,18 +1,9 @@
 import Link from "next/link";
-import { Page } from "@/components/shell/Page";
-import {
-  Breadcrumbs,
-  FaqList,
-  InfoList,
-  JsonLd,
-  PageIntro,
-  Prose,
-  RelatedLinks,
-  Section,
-  breadcrumbSchema,
-  faqSchema,
-  type FaqEntry,
-} from "@/components/ds";
+import { ClipboardList, GraduationCap, Landmark, Users } from "lucide-react";
+import type { FaqEntry } from "@/components/ds";
+import { FEEDBACK_URL } from "@/components/shell/data";
+import { Block, Channels, GuidePage, PHOTOS, PhotoCards, Points, Split, Steps, channelValue, photoForPath } from "@/components/blocks";
+import { clubLogo, clubPhotos } from "@/components/pages/media";
 import { relatedClubs, type Club } from "@/content/clubs";
 import { workBySlug } from "@/content/work";
 import { SITE_URL } from "@/lib/site";
@@ -25,6 +16,14 @@ const workName: Record<string, string> = {
   "union-camp": "Union Camp",
   "exam-welfare-pack": "Exam Welfare Pack",
   "freshman-welfare-gift": "Freshman Welfare Gift",
+};
+const NUSYNC = "https://nusync.nus.edu.sg/club_signup";
+
+/** Source label: host and a short path, for the source pills. */
+const sourceLabel = (u: string) => {
+  const url = new URL(u);
+  const path = url.pathname.replace(/\/$/, "");
+  return url.host.replace(/^www\./, "") + (path && path.length < 30 ? path : "");
 };
 
 export function ClubPage({ club }: { club: Club }) {
@@ -54,90 +53,113 @@ export function ClubPage({ club }: { club: Club }) {
     parentOrganization: { "@type": "Organization", name: "NUS Students' Union (NUSSU)", url: SITE_URL },
     sameAs: club.links.filter((l) => l.url.startsWith("http")).map((l) => l.url),
   };
-  const info = [
-    { label: "Type", value: club.kind === "faculty club" ? "Faculty club" : "Open club" },
-    { label: "For", value: cap(club.serves) },
-    { label: "Part of", value: "NUS Students' Union" },
-  ];
+  const kindLabel = club.kind === "faculty club" ? "Faculty club" : "Open club";
+  const [heroPhoto, secondPhoto] = clubPhotos(club.slug);
+  const site = club.links.find((l) => l.url.startsWith("http"));
+  const sources = club.sources.filter((u) => u.startsWith("http")).map((u) => ({ label: sourceLabel(u), href: u }));
 
   return (
-    <Page laptop current="/campus-life">
-      <JsonLd data={[breadcrumbSchema(crumbs, path), faqSchema(faq), schema]} />
-      <PageIntro variant="article" eyebrow="Constituent club" title={club.name} lead={club.intro} breadcrumbs={<Breadcrumbs items={crumbs} />} />
-
-      <Section name="At a glance" top="none">
-        <InfoList items={info} columns={3} />
-      </Section>
-
+    <GuidePage
+      path={path}
+      current="/campus-life"
+      crumbs={crumbs}
+      schema={[schema]}
+      hero={{
+        eyebrow: "Constituent club",
+        title: club.name,
+        lead: club.intro,
+        chips: [{ label: kindLabel, tone: "orange" }, club.short, "NUSSU Council"],
+        actions: [
+          ...(site ? [{ label: site.label, href: site.url }] : [{ label: "NUSync sign-up", href: NUSYNC }]),
+          { label: "All clubs", href: "/clubs" },
+        ],
+        image: heroPhoto,
+        logo: clubLogo(club.slug, club.name),
+      }}
+      facts={[
+        { icon: Users, label: "Type", value: kindLabel },
+        { icon: GraduationCap, label: "For", value: cap(club.serves) },
+        { icon: Landmark, label: "Part of", value: "NUS Students' Union" },
+        { icon: ClipboardList, label: "Sign up", value: <a href={NUSYNC} target="_blank" rel="noopener">NUSync club sign-up</a> },
+      ]}
+      faq={faq}
+      sources={sources}
+      related={[
+        ...siblings.map((c) => ({ label: c.name, href: `/clubs/${c.slug}`, text: `For ${c.serves}`, image: clubPhotos(c.slug)[0] })),
+        ...events.map((s) => ({ label: workName[s] ?? s, href: `/work/${s}`, text: "NUSSU event" })),
+        { label: "All NUSSU clubs", href: "/clubs", text: "The 14 constituent clubs and how to join a CCA" },
+        { label: "About NUSSU", href: "/about", text: "Who runs the Union this year." },
+      ]}
+      cta={{
+        title: "Find your club",
+        text: "Browse every group on NUSync, or meet clubs in person at the Student Life Fair.",
+        primary: { label: "NUSync club sign-up", href: NUSYNC },
+        secondary: { label: "All clubs", href: "/clubs" },
+        image: PHOTOS.studentLifeFair2,
+      }}
+    >
       {club.facts.length > 0 && (
-        <Section name="What it does">
-          <Prose>
-            <ul>
-              {club.facts.map((f) => (
-                <li key={f.text}>{f.text}</li>
-              ))}
-            </ul>
-          </Prose>
-        </Section>
+        <Block id="what-it-does">
+          <Split image={secondPhoto} title="What it does" chips={[{ label: club.short, tone: "blue" }]} points={club.facts.map((f) => f.text)} />
+        </Block>
       )}
 
-      {club.flagship.length > 0 && (
-        <Section name="Events">
-          <Prose>
-            <ul>
-              {club.flagship.map((f) => (
-                <li key={f.text}>{f.text}</li>
-              ))}
-            </ul>
-          </Prose>
-        </Section>
+      {(club.flagship.length > 0 || events.length > 0) && (
+        <Block id="events" title="Events" tone="tint" intro={club.flagship.length > 0 ? undefined : `NUSSU events the ${club.short} takes part in.`}>
+          {club.flagship.length > 0 && <Points columns={club.flagship.length > 2 ? 2 : 1} items={club.flagship.map((f) => f.text)} />}
+          {events.length > 0 && (
+            <PhotoCards
+              columns={events.length === 1 ? 3 : events.length >= 3 ? 3 : 2}
+              items={events.map((s) => ({
+                title: workName[s] ?? s,
+                image: photoForPath(`/work/${s}`),
+                chips: [{ label: "NUSSU event", tone: "orange" as const }],
+                href: `/work/${s}`,
+                more: "Read more",
+              }))}
+            />
+          )}
+        </Block>
       )}
 
-      <Section name="How to join">
-        <Prose>
-          <p>{club.join}</p>
-          <p>
-            Browse every group on{" "}
-            <a href="https://nusync.nus.edu.sg/club_signup" target="_blank" rel="noopener">
-              NUSync&apos;s club sign-up page
-            </a>
-            , or meet clubs in person at the <Link href="/work/student-life-fair">Student Life Fair</Link>.
-          </p>
-        </Prose>
-      </Section>
+      <Block id="join" title="How to join">
+        <Steps
+          items={[
+            { title: "Membership", text: club.join },
+            {
+              title: "Browse NUSync",
+              text: (
+                <>
+                  Browse every group on{" "}
+                  <a href={NUSYNC} target="_blank" rel="noopener">
+                    NUSync&apos;s club sign-up page
+                  </a>
+                  .
+                </>
+              ),
+            },
+            {
+              title: "Meet them in person",
+              text: (
+                <>
+                  Meet clubs in person at the <Link href="/work/student-life-fair">Student Life Fair</Link>.
+                </>
+              ),
+            },
+          ]}
+        />
+      </Block>
 
       {club.links.length > 0 && (
-        <Section name="Contact">
-          <Prose>
-            <ul>
-              {club.links.map((l) => (
-                <li key={l.url}>
-                  <a href={l.url} target="_blank" rel="noopener">
-                    {l.label}
-                  </a>
-                </li>
-              ))}
-              <li>
-                NUSSU feedback form, in the footer of every page of this site.
-              </li>
-            </ul>
-          </Prose>
-        </Section>
+        <Block id="contact" title="Contact" tone="tint">
+          <Channels
+            items={[
+              ...club.links.map((l) => ({ label: l.label, value: channelValue(l.url), href: l.url })),
+              { kind: "form" as const, label: "NUSSU feedback form", value: "In the footer of every page", href: FEEDBACK_URL },
+            ]}
+          />
+        </Block>
       )}
-
-      <Section name="Questions">
-        <FaqList items={faq} openFirst />
-      </Section>
-
-      <RelatedLinks
-        links={[
-          ...siblings.map((c) => ({ label: c.name, href: `/clubs/${c.slug}`, text: `For ${c.serves}` })),
-          ...events.map((s) => ({ label: workName[s] ?? s, href: `/work/${s}`, text: "NUSSU event" })),
-          { label: "All NUSSU clubs", href: "/clubs", text: "The 14 constituent clubs and how to join a CCA" },
-          { label: "About NUSSU", href: "/about" },
-        ]}
-        bottom="default"
-      />
-    </Page>
+    </GuidePage>
   );
 }

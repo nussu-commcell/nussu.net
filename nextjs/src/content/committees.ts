@@ -127,9 +127,9 @@ export const committees: Committee[] = [
     kind: "NUSSU committee",
     serves: "Freshmen and undergraduates across NUS",
     cell: "Student Life Cell",
-    led: "Vice-President (Student Life)",
+    led: "Student Life Secretary",
     intro:
-      "NUSSU Student Life is the committee behind the biggest events of the NUS year. It sits under the Student Life Cell and is led by the Vice-President (Student Life), listed on the About page as the Student Life Secretary.",
+      "NUSSU Student Life is the committee behind the biggest events of the NUS year. It sits under the Student Life Cell and is led by the Student Life Secretary, listed on the About page as the Student Life Secretary.",
     facts: [
       {
         text: "The President's message says the Student Life Cell recruits for Union Camp and Supernova, some of the largest interfaculty events in NUS.",
@@ -148,14 +148,14 @@ export const committees: Committee[] = [
     activity: [
       { text: "Union Camp 2024 (Camp Elementa) ran from 12 to 15 July 2024 over four days and two nights, with a beach day at Sentosa. Fees were $60 with accommodation and $55 without.", via: `${TG} NUSSU Union Camp '24, 27 May 2024` },
       { text: "Union Camp 2025 (Camp Fortuna) ran from 11 to 13 July 2025, three days and two nights at NUS, at $60 with an overnight stay and $55 without. Sign-ups closed on 12 June 2025, five days early, because of demand.", via: `${TG} NUSSU Union Camp '25, 18 May and 12 Jun 2025` },
-      { text: "Student Life Fair ran on 11 and 12 August 2022, 17 and 18 August 2023, 14 to 16 August 2024, 13 and 14 August 2025 and 12 and 13 August 2026. The 2024 fair had close to 200 CCAs, and NUSSU gave out free welfare packs in 2023, 2024 and 2026.", via: `${TG} NUSSU Student Life Fair channel, 2022 to 2024, and Student Life Cell, 12 Aug 2026` },
+      { text: "Student Life Fair ran on 11 and 12 August 2022, 17 and 18 August 2023, 14 to 16 August 2024, 13 to 15 August 2025 and 12 and 13 August 2026. The 2024 fair had close to 200 CCAs, and NUSSU gave out free welfare packs in 2023, 2024 and 2026.", via: `${TG} NUSSU Student Life Fair channel, 2022 to 2024, and Student Life Cell, 12 Aug 2026` },
       { text: "Supernova ran at UTown Green on 16 August 2024, 15 August 2025 and 14 August 2026, with 15 finalists chosen after live auditions in both 2025 and 2026. In 2026 the Inter-faculty Games opening was part of the evening.", via: `${TG} NUS Supernova, 2024 to 2026` },
       { text: "Special Projects ran Valentine's Day on 11 February 2025, Movie Under the Stars on 4 April 2025 and HallowNUS, NUS's first campus-wide Halloween celebration, on 30 October 2026 at Town Plaza.", via: `${TG} NUSSU Student Life Cell, 24 to 30 Oct 2026` },
       { text: "Student Life Cell 26/27 recruitment is open until 13 December 2026, on a rolling basis, through the link on @nusstudentlife.", via: `${TG} NUSSU Student Life Cell, 23 Nov 2026` },
     ],
     links: [
       { label: "Instagram @nusstudentlife", url: "https://www.instagram.com/nusstudentlife/" },
-      { label: "Vice-President (Student Life)", url: "mailto:studentlifesec@u.nus.edu" },
+      { label: "Student Life Secretary", url: "mailto:studentlifesec@u.nus.edu" },
     ],
     join: "Student Life Cell 26/27 recruitment is open until 13 December 2026, on a rolling basis, with a form and a roles list on @nusstudentlife. Recruitment for Union Camp and Supernova runs each year.",
     keyword: { primary: "nus student life", volume: 40 },

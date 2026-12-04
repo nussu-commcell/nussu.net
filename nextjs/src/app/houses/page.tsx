@@ -1,36 +1,21 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { Page } from "@/components/shell/Page";
-import {
-  Breadcrumbs,
-  Button,
-  CardGrid,
-  CtaBand,
-  EntityCard,
-  FaqList,
-  InfoList,
-  JsonLd,
-  PageIntro,
-  Prose,
-  RelatedLinks,
-  Section,
-  breadcrumbSchema,
-  faqSchema,
-  type FaqEntry,
-} from "@/components/ds";
+import { BedSingle, BookOpen, Building2, Home, UtensilsCrossed } from "lucide-react";
+import type { FaqEntry } from "@/components/ds";
+import { Block, FeatureGrid, GuidePage, PHOTOS, PhotoCards, Split, Stats, Steps } from "@/components/blocks";
 import { pageMeta } from "@/components/pages/freshman/meta";
-import { OSA_OPTIONS, plainIntro } from "@/content/halls";
+import { NUSSU_ABOUT, OSA_OPTIONS, plainIntro } from "@/content/halls";
 import { houses } from "@/content/houses";
 import { SITE_URL } from "@/lib/site";
+
+const PATH = "/houses";
 
 export const metadata: Metadata = pageMeta({
   label: "NUS Houses",
   description: "The four NUS Houses, Helix, LightHouse, Pioneer and Valour: how a House differs from a hall and a college, and how to apply.",
-  path: "/houses",
+  path: PATH,
   eyebrow: "Freshman",
 });
-
-const crumbs = [{ label: "Home", href: "/" }, { label: "Freshman", href: "/freshman" }, { label: "Houses" }];
 
 const faq: FaqEntry[] = [
   { q: "How many Houses does NUS have?", a: "Four: Helix, LightHouse, Pioneer and Valour." },
@@ -40,117 +25,142 @@ const faq: FaqEntry[] = [
 ];
 
 const pages = [
-  { name: "Helix", text: "New, with the tagline 'DNA that binds' and residents who help shape the House." },
-  { name: "LightHouse", text: "A home where connections thrive. Its freshmen camp ran from 31 July to 2 August 2026." },
-  { name: "Pioneer", text: "Pastoral care and a Peer Mentorship Programme for freshmen." },
-  { name: "Valour", text: "Beside the University Sports Centre, with a performance lab and a recovery lounge." },
+  { text: "New, with the tagline 'DNA that binds' and residents who help shape the House.", image: PHOTOS.utown },
+  { text: "A home where connections thrive. Its freshmen camp ran from 31 July to 2 August 2026.", image: PHOTOS.campusSign },
+  { text: "Pastoral care and a Peer Mentorship Programme for freshmen.", image: PHOTOS.campusBuilding },
+  { text: "Beside the University Sports Centre, with a performance lab and a recovery lounge.", image: PHOTOS.sportsCentre },
 ];
 
 export default function HousesPage() {
   return (
-    <Page laptop current="/freshman">
-      <JsonLd
-        data={[
-          breadcrumbSchema(crumbs, "/houses"),
-          faqSchema(faq),
-          {
-            "@context": "https://schema.org",
-            "@type": "ItemList",
-            name: "NUS Houses",
-            itemListElement: houses.map((h, i) => ({ "@type": "ListItem", position: i + 1, name: h.name, url: `${SITE_URL}/houses/${h.slug}` })),
-          },
-        ]}
-      />
-
-      <PageIntro
-        eyebrow="Freshman"
-        title="NUS Houses"
-        lead="NUS has four Houses: Helix, LightHouse, Pioneer and Valour. A House is a smaller home with single rooms and no meal plan."
-        breadcrumbs={<Breadcrumbs items={crumbs} />}
-        actions={
-          <>
-            <Button href="#houses" arrow>
-              See the Houses
-            </Button>
-            <Button href="/halls" variant="outline">
-              NUS halls
-            </Button>
-          </>
-        }
-      />
-
-      <Section name="Overview" width="narrow">
-        <Prose>
+    <GuidePage
+      path={PATH}
+      current="/freshman"
+      crumbs={[{ label: "Home", href: "/" }, { label: "Freshman", href: "/freshman" }, { label: "Houses" }]}
+      hero={{
+        eyebrow: "Freshman",
+        title: "NUS Houses",
+        lead: "NUS has four Houses: Helix, LightHouse, Pioneer and Valour. A House is a smaller home with single rooms and no meal plan.",
+        chips: ["Four Houses", "Single rooms", "No meal plan"],
+        actions: [
+          { label: "See the Houses", href: "#houses" },
+          { label: "NUS halls", href: "/halls", variant: "outline" },
+        ],
+        image: PHOTOS.utownDusk,
+      }}
+      facts={[
+        { icon: Home, label: "NUS Houses", value: String(houses.length) },
+        { icon: UtensilsCrossed, label: "Meal plan", value: "None" },
+        { icon: BedSingle, label: "Rooms", value: "Single" },
+        { icon: BookOpen, label: "Academic programme", value: "Optional" },
+      ]}
+      faq={faq}
+      sources={[
+        { label: "NUS OSA hostel options", href: OSA_OPTIONS },
+        { label: "NUSSU About", href: NUSSU_ABOUT },
+      ]}
+      related={[
+        { label: "Halls", href: "/halls", text: "The six halls of residence" },
+        { label: "Colleges", href: "/colleges", text: "The five residential colleges" },
+        { label: "Freshman guide", href: "/freshman-guide", text: "Camps and events from June to August" },
+        { label: "Open House", href: "/open-house", text: "Meet residents and ask your questions" },
+        { label: "About NUSSU", href: "/about", text: "Who the associate bodies are" },
+        { label: "Student support", href: "/student-support", text: "Who to turn to when you need help" },
+      ]}
+      cta={{
+        title: "Apply through OSA",
+        text: "Hostel applications run through the NUS Office of Student Affairs.",
+        primary: { label: "OSA hostel options", href: OSA_OPTIONS },
+        secondary: { label: "NUS halls", href: "/halls" },
+        image: PHOTOS.utown,
+      }}
+      schema={[
+        {
+          "@context": "https://schema.org",
+          "@type": "ItemList",
+          name: "NUS Houses",
+          itemListElement: houses.map((h, i) => ({ "@type": "ListItem", position: i + 1, name: h.name, url: `${SITE_URL}/houses/${h.slug}` })),
+        },
+      ]}
+    >
+      <Block id="overview">
+        <Split image={PHOTOS.nusSign} title="Overview">
           <p>
             The NUS Office of Student Affairs (OSA) lists four types of on-campus home: halls of residence, Houses, residential colleges and student
             residences. For Houses, OSA lists no meal plan, an optional academic programme, hostel activities, single rooms, common toilets and a mix of air-con
             and non air-con rooms.
           </p>
           <p>NUSSU has confirmed all four Houses as associate bodies, so they sit on the NUSSU Council with the six halls and five colleges.</p>
-        </Prose>
-      </Section>
+        </Split>
+      </Block>
 
-      <Section id="houses" name="Houses">
-        <CardGrid columns={2}>
-          {houses.map((h, i) => (
-            <EntityCard key={h.slug} href={`/houses/${h.slug}`} title={h.name} text={`${plainIntro(h.intro)} ${pages[i].text}`} tag="House" mark={h.short} />
-          ))}
-        </CardGrid>
-      </Section>
+      <Block id="houses" title="Houses" intro="Open a House to see its facts, events and official links.">
+        <PhotoCards
+          columns={2}
+          items={houses.map((h, i) => ({
+            title: h.name,
+            text: `${plainIntro(h.intro)} ${pages[i].text}`,
+            image: pages[i].image,
+            chips: h.short === h.name ? ["House"] : ["House", h.short],
+            href: `/houses/${h.slug}`,
+            more: "House page",
+          }))}
+        />
+      </Block>
 
-      <Section name="At a glance">
-        <InfoList
-          columns={3}
+      <Block id="at-a-glance" title="At a glance" tone="tint">
+        <Stats
           items={[
-            { label: "Meal plan", value: "None" },
-            { label: "Academic programme", value: "Optional" },
-            { label: "Rooms", value: "Single" },
+            { value: "None", label: "Meal plan" },
+            { value: "Optional", label: "Academic programme" },
+            { value: "Single", label: "Rooms" },
           ]}
         />
-      </Section>
+      </Block>
 
-      <Section name="Choosing" width="narrow">
-        <Prose>
+      <Block id="choosing" title="Choosing" intro="Houses suit students who want a single room and no compulsory meal plan.">
+        <FeatureGrid
+          items={[
+            {
+              icon: Building2,
+              title: "Houses",
+              text: "Single rooms, no meal plan and an optional academic programme.",
+            },
+            {
+              icon: Home,
+              title: "Halls",
+              text: "Compulsory meal plan, optional academic programme, single and double rooms.",
+              href: "/halls",
+              more: "Halls guide",
+            },
+            {
+              icon: BookOpen,
+              title: "Colleges",
+              text: "Compulsory academic programme.",
+              href: "/colleges",
+              more: "Colleges guide",
+            },
+          ]}
+        />
+      </Block>
+
+      <Block id="open-house" top="none">
+        <Split reverse image={PHOTOS.openHouse} title="Open House" actions={[{ label: "Open House", href: "/open-house" }]}>
           <p>
-            Houses suit students who want a single room and no compulsory meal plan. Compare them with <Link href="/halls">halls</Link> (compulsory meal plan,
-            optional academic programme, single and double rooms) and <Link href="/colleges">colleges</Link> (compulsory academic programme).
+            Visit during <Link href="/open-house">Open House</Link> and ask residents what a normal week looks like.
           </p>
-        </Prose>
-      </Section>
+        </Split>
+      </Block>
 
-      <Section name="Applying" width="narrow">
-        <Prose>
-          <p>
-            OSA runs hostel applications and publishes the windows, so use its page for current dates. Visit during <Link href="/open-house">Open House</Link> and
-            ask residents what a normal week looks like.
-          </p>
-        </Prose>
-        <Button href={OSA_OPTIONS} arrow>
-          OSA hostel options
-        </Button>
-      </Section>
-
-      <Section name="Questions">
-        <FaqList items={faq} openFirst />
-      </Section>
-
-      <RelatedLinks
-        links={[
-          { label: "Halls", href: "/halls", text: "The six halls of residence" },
-          { label: "Colleges", href: "/colleges", text: "The five residential colleges" },
-          { label: "Freshman guide", href: "/freshman-guide", text: "Camps and events from June to August" },
-          { label: "Open House", href: "/open-house", text: "Meet residents and ask your questions" },
-          { label: "About NUSSU", href: "/about", text: "Who the associate bodies are" },
-        ]}
-      />
-
-      <CtaBand
-        eyebrow="Next step"
-        title="Apply through OSA"
-        text="Hostel applications run through the NUS Office of Student Affairs."
-        primary={{ label: "OSA hostel options", href: OSA_OPTIONS }}
-        secondary={{ label: "NUS halls", href: "/halls" }}
-      />
-    </Page>
+      <Block id="applying" title="Applying" tone="tint" action={{ label: "OSA hostel options", href: OSA_OPTIONS }}>
+        <Steps
+          columns={2}
+          items={[
+            { title: "Check OSA's windows", text: "OSA runs hostel applications and publishes the windows, so use its page for current dates." },
+            { title: "Visit Open House", text: "Ask residents what a normal week looks like." },
+          ]}
+        />
+      </Block>
+    </GuidePage>
   );
 }

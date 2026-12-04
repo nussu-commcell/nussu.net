@@ -57,7 +57,26 @@
   color: var(--light);
 }
 
+.dark {
+  background-color: var(--ink);
+  color: var(--light);
+}
+
+.outlineDark {
+  background-color: transparent;
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
 @media (hover: hover) {
+  .dark:hover {
+    background-color: var(--blue);
+    color: var(--light);
+  }
+  .outlineDark:hover {
+    background-color: var(--ink);
+    color: var(--light);
+  }
   .solid:hover,
   .light:hover {
     background-color: var(--orange);
