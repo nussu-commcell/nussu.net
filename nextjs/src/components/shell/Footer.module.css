@@ -518,3 +518,46 @@
 .phone .legal .smallText {
   font-size: 12px;
 }
+
+/* Smaller left column (Edward, 4 Dec 2026: "less cramped"): address and the two text links at the sitemap's
+   link size, smaller icons and logo, tighter gaps. Doubled class beats the preset's own breakpoint rules. */
+.brand {
+  gap: 22px;
+}
+
+.logo {
+  width: 128px;
+}
+
+.brand :global(.p-10y4s5p.p-10y4s5p) {
+  --framer-font-size: 16px;
+  --framer-line-height: 170%;
+}
+
+.addressText {
+  margin-top: -2px;
+}
+
+.icons {
+  gap: 14px;
+}
+
+.icon {
+  height: 28px;
+  width: 28px;
+}
+
+.links {
+  gap: 4px 20px;
+  margin-top: -4px;
+}
+
+.tablet .logo,
+.phone .logo {
+  width: 120px;
+}
+
+.phone .brand :global(.p-10y4s5p.p-10y4s5p),
+.tablet .brand :global(.p-10y4s5p.p-10y4s5p) {
+  --framer-font-size: 15px;
+}

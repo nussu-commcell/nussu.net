@@ -119,7 +119,8 @@ function Brand() {
       </Link>
       <div className={styles.addressText} data-section="Address">
         <p className="p-10y4s5p" style={light}>
-          {ADDRESS}
+          {/* Clean line breaks: building and level, street, postcode. */}
+          {ADDRESS.replace(/, (31|Singapore)/g, ",\n$1")}
         </p>
       </div>
       <IconLinks />
