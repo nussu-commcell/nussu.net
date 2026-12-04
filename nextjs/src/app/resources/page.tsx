@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Block, GuideFrame, CentredHero, LinkPills, PHOTOS, PhotoCards, PostList, type CardItem } from "@/components/blocks";
+import { Block, GuideFrame, CentredHero, LinkPills, PhotoCards, PostList, type CardItem } from "@/components/blocks";
 import { HUB_GUIDES } from "@/content/guides";
 import { latestPosts } from "@/content/blog";
 import { SEO, seoMetadata } from "@/lib/seo";

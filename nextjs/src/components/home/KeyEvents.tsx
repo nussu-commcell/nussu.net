@@ -12,7 +12,7 @@ const ITEMS: Item[] = [
   { href: "/work/union-camp", title: "Union Camp", image: "MZAMRPXSYtzcG9twaPw6PTvalfw.jpg", alt: "image one" },
   {
     href: "/work/rag-flag",
-    title: "Blueprints of the Union: The People, The Moments, Our Legacy",
+    title: "RAG & Flag",
     image: "pMHz9nWjg6Ntqka5OC3qLvkGvs.jpg",
     alt: "experimental shape one",
   },

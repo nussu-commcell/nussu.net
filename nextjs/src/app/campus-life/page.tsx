@@ -9,13 +9,13 @@ const PATH = "/campus-life";
 
 export const metadata: Metadata = seoMetadata(PATH);
 
-const EVENT_TEXT: Record<string, { alt: string; meta: string; text: string }> = {
-  "/work/supernova": { alt: "Supernova concert stage and crowd", meta: "Concert night", text: "NUSSU's concert night." },
-  "/work/student-life-fair": { alt: "Students visiting club booths at the Student Life Fair", meta: "Fair", text: "Meet 200+ student groups in one place." },
-  "/work/exam-welfare-pack": { alt: "Students collecting Exam Welfare Packs", meta: "Welfare", text: "Free packs before exams." },
-  "/work/freshman-welfare-gift": { alt: "Freshmen holding their NUSSU welfare gift", meta: "Welfare", text: "A free T-shirt for every freshman." },
-  "/work/union-camp": { alt: "Union Camp participants on the beach", meta: "Camp", text: "NUSSU's orientation camp for freshmen." },
-  "/work/rag-flag": { alt: "RAG Day performers in colourful costumes", meta: "Charity", text: "NUS's charity performance and flag day." },
+const EVENT_TEXT: Record<string, { alt: string; text: string }> = {
+  "/work/supernova": { alt: "Supernova concert stage and crowd", text: "NUSSU's concert night." },
+  "/work/student-life-fair": { alt: "Students visiting club booths at the Student Life Fair", text: "Meet 200+ student groups in one place." },
+  "/work/exam-welfare-pack": { alt: "Students collecting Exam Welfare Packs", text: "Free packs before exams." },
+  "/work/freshman-welfare-gift": { alt: "Freshmen holding their NUSSU welfare gift", text: "A free T-shirt for every freshman." },
+  "/work/union-camp": { alt: "Union Camp participants on the beach", text: "NUSSU's orientation camp for freshmen." },
+  "/work/rag-flag": { alt: "RAG Day performers in colourful costumes", text: "NUS's charity performance and flag day." },
 };
 
 export default function CampusLifePage() {
@@ -53,7 +53,6 @@ export default function CampusLifePage() {
             return {
               title: e.title.trim(),
               image: { src: `/framer/${e.img}`, alt: t.alt },
-              meta: t.meta,
               text: t.text,
               href: e.href,
               more: "Read more",

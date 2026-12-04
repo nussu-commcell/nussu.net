@@ -588,7 +588,6 @@ export function PhotoCards({ items, columns = 3 }: { items: CardItem[]; columns?
               {c.chips && <Chips className={s.cardChips} items={c.chips.map((x) => (typeof x === "string" ? { label: x, tone: "light" as const } : x))} />}
             </div>
             <div className={s.cardBody}>
-              {c.meta && <p className={s.cardMeta}>{c.meta}</p>}
               <h3 className={s.cardTitle}>{c.title}</h3>
               {c.text && <div className={s.cardText}>{c.text}</div>}
               {c.href && c.more && (

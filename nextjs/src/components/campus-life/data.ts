@@ -47,7 +47,7 @@ export const KEY_EVENTS: KeyEvent[] = [
     "w": 353,
     "h": 240,
     "alt": "experimental shape one",
-    "title": "Blueprints of the Union: The People, The Moments, Our Legacy"
+    "title": "RAG & Flag"
   }
 ];
 
