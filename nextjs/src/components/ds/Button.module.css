@@ -57,30 +57,31 @@
   color: var(--light);
 }
 
+/* On orange panels (CtaBanner): white pill with orange text, and a white outline. Never ink on orange. */
 .dark {
-  background-color: var(--ink);
-  color: var(--light);
+  background-color: #ffffff;
+  color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
 }
 
 .outlineDark {
   background-color: transparent;
-  border-color: var(--ink);
-  color: var(--ink);
+  border-color: #ffffff;
+  color: #ffffff;
 }
 
 @media (hover: hover) {
   .dark:hover {
     background-color: var(--blue);
-    color: var(--light);
+    color: #ffffff;
   }
   .outlineDark:hover {
-    background-color: var(--ink);
-    color: var(--light);
+    background-color: #ffffff;
+    color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
   }
   .solid:hover,
   .light:hover {
     background-color: var(--orange);
-    color: var(--ink);
+    color: #ffffff;
   }
   .outline:hover,
   .outlineLight:hover {

@@ -13,7 +13,7 @@ const faq: FaqEntry[] = [
   { q: "Who runs Supernova?", a: "NUSSU and the Cultural Activities Club organise it, co-presented by the Office of Student Affairs and University Campus Infrastructure." },
 ];
 
-type Signature = { slug: string; title: string; tag: string; text: string };
+type Signature = { slug: string; title: string; tag?: string; text: string };
 const signature: Signature[] = [
   {
     slug: "rag-flag",
@@ -42,15 +42,15 @@ const signature: Signature[] = [
 ];
 
 const welfare: Signature[] = [
-  { slug: "exam-welfare-pack", title: "Exam Welfare Pack", tag: "Welfare", text: "Handed to the 10 major faculties for onward distribution to students." },
-  { slug: "freshman-welfare-gift", title: "Freshman Welfare Gift", tag: "Welfare", text: "A free T-shirt for incoming freshmen. Show your NUS admin card to claim it." },
+  { slug: "exam-welfare-pack", title: "Exam Welfare Pack", text: "Handed to the 10 major faculties for onward distribution to students." },
+  { slug: "freshman-welfare-gift", title: "Freshman Welfare Gift", text: "A free T-shirt for incoming freshmen. Show your NUS admin card to claim it." },
 ];
 
 const card = (s: Signature): CardItem => ({
   title: s.title,
   text: s.text,
   image: { ...photoForPath(`/work/${s.slug}`), alt: `${s.title} at NUS` },
-  chips: [{ label: s.tag, tone: "orange" }],
+  chips: s.tag ? [{ label: s.tag, tone: "orange" as const }] : undefined,
   href: `/work/${s.slug}`,
   more: "Read more",
 });

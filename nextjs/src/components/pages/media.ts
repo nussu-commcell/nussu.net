@@ -11,11 +11,17 @@ const CLUB_LOGO_BY_NAME = new Map(CLUBS.map((c) => [c.name.trim().toLowerCase(),
 const CLUB_LOGO_ALIAS: Record<string, string> = { "medicine-and-nursing": "Medicine & Nursing Club" };
 
 /** The crest cut out of its white square (public/images/crests), so it sits cleanly on any background. */
-const CREST = (file: string) => `/images/crests/${file.replace(/\.(png|jpe?g)$/i, "")}.webp`;
+const CREST = (file: string) => `/images/logos/${file.replace(/\.(png|jpe?g)$/i, "")}.webp`;
 
 export function clubLogo(slug: string, name: string) {
   const file = CLUB_LOGO_BY_NAME.get((CLUB_LOGO_ALIAS[slug] ?? name).toLowerCase());
   return file ? { src: CREST(file), alt: `${name} logo` } : undefined;
+}
+
+/** A short name as a card chip, only when it adds something the title does not already say. */
+export function shortChip(name: string, short: string | undefined) {
+  if (!short || name.toLowerCase().includes(short.toLowerCase())) return undefined;
+  return [{ label: short, tone: "light" as const }];
 }
 
 /** The club's own photos (0 to 2). */

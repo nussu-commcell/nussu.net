@@ -215,7 +215,6 @@ export default function WelfarePage() {
               title: "Exam Welfare Pack",
               text: "Snacks, skincare and e-vouchers for exam season.",
               image: { src: "/framer/EyED9Aho2BHaF2F7397gVxZ2DFY.jpg", alt: "Two NUSSU volunteers holding paper welfare bags" },
-              chips: [{ label: "Welfare", tone: "orange" }],
               more: "Exam Welfare Pack",
             },
             {
@@ -223,7 +222,6 @@ export default function WelfarePage() {
               title: "Freshman Welfare Gift",
               text: "A free T-shirt for every incoming freshman.",
               image: { src: "/framer/Z9plf2eNI5KtqXFaSjiJAIRSU.jpg", alt: "Students collecting welfare gift bags from a NUSSU table at UTown" },
-              chips: [{ label: "Welfare", tone: "orange" }],
               more: "Freshman Welfare Gift",
             },
           ]}

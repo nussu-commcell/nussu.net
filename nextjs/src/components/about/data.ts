@@ -3,6 +3,11 @@
 export type Img = { file: string; w: number; h: number };
 
 export const IMG = (file: string) => `/framer/${file}`;
+/**
+ * A body's logo with its background removed and scaled to the same visual weight as the others (600x600, transparent),
+ * made by scripts/normalise-logos.py. Use it wherever logos sit side by side.
+ */
+export const LOGO_CLEAN = (file: string) => `/images/logos/${file.replace(/\.(png|jpe?g)$/i, "")}.webp`;
 
 export type Holder = { name: string; role: string; email: string; img: Img; nameSize: number; compact?: boolean };
 

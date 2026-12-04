@@ -140,6 +140,8 @@
 .badge {
   background-color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
   border-radius: 4px;
+  color: #ffffff;
+  --framer-text-color: #ffffff;
   padding: 4px 16px;
 }
 

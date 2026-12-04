@@ -3,6 +3,7 @@ import { Bath, BedDouble, BookOpen, Compass, Flag, Snowflake, Sparkles, Trophy, 
 import type { FaqEntry } from "@/components/ds";
 import { Block, Callout, Channels, CrestMedia, FeatureGrid, GuidePage, PHOTOS, Split, Steps, channelValue, type Fact, type Feature } from "@/components/blocks";
 import { crestPhoto, residenceLogo, residencePhotos } from "@/components/pages/media";
+import { telegramChannel } from "@/content/telegram";
 import { SITE_URL } from "@/lib/site";
 import { OSA_OPTIONS, plainIntro, type Entity } from "@/content/halls";
 import { halls } from "@/content/halls";
@@ -53,6 +54,7 @@ export function ResidencePage({ entity: e }: { entity: Entity }) {
   const unit = isHall ? "hall" : isHouse ? "House" : "college";
   const [heroPhoto, secondPhoto] = residencePhotos(e.slug);
   const logo = residenceLogo(e.name);
+  const tg = telegramChannel(isHall ? "hall" : isHouse ? "house" : "college", e.slug);
   const site = e.links.find((l) => /website|site/i.test(l.label)) ?? e.links[0];
 
   const faq: FaqEntry[] = [
@@ -127,10 +129,12 @@ export function ResidencePage({ entity: e }: { entity: Entity }) {
         title: e.name,
         lead: e.intro,
         chips: [{ label: kindLabel, tone: "orange" }, e.short, "NUSSU Council"],
-        actions: [
-          { label: "OSA hostel options", href: OSA_OPTIONS },
-          ...(site ? [{ label: site.label, href: site.url }] : [{ label: `All ${hubLabel.toLowerCase()}`, href: hubPath }]),
-        ],
+        actions: tg
+          ? [tg, site ? { label: site.label, href: site.url, variant: "outline" as const } : { label: "OSA hostel options", href: OSA_OPTIONS, variant: "outline" as const }]
+          : [
+              { label: "OSA hostel options", href: OSA_OPTIONS },
+              ...(site ? [{ label: site.label, href: site.url }] : [{ label: `All ${hubLabel.toLowerCase()}`, href: hubPath }]),
+            ],
         image: heroPhoto,
         media: !heroPhoto && logo ? <CrestMedia logo={logo} /> : undefined,
         logo: heroPhoto ? logo : undefined,
@@ -156,7 +160,7 @@ export function ResidencePage({ entity: e }: { entity: Entity }) {
       }}
     >
       <Block id="overview">
-        <Split image={secondPhoto} title="Overview" chips={[{ label: e.short, tone: "blue" }]} points={e.facts.map((f) => f.text)}>
+        <Split image={secondPhoto} title="Overview" points={e.facts.map((f) => f.text)}>
           <p>
             {e.name} is one of the {isHall ? "six halls of residence" : isHouse ? "four Houses" : "five residential colleges"} that sit on the NUSSU
             Council. If you are searching for {e.keyword.primary}, this page gathers what NUS and the {unit} publish in one place.

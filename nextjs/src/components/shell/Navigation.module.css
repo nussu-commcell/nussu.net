@@ -216,7 +216,7 @@
     background-color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
   }
   .linktree:hover .linktreeText {
-    color: var(--token-2e55662e-d6bf-4329-b432-3c735e37723b, #111);
+    color: #ffffff; /* white on orange, never ink */
   }
 }
 

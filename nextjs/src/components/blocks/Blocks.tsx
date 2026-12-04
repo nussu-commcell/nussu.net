@@ -94,6 +94,7 @@ export function Block({
   action,
   tone = "plain",
   bottom = "none",
+  top = "default",
   children,
 }: {
   id?: string;
@@ -102,6 +103,8 @@ export function Block({
   action?: Action;
   tone?: "plain" | "tint" | "dark";
   bottom?: "default" | "none";
+  /** "intro": the block sits straight under a page intro (an H1 and a line), so it starts 48px below it, not a full rhythm step. */
+  top?: "default" | "intro";
   children?: ReactNode;
 }) {
   const style = {
@@ -110,7 +113,7 @@ export function Block({
   } as CSSProperties;
   const headId = id && title ? `${id}-title` : undefined;
   return (
-    <section id={id} className={cx(s.vars, s.block, tone === "tint" && s.tint, tone === "dark" && s.dark)} style={style} aria-labelledby={headId} data-section={title ?? "Block"}>
+    <section id={id} className={cx(s.vars, s.block, tone === "tint" && s.tint, tone === "dark" && s.dark, top === "intro" && s.blockAfterIntro)} style={style} aria-labelledby={headId} data-section={title ?? "Block"}>
       <div className={s.wrap}>
         {(title || intro) && <SectionHead id={headId} title={title} intro={intro} action={action} />}
         {children}
@@ -279,20 +282,34 @@ export function FeatureGrid({ items, columns = 3, tone = "orange" }: { items: Fe
       {items.map((f) => {
         const inner = (
           <>
-            {f.icon && (
-              <span className={s.iconTile} aria-hidden>
-                <f.icon size={26} strokeWidth={1.75} />
+            {f.icon && f.chips ? (
+              /* Icon on the left, chips (a deadline, a cell) on the top right of the card. */
+              <span className={s.featureTop}>
+                <span className={s.iconTile} aria-hidden>
+                  <f.icon size={26} strokeWidth={1.75} />
+                </span>
+                <Chips className={s.featureTopChips} items={f.chips} />
               </span>
+            ) : (
+              <>
+                {f.icon && (
+                  <span className={s.iconTile} aria-hidden>
+                    <f.icon size={26} strokeWidth={1.75} />
+                  </span>
+                )}
+                {f.chips && <Chips items={f.chips} />}
+              </>
             )}
-            {f.chips && <Chips items={f.chips} />}
-            <h3 className={s.featureTitle}>{f.title}</h3>
+            {/* A linked card has no "Find out more" line: the arrow beside the title marks it, and the whole card is the link. */}
+            <h3 className={cx(s.featureTitle, f.href && s.featureTitleLink)}>
+              <span>{f.title}</span>
+              {f.href && (
+                <span className={s.featureGo} aria-hidden>
+                  {/^https?:/.test(f.href) ? <ArrowUpRight size={20} /> : <ArrowRight size={20} />}
+                </span>
+              )}
+            </h3>
             {f.text && <div className={s.featureText}>{typeof f.text === "string" ? <p>{f.text}</p> : f.text}</div>}
-            {f.href && (
-              <span className={s.featureMore}>
-                {f.more ?? "Find out more"}
-                {/^https?:/.test(f.href) ? <ArrowUpRight size={16} aria-hidden /> : <ArrowRight size={16} aria-hidden />}
-              </span>
-            )}
           </>
         );
         return (
@@ -576,9 +593,9 @@ export type CardItem = {
 };
 
 /** Cards with a photo (or a logo on white), chips over the photo, meta line, title, text and an optional link. */
-export function PhotoCards({ items, columns = 3 }: { items: CardItem[]; columns?: 2 | 3 | 4 }) {
+export function PhotoCards({ items, columns = 3, centred = false }: { items: CardItem[]; columns?: 2 | 3 | 4; centred?: boolean }) {
   return (
-    <ul className={s.grid} style={{ "--cols": columns, "--cols-t": Math.min(columns, 2), rowGap: 56 } as CSSProperties}>
+    <ul className={cx(s.grid, centred && s.gridCentred)} style={{ "--cols": columns, "--cols-t": Math.min(columns, 2), rowGap: 56 } as CSSProperties}>
       {items.map((c) => {
         const inner = (
           <>
@@ -589,16 +606,17 @@ export function PhotoCards({ items, columns = 3 }: { items: CardItem[]; columns?
                 <img src={c.logo.src} alt={c.logo.alt} loading="lazy" decoding="async" />
               ) : null}
               {c.chips && <Chips className={s.cardChips} items={c.chips.map((x) => (typeof x === "string" ? { label: x, tone: "light" as const } : x))} />}
+              {/* The whole card is the link: an arrow appears on the picture on hover, no "Read more" line. */}
+              {c.href && (
+                <span className={s.cardGo} aria-hidden>
+                  {/^https?:/.test(c.href) ? <ArrowUpRight size={20} /> : <ArrowRight size={20} />}
+                </span>
+              )}
             </div>
             <div className={s.cardBody}>
               <h3 className={s.cardTitle}>{c.title}</h3>
               {c.text && <div className={s.cardText}>{c.text}</div>}
-              {c.href && c.more && (
-                <span className={s.cardMore}>
-                  {c.more}
-                  {/^https?:/.test(c.href) ? <ArrowUpRight size={16} aria-hidden /> : <ArrowRight size={16} aria-hidden />}
-                </span>
-              )}
+              {/* No "Read more" / "Open folder" line: the arrow on the picture marks the card as a link. */}
             </div>
           </>
         );

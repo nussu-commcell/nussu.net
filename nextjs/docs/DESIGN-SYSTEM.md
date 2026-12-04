@@ -48,6 +48,12 @@ Contrast notes for new work: grey `#808080` on `#fafafa` is 3.8:1, fine for the 
 for body copy. Use `#666` (5.5:1) for any grey sentence of body size, as the Wellbeing cards do. Orange on `#fafafa` is
 2.7:1: use it for large type, hovers and shapes, not for small running text.
 
+**On orange: white only (Edward, 4 Dec 2026).** Anything that sits on an orange surface (the closing CtaBanner, orange
+chips and badges, tick and callout icons, the value panels, and every orange hover state: channel cards, link pills,
+schedule rows, the Linktree pill, buttons) uses white text, white icons and white controls. Never ink, black or a dark
+button on orange. Tokens: `--on-orange` in the blocks, the `dark` / `outlineDark` Button variants (a white pill with
+orange text, and a white outline). Check any new orange surface against this before shipping.
+
 ## 2. Typography
 
 ### Fonts (`src/app/fonts.css`, self-hosted in `public/fonts`)
@@ -289,6 +295,12 @@ orange, text `#111`, 0.6s UI spring easing. Kit `Button`: variants `solid`, `out
 **Chip.** Orange `#ef7b00`, radius 4px, padding 4px 16px, label `p-1jkodg8` (ink on Blog, ground on Resources).
 
 **Dark panel.** `#111` with 4px radius and ground-coloured type is the menu overlay's look; the kit's `CtaBand` uses it.
+
+**Cards are the link (Edward, 4 Dec 2026).** A clickable card has no "Read more", "Open folder", "Find out more" or
+handle-and-arrow line under its text. The whole card is the link; it shows that on hover (the picture zooms, the title
+turns orange and an arrow appears: on the picture for photo cards, in the card's corner for feature cards). Do not add a
+blue text link under a card's text again. Tags that only repeat the section or page title ("NUSSU unit" in Units,
+"Hall of residence" in Halls) are not used either.
 
 ## 9. What the site does not have
 

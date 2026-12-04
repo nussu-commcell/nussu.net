@@ -1,0 +1,517 @@
+{
+  "arts-and-social-sciences": [
+    {
+      "name": "Arts RAG Exposure Camp",
+      "text": "A short camp that introduces FASS freshmen to the dance, costume and float committees they can join in Arts RAG.",
+      "when": "June, before term",
+      "href": "https://nussuwebsite-broadcast.netlify.app/010626",
+      "source": "https://nussuwebsite-broadcast.netlify.app/010626",
+      "image": null
+    },
+    {
+      "name": "Arts Orientation Week",
+      "text": "The FASS freshman orientation week, run by the FASS Club for incoming Arts and Social Sciences students.",
+      "when": "July, before term",
+      "href": null,
+      "source": "https://www.nus-cnm.com/post/nus-fass-freshmen-orientation-programme-2022",
+      "image": null
+    },
+    {
+      "name": "Career Connect Day",
+      "text": "A careers afternoon at the Central Library for FASS students, with a free hi-tea buffet.",
+      "when": "April",
+      "href": null,
+      "source": "https://nussuwebsite-broadcast.netlify.app/060426",
+      "image": null
+    },
+    {
+      "name": "Exam Welfare Packs",
+      "text": "Snack and study packs the club hands out to FASS students before finals.",
+      "when": "Before exams, each semester",
+      "href": "https://linktr.ee/fassclub",
+      "source": "https://linktr.ee/fassclub",
+      "image": null
+    }
+  ],
+  "business": [
+    {
+      "name": "Bizad Charity Run",
+      "text": "A charity run open to students, alumni, families and the public, co-organised with the NUS Business School Alumni Association.",
+      "when": "January",
+      "href": "https://www.nusbcr.com",
+      "source": "https://www.nusbcr.com",
+      "image": null
+    },
+    {
+      "name": "NUS Business Camp",
+      "text": "The camp the club runs to build the Bizad spirit among incoming business freshmen.",
+      "when": "Before term",
+      "href": "https://osa.nus.edu.sg/freshman-orientation-programme/",
+      "source": "https://osa.nus.edu.sg/freshman-orientation-programme/",
+      "image": null
+    },
+    {
+      "name": "Bizad CE volunteering",
+      "text": "Volunteering sessions for Bizad students with community partners such as Willing Hearts, Feiyue and Children's Wishing Well.",
+      "when": null,
+      "href": "https://linktr.ee/nusbizadclub",
+      "source": "https://linktr.ee/nusbizadclub",
+      "image": null
+    },
+    {
+      "name": "BizCare career sessions",
+      "text": "Talks, panels and corporate visits that show business students what work in finance, analytics, marketing and consulting looks like.",
+      "when": null,
+      "href": "https://linktr.ee/nusbizadclub",
+      "source": "https://linktr.ee/nusbizadclub",
+      "image": null
+    }
+  ],
+  "computing": [
+    {
+      "name": "Career Launchpad",
+      "text": "A three-day series where industry professionals and alumni talk about careers in AI, big tech, quant finance and national tech organisations.",
+      "when": "March",
+      "href": "https://t.me/nuscomputingclub",
+      "source": "https://t.me/nuscomputingclub",
+      "image": null
+    },
+    {
+      "name": "SoC E-Sports Night",
+      "text": "An evening of Brawl Stars and Clash Royale matches for School of Computing students, with food, drinks and prizes.",
+      "when": "March",
+      "href": "https://t.me/nuscomputingclub",
+      "source": "https://t.me/nuscomputingclub",
+      "image": null
+    },
+    {
+      "name": "SoC Flag",
+      "text": "The School of Computing's annual charity drive for the Community Chest, with merchandise sales, a Flag Day and a carnival.",
+      "when": "June to August",
+      "href": "https://t.me/nuscomputingclub",
+      "source": "https://t.me/nuscomputingclub",
+      "image": null
+    },
+    {
+      "name": "Freshman Social Camp",
+      "text": "A camp for incoming School of Computing freshmen, run by the club alongside Freshman Orientation Week.",
+      "when": "June, before term",
+      "href": "https://t.me/nuscomputingclub",
+      "source": "https://t.me/nuscomputingclub",
+      "image": null
+    },
+    {
+      "name": "Cyber-Gaming Festival",
+      "text": "A national electronic gaming competition run by the club.",
+      "when": null,
+      "href": "https://www.comp.nus.edu.sg/studentlife/clubs",
+      "source": "https://www.comp.nus.edu.sg/studentlife/clubs",
+      "image": null
+    },
+    {
+      "name": "PoolFest",
+      "text": "A recreational pool event open to all NUS students, run by the Computing Club.",
+      "when": null,
+      "href": "https://www.comp.nus.edu.sg/studentlife/clubs",
+      "source": "https://www.comp.nus.edu.sg/studentlife/clubs",
+      "image": null
+    }
+  ],
+  "dental": [
+    {
+      "name": "Freshman Orientation Camp",
+      "text": "A camp before term where new dentistry students meet their peers and seniors and learn about the Faculty and the University.",
+      "when": "Before term",
+      "href": "https://osa.nus.edu.sg/fop-event/faculty-of-dentistry-orientation-camp-2026/",
+      "source": "https://www.dentistry.nus.edu.sg/ug/campus-life/",
+      "image": null
+    },
+    {
+      "name": "Community oral health screenings",
+      "text": "The club's outreach team screens adults in the community and migrant workers and gives oral health advice.",
+      "when": null,
+      "href": null,
+      "source": "https://www.dentistry.nus.edu.sg/TEST/Education/Dental_Club.html",
+      "image": null
+    },
+    {
+      "name": "Angel and Mortal",
+      "text": "A welfare project where dental students anonymously send notes and small gifts to a classmate.",
+      "when": null,
+      "href": null,
+      "source": "https://www.dentistry.nus.edu.sg/TEST/Education/Dental_Club.html",
+      "image": null
+    },
+    {
+      "name": "NUSMU Exchange",
+      "text": "An annual exchange between NUS dentistry students and the dental faculty of the University of Malaya.",
+      "when": "Annual",
+      "href": "https://www.dentistry.nus.edu.sg/ug/campus-life/",
+      "source": "https://www.dentistry.nus.edu.sg/ug/campus-life/",
+      "image": null
+    }
+  ],
+  "law": [
+    {
+      "name": "Law Careers Fair",
+      "text": "A fair with seminar talks and a two-day exhibition where law students meet firms, co-organised with the Centre for Future-ready Graduates@Law.",
+      "when": "January",
+      "href": "https://law.nus.edu.sg/cfglaw/nus-law-careers-fair-2026",
+      "source": "https://law.nus.edu.sg/cfglaw/nus-law-careers-fair-2026",
+      "image": null
+    },
+    {
+      "name": "Block B Party",
+      "text": "The Events Directorate's biggest social event of the year for law students.",
+      "when": null,
+      "href": "https://www.nuslawclub.com/events-1",
+      "source": "https://www.nuslawclub.com/events-1",
+      "image": null
+    },
+    {
+      "name": "Hal'law'een",
+      "text": "A Halloween social for law students to have fun with friends.",
+      "when": "Around Halloween",
+      "href": "https://www.nuslawclub.com/events-1",
+      "source": "https://www.nuslawclub.com/events-1",
+      "image": null
+    },
+    {
+      "name": "Law-Med Games",
+      "text": "A large sports event planned by the Law Club's Sports Directorate for law and medicine students.",
+      "when": null,
+      "href": "https://www.nuslawclub.com/sports",
+      "source": "https://www.nuslawclub.com/sports",
+      "image": null
+    },
+    {
+      "name": "Law Fraternity Games",
+      "text": "A large sports event run by the Law Club's Sports Directorate.",
+      "when": null,
+      "href": "https://www.nuslawclub.com/sports",
+      "source": "https://www.nuslawclub.com/sports",
+      "image": null
+    },
+    {
+      "name": "Exam Welfare Pack",
+      "text": "The Welfare Directorate hands out exam welfare packs to law students together with NUSSU Welfare.",
+      "when": "Before exams, each semester",
+      "href": "https://www.nuslawclub.com/welfare-1",
+      "source": "https://www.nuslawclub.com/welfare-1",
+      "image": null
+    }
+  ],
+  "medicine-and-nursing": [
+    {
+      "name": "Camp MedNurse",
+      "text": "A three-day camp for incoming Medicine and Nursing freshmen.",
+      "when": "June, before term",
+      "href": "https://osa.nus.edu.sg/fop-event/camp-mednurse/",
+      "source": "https://nussuwebsite-broadcast.netlify.app/010626",
+      "image": null
+    },
+    {
+      "name": "MedNurse Flag",
+      "text": "The club's charity drive for medicine and nursing freshmen, which also runs the Autism Experiential Camp and a Social Leisure Day.",
+      "when": "Summer break",
+      "href": "https://sma.org.sg/news/2024/May/MedNurse-RAG-and-Flag-Champions-of-2023",
+      "source": "https://sma.org.sg/news/2024/May/MedNurse-RAG-and-Flag-Champions-of-2023",
+      "image": null
+    },
+    {
+      "name": "Project KURA",
+      "text": "A nursing-led community project offering health screening and education in villages in West Timor, funded partly by merchandise sales.",
+      "when": null,
+      "href": "https://medicine.nus.edu.sg/nursing/our-people/our-students/community-involvement-projects/overseas/project-kura",
+      "source": "https://nussuwebsite-broadcast.netlify.app/200926",
+      "image": null
+    }
+  ],
+  "science": [
+    {
+      "name": "Science Orientation Week",
+      "text": "The faculty's largest orientation camp, run by the Science Club for incoming Science freshmen.",
+      "when": "July, before term",
+      "href": "https://www.science.nus.edu.sg/event/nus-students-science-club-science-orientation-week/",
+      "source": "https://www.science.nus.edu.sg/event/nus-students-science-club-science-orientation-week/",
+      "image": null
+    },
+    {
+      "name": "SCI-FI",
+      "text": "The Science Freshmen Induction, for freshmen who missed the earlier orientation projects.",
+      "when": "August, before term",
+      "href": "https://www.science.nus.edu.sg/event/nus-students-science-club-science-freshmen-induction-sci-fi/",
+      "source": "https://www.science.nus.edu.sg/event/nus-students-science-club-science-freshmen-induction-sci-fi/",
+      "image": null
+    },
+    {
+      "name": "Science Camp",
+      "text": "A freshman camp run by the Science Club for incoming Science students.",
+      "when": "June, before term",
+      "href": null,
+      "source": "https://nussuwebsite-broadcast.netlify.app/010626",
+      "image": null
+    },
+    {
+      "name": "Science BASH",
+      "text": "The club's evening of catwalks, dances, songs and skits at the University Cultural Centre.",
+      "when": "August",
+      "href": null,
+      "source": "https://nussuwebsite-broadcast.netlify.app/180825",
+      "image": null
+    },
+    {
+      "name": "STEPUP! Charity Run-Walk",
+      "text": "A charity run and walk the Science Club organises as part of Flag.",
+      "when": "During Flag",
+      "href": "https://www.science.nus.edu.sg/event/science-club-stepup-charity-run-walk-flag/",
+      "source": "https://www.science.nus.edu.sg/event/science-club-stepup-charity-run-walk-flag/",
+      "image": null
+    },
+    {
+      "name": "Horrifying Hex-periments",
+      "text": "The club's Halloween event, with booths from its subcommittees and academic societies at the LT27 foyer.",
+      "when": "Late October",
+      "href": "https://t.me/NUSScienceClub",
+      "source": "https://t.me/NUSScienceClub",
+      "image": null
+    }
+  ],
+  "design-and-engineering": [
+    {
+      "name": "CDE Day",
+      "text": "A day of games and booths at Techno Edge, with CDE sub-clubs and student groups, run with the CDE Office of Student Life.",
+      "when": "January",
+      "href": "https://cde.nus.edu.sg/student-life/cde-day",
+      "source": "https://cde.nus.edu.sg/student-life/cde-day",
+      "image": null
+    },
+    {
+      "name": "CDE Camp",
+      "text": "The orientation camp for incoming CDE freshmen, run by the CDE Club.",
+      "when": "Late June to early July, before term",
+      "href": null,
+      "source": "https://nussuwebsite-broadcast.netlify.app/150626",
+      "image": null
+    },
+    {
+      "name": "CDE O'Week",
+      "text": "An orientation week that helps CDE freshmen make friends and learn about university life.",
+      "when": "July, before term",
+      "href": null,
+      "source": "https://nussuwebsite-broadcast.netlify.app/290626",
+      "image": null
+    },
+    {
+      "name": "International Relations Exposure Weekend",
+      "text": "A free weekend for CDE students to learn about international exposure opportunities, supported by NUS OSA.",
+      "when": null,
+      "href": "https://osa.nus.edu.sg/event/cde-club-international-relations-exposure-weekend",
+      "source": "https://osa.nus.edu.sg/event/cde-club-international-relations-exposure-weekend",
+      "image": null
+    }
+  ],
+  "conservatory": [],
+  "nus-college": [
+    {
+      "name": "Wednesdays at NUSC",
+      "text": "A weekly schedule of student and staff events such as movie nights, arts and crafts and interest group performances, planned by the club.",
+      "when": "Every Wednesday",
+      "href": "https://news.nus.edu.sg/at-nus-college-wednesdays-are-for-community/",
+      "source": "https://news.nus.edu.sg/at-nus-college-wednesdays-are-for-community/",
+      "image": null
+    },
+    {
+      "name": "NUSC Carnival",
+      "text": "An evening of games, game shows, prizes and sweet treats for NUS College residents.",
+      "when": null,
+      "href": "https://t.me/NUSChannel",
+      "source": "https://t.me/s/NUSChannel",
+      "image": null
+    },
+    {
+      "name": "End of Semester Dinner",
+      "text": "A feast for College students at the close of each semester, with performances and festivities.",
+      "when": "End of each semester",
+      "href": "https://t.me/NUSChannel",
+      "source": "https://news.nus.edu.sg/at-nus-college-wednesdays-are-for-community/",
+      "image": null
+    }
+  ],
+  "sports": [
+    {
+      "name": "Inter-Faculty Games",
+      "text": "The faculty-versus-faculty sports tournament, with a closing ceremony, run by the Students' Sports Club.",
+      "when": "Mid-year",
+      "href": "https://osa.nus.edu.sg/event/inter-faculty-games-ifg/",
+      "source": "https://osa.nus.edu.sg/event/inter-faculty-games-ifg/",
+      "image": null
+    },
+    {
+      "name": "SunNUS",
+      "text": "A beach day at Siloso Beach with a team sports series, SplashOut water challenges, stage performances and carnival games.",
+      "when": "June",
+      "href": null,
+      "source": "https://nussuwebsite-broadcast.netlify.app/020625",
+      "image": null
+    },
+    {
+      "name": "RunNUS",
+      "text": "A charity run at UTown with 5 km and 10 km races and a Race Village.",
+      "when": "September",
+      "href": null,
+      "source": "https://nussuwebsite-broadcast.netlify.app/040825",
+      "image": null
+    },
+    {
+      "name": "NUS Biathlon",
+      "text": "A swim and run race at Sentosa with sprint, novice and relay categories.",
+      "when": "May",
+      "href": null,
+      "source": "https://nussuwebsite-broadcast.netlify.app/070525",
+      "image": null
+    },
+    {
+      "name": "NUS Sports Camp",
+      "text": "A four-day camp for incoming freshmen with laser tag, Hydrodash and clan challenges.",
+      "when": "July, before term",
+      "href": null,
+      "source": "https://nussuwebsite-broadcast.netlify.app/090625",
+      "image": null
+    },
+    {
+      "name": "Interest Development Series",
+      "text": "Open training sessions where students try a new sport with the club's member groups for a small fee.",
+      "when": "January to February",
+      "href": "https://tinyurl.com/NUSSSCIDS2025",
+      "source": "https://nussuwebsite-broadcast.netlify.app/200125",
+      "image": null
+    }
+  ],
+  "cultural-activities": [
+    {
+      "name": "Supernova",
+      "text": "NUS's music and arts festival at UTown, co-produced by CAC with OSA and NUSSU, with a student band and performance competition.",
+      "when": "August",
+      "href": "https://osa.nus.edu.sg/event/supernova-rising-star-2026",
+      "source": "https://osa.nus.edu.sg/event/supernova-rising-star-2026",
+      "image": null
+    },
+    {
+      "name": "OVERDRIVE",
+      "text": "CAC's annual arts carnival at the Central Library Forum, with performances, exhibitions and craft booths.",
+      "when": "March",
+      "href": "https://osa.nus.edu.sg/nusartsfestival/event/overdrive-arts-carnival/",
+      "source": "https://osa.nus.edu.sg/stories/overdrive-2026",
+      "image": null
+    },
+    {
+      "name": "CAC Creators' Grant",
+      "text": "Funding, publicity and space for NUS undergraduates who want to run their own arts or culture project.",
+      "when": null,
+      "href": null,
+      "source": "https://t.me/s/nuscac",
+      "image": null
+    },
+    {
+      "name": "CAC Workshops",
+      "text": "Beginner arts workshops in the CAC clubroom, such as stop motion animation, linocut printing and ballet.",
+      "when": null,
+      "href": null,
+      "source": "https://nussuwebsite-broadcast.netlify.app/270125",
+      "image": null
+    }
+  ],
+  "community-service": [
+    {
+      "name": "Paint-A-Home",
+      "text": "A project that gives rental flats a fresh coat of paint to improve residents' living conditions.",
+      "when": "Annual",
+      "href": "https://nus-csc.org/paint-a-home-2/",
+      "source": "https://nussuwebsite-broadcast.netlify.app/231224",
+      "image": null
+    },
+    {
+      "name": "CSC Day",
+      "text": "An annual day where students volunteer with the elderly, children, persons with intellectual disabilities and healthcare patients.",
+      "when": "Annual",
+      "href": "https://nus-csc.org/special-projects/",
+      "source": "https://nussuwebsite-broadcast.netlify.app/050824",
+      "image": null
+    },
+    {
+      "name": "Grant A Wish",
+      "text": "A Christmas project that collects and fulfils wishes for underprivileged children.",
+      "when": "Around Christmas",
+      "href": "https://instagram.com/nuscsc.gaw",
+      "source": "https://nussuwebsite-broadcast.netlify.app/230924",
+      "image": null
+    },
+    {
+      "name": "Project C.A.N.",
+      "text": "Project Collection in Aid of the Neighbourhood gathers daily necessities for families in need.",
+      "when": "Annual",
+      "href": "https://instagram.com/nuscsc.projectcan",
+      "source": "https://nussuwebsite-broadcast.netlify.app/290124",
+      "image": null
+    },
+    {
+      "name": "Ethelontêr",
+      "text": "The CSC orientation camp, a four-day, two-night stay in NUS hostels for freshmen who love volunteering.",
+      "when": "July, before term",
+      "href": "https://www.instagram.com/nuscsc.ethelonter/",
+      "source": "https://nussuwebsite-broadcast.netlify.app/240624",
+      "image": null
+    },
+    {
+      "name": "Community Carnival",
+      "text": "A carnival of booths that shows students the volunteering projects open to them across different community sectors.",
+      "when": "January",
+      "href": "https://nus-csc.org/",
+      "source": "https://nussuwebsite-broadcast.netlify.app/040126",
+      "image": null
+    }
+  ],
+  "political-association": [
+    {
+      "name": "Kent Ridge Ministerial Forum",
+      "text": "NUSPA's flagship forum, where a minister speaks to NUS students about issues that matter to young people.",
+      "when": "August or September",
+      "href": "https://krmf.sg",
+      "source": "https://nussuwebsite-broadcast.netlify.app/030925",
+      "image": null
+    },
+    {
+      "name": "Global Asia Forum",
+      "text": "A panel evening on Singapore, its neighbours and Asia's future, with ambassadors and academics.",
+      "when": "March",
+      "href": null,
+      "source": "https://nussuwebsite-broadcast.netlify.app/040324",
+      "image": null
+    },
+    {
+      "name": "Social Policy Forum",
+      "text": "A forum on social policy in Singapore with a guest of honour and a moderator.",
+      "when": null,
+      "href": null,
+      "source": "https://nussuwebsite-broadcast.netlify.app/090625",
+      "image": null
+    },
+    {
+      "name": "Top Guns Forum",
+      "text": "A forum with representatives of Singapore's political parties speaking to students.",
+      "when": null,
+      "href": null,
+      "source": "https://nussuwebsite-broadcast.netlify.app/060524",
+      "image": null
+    },
+    {
+      "name": "Singapore Model Cabinet",
+      "text": "A weekend policymaking simulation open to university, junior college, polytechnic and ITE students.",
+      "when": "July",
+      "href": null,
+      "source": "https://nussuwebsite-broadcast.netlify.app/170624",
+      "image": null
+    }
+  ]
+}
