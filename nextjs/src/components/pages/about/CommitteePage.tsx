@@ -168,7 +168,7 @@ export function CommitteePage({ committee: c }: { committee: Committee }) {
         <Channels
           items={[
             ...c.links.map((l) => ({ label: l.label, value: channelValue(l.url), href: l.url })),
-            { kind: "form" as const, label: "NUSSU feedback form", value: "In the footer of every page", href: FEEDBACK_URL },
+            { kind: "form" as const, label: "NUSSU feedback form", value: "Online form", href: FEEDBACK_URL },
           ]}
         />
       </Block>
