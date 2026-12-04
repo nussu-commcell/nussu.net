@@ -1,5 +1,5 @@
 import { ASSOCIATES, CLUBS } from "@/components/about/data";
-import { LOGO, PHOTOS, type Photo } from "@/components/blocks/photos";
+import { PHOTOS, type Photo } from "@/components/blocks/photos";
 import { clubShots, residenceShots } from "@/content/entity-photos";
 
 /**
@@ -10,9 +10,12 @@ import { clubShots, residenceShots } from "@/content/entity-photos";
 const CLUB_LOGO_BY_NAME = new Map(CLUBS.map((c) => [c.name.trim().toLowerCase(), c.img.file]));
 const CLUB_LOGO_ALIAS: Record<string, string> = { "medicine-and-nursing": "Medicine & Nursing Club" };
 
+/** The crest cut out of its white square (public/images/crests), so it sits cleanly on any background. */
+const CREST = (file: string) => `/images/crests/${file.replace(/\.(png|jpe?g)$/i, "")}.webp`;
+
 export function clubLogo(slug: string, name: string) {
   const file = CLUB_LOGO_BY_NAME.get((CLUB_LOGO_ALIAS[slug] ?? name).toLowerCase());
-  return file ? { src: LOGO(file), alt: `${name} logo` } : undefined;
+  return file ? { src: CREST(file), alt: `${name} logo` } : undefined;
 }
 
 /** The club's own photos (0 to 2). */
@@ -24,7 +27,7 @@ const RES_LOGO_BY_NAME = new Map(ASSOCIATES.map((a) => [a.name.trim().toLowerCas
 
 export function residenceLogo(name: string) {
   const file = RES_LOGO_BY_NAME.get(name.toLowerCase());
-  return file ? { src: LOGO(file), alt: `${name} crest` } : undefined;
+  return file ? { src: CREST(file), alt: `${name} crest` } : undefined;
 }
 
 /** The residence's own photos (0 to 2). */
