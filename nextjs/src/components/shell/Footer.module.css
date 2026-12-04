@@ -378,13 +378,14 @@
 }
 
 /*
- * Sitemap: one column per section in a 3-column grid (two rows), 2 columns on phones. The section name is the
+ * Sitemap: one column per section (About, Campus Life, Resources, Freshman) in one row of 4 on desktop and
+ * laptop, 2x2 on tablets and phones. The section name is the
  * footer's underline link, then its pages as small links whose underline grows in on hover (the same 0.6s spring).
  */
 .sitemap {
   display: grid;
-  gap: 56px 40px;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 56px 32px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   position: relative;
   width: 100%;
   z-index: 2;
@@ -474,9 +475,10 @@
   width: 1px;
 }
 
-/* Tablet: 3 narrower columns beside the brand column. */
+/* Tablet: 2x2 beside the brand column. */
 .tablet .sitemap {
   gap: 44px 20px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .tablet .siteLink .smallText {

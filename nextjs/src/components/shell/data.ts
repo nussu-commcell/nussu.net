@@ -54,11 +54,6 @@ export const NAV_CHILDREN: Record<string, readonly NavChild[]> = {
 export type FooterLink = { label: string; href: string; external?: boolean };
 export const FOOTER_SITEMAP: readonly { label: string; href: string; links: readonly FooterLink[] }[] = [
   {
-    label: "Home",
-    href: "/",
-    links: [{ label: "Linktree", href: LINKTREE_URL, external: true }],
-  },
-  {
     label: "About",
     href: "/about",
     links: [
