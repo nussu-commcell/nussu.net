@@ -136,7 +136,6 @@ export function ResidencePage({ entity: e }: { entity: Entity }) {
       facts={isHall ? HALL_FEATURES : isHouse ? HOUSE_FEATURES : collegeFeatures(e)}
       faq={faq}
       sources={e.sources.map((u) => ({ label: u.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""), href: u }))}
-      sourcesNote={`Last checked 3 December 2026.${confirmed ? " NUSSU Communications confirmed the associate body status on 3 December 2026." : ""}`}
       related={[
         ...siblings.map((s) => ({ label: s.name, href: `/${s.hub}/${s.slug}`, text: plainIntro(s.intro), image: residencePhotos(s.slug)[0] })),
         { label: `All ${hubLabel.toLowerCase()}`, href: hubPath, text: isHall ? "The six halls compared" : isHouse ? "The four Houses compared" : "The five colleges compared" },

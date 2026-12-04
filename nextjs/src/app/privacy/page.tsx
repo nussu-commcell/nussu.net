@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Activity, CalendarClock, Gauge, Image as ImageIcon, Megaphone, ShieldCheck, UserX, Layers } from "lucide-react";
+import { Activity, Gauge, Image as ImageIcon, Megaphone, ShieldCheck, UserX, Layers } from "lucide-react";
 import { ADDRESS, FEEDBACK_URL } from "@/components/shell/data";
 import { HOME_CRUMB } from "@/components/pages/about/data";
 import { pageMetadata, titleFor } from "@/components/pages/about/meta";
@@ -39,7 +39,6 @@ export default function PrivacyPage() {
         { icon: UserX, label: "Accounts, sign-in and forms", value: "None" },
         { icon: ShieldCheck, label: "Personal details asked on this site", value: "None" },
         { icon: Layers, label: "Other services loaded", value: "Four, listed below" },
-        { icon: CalendarClock, label: "Last updated", value: "3 December 2026" },
       ]}
       related={[
         { label: "Accessibility", href: "/accessibility", text: "How the site works for everyone, and what to report." },
@@ -155,7 +154,7 @@ export default function PrivacyPage() {
             },
             {
               title: "Changes",
-              body: <P t="NUSSU may update this page when the site adds or removes a service. Last updated 3 December 2026." />,
+              body: <P t="NUSSU may update this page when the site adds or removes a service." />,
             },
           ]}
         />

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { CalendarClock, Keyboard, ListChecks, Smartphone } from "lucide-react";
+import { Keyboard, ListChecks, Smartphone } from "lucide-react";
 import { ADDRESS, FEEDBACK_URL } from "@/components/shell/data";
 import { HOME_CRUMB } from "@/components/pages/about/data";
 import { pageMetadata, titleFor } from "@/components/pages/about/meta";
@@ -39,7 +39,6 @@ export default function AccessibilityPage() {
         { icon: ListChecks, label: "Aim", value: "WCAG 2.2 level AA" },
         { icon: Keyboard, label: "Menu, buttons and question lists", value: "Work with a keyboard" },
         { icon: Smartphone, label: "Layouts", value: "Phone to wide desktop" },
-        { icon: CalendarClock, label: "Last updated", value: "3 December 2026" },
       ]}
       related={[
         { label: "Privacy", href: "/privacy", text: "What this site collects and how to opt out." },
@@ -108,10 +107,6 @@ export default function AccessibilityPage() {
                   <P t="If you need information from this site in another format, ask in the same way." />
                 </>
               ),
-            },
-            {
-              title: "Updated",
-              body: <P t="Last updated 3 December 2026." />,
             },
           ]}
         />

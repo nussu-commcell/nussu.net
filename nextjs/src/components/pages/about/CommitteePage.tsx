@@ -9,7 +9,6 @@ import { posts } from "@/content/blog";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import { Rich, faqEntries, plain } from "./rich";
 
-const fmt = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 const firstSentence = (s: string) => s.slice(0, s.indexOf(". ") + 1) || s;
 /** "Telegram NUSSU Student Welfare, 21 and 23 Apr 2026" -> "21 and 23 Apr 2026". */
 const viaDate = (via: string) => via.slice(via.lastIndexOf(", ") + 2);
@@ -118,7 +117,7 @@ export function CommitteePage({ committee: c }: { committee: Committee }) {
           </p>
         </Split>
         <p style={{ color: "#808080", fontSize: 15, margin: 0 }}>
-          <Rich text={`Last checked ${fmt(c.updated)}. See all [NUSSU committees](/committees).`} />
+          <Rich text={`See all [NUSSU committees](/committees).`} />
         </p>
       </Block>
 
