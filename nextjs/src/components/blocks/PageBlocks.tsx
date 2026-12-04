@@ -132,3 +132,16 @@ export function Figure({ photo, caption, contain }: { photo: Photo; caption?: st
     </Appear>
   );
 }
+
+/** Big value words (e.g. Inclusive, Representative, Credible): one panel each, three across, stacked on phones. */
+export function ValueWords({ items }: { items: string[] }) {
+  return (
+    <ul className={s.values}>
+      {items.map((w) => (
+        <li key={w} className={s.value}>
+          {w}
+        </li>
+      ))}
+    </ul>
+  );
+}

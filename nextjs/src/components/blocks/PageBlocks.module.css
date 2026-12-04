@@ -22,7 +22,8 @@
 .personMail svg { flex: none; margin-top: 2px; }
 @media (hover: hover) { .personMail:hover { color: var(--orange); } }
 
-.message { background: var(--surface); border-radius: 20px; display: grid; gap: 56px; grid-template-columns: 0.8fr 1.2fr; padding: 48px; width: 100%; }
+/* No panel of its own: it sits on the tint band, so the photo lines up with the section title. */
+.message { display: grid; gap: 72px; grid-template-columns: 0.8fr 1.2fr; padding: 0; width: 100%; }
 .messageMedia { aspect-ratio: 4 / 5; border-radius: 14px; overflow: hidden; }
 .messageMedia img { display: block; height: 100%; object-fit: cover; object-position: center top; width: 100%; }
 .messageBody { align-self: center; display: flex; flex-direction: column; gap: 28px; margin: 0; min-width: 0; }
@@ -52,19 +53,24 @@
 .figureContain img { display: block; height: auto; width: 100%; }
 .caption { color: var(--soft); font-size: 15px; font-weight: 500; }
 
+.values { display: grid; gap: 24px; grid-template-columns: repeat(3, minmax(0, 1fr)); list-style: none; margin: 0; padding: 0; width: 100%; }
+.value { background: var(--orange); border-radius: 16px; color: #fff; font-size: 34px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.1; padding: 40px 32px; }
 @media (max-width: 1279.98px) {
+  .value { font-size: 28px; padding: 32px 24px; }
   .tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .people { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .message { gap: 40px; padding: 36px; }
+  .message { gap: 48px; }
   .quote { font-size: 30px; }
   .figureMedia { aspect-ratio: 16 / 9; }
 }
 @media (max-width: 809.98px) {
+  .values { gap: 12px; grid-template-columns: 1fr; }
+  .value { font-size: 24px; padding: 22px 20px; }
   .tiles { gap: 28px 18px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .people { grid-template-columns: 1fr; }
   .personImg { aspect-ratio: 1 / 1; }
   .personImg img { object-position: center 20%; }
-  .message { gap: 28px; grid-template-columns: 1fr; padding: 20px; }
+  .message { gap: 32px; grid-template-columns: 1fr; }
   .messageMedia { aspect-ratio: 1 / 1; }
   .messageMedia img { object-position: center 20%; }
   .quote { font-size: 24px; }

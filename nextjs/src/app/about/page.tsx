@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { CalendarDays, Eye, Landmark, Megaphone, Target, UsersRound, Building2, Library } from "lucide-react";
-import { Block, FeatureGrid, Figure, GuideFrame, CentredHero, LogoTiles, MessageQuote, PHOTOS, PeopleGrid, Stats, Chips, type LogoTile } from "@/components/blocks";
+import { Block, FeatureGrid, Figure, GuideFrame, CentredHero, LogoTiles, MessageQuote, PHOTOS, PeopleGrid, Stats, ValueWords, type LogoTile } from "@/components/blocks";
 import { ASSOCIATES, CLUBS, COMMITTEES, HOLDERS, IMG, MESSAGE, MISSION, STATS, VISION, WORDS, type Club } from "@/components/about/data";
 import { HUB_GUIDES } from "@/content/guides";
 import { SITE_URL } from "@/lib/site";
@@ -60,7 +60,7 @@ export default function AboutPage() {
       </Block>
 
       <Block id="vision" title="Vision and mission" intro="NUSSU is committed to being a representative, inclusive and credible institution, dedicated to promoting and safeguarding the interests and welfare of NUS students.">
-        <Chips items={WORDS.map((w) => ({ label: w.trim(), tone: "orange" as const }))} />
+        <ValueWords items={WORDS.map((w) => w.trim())} />
         <FeatureGrid
           columns={2}
           tone="blue"

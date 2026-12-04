@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { CalendarDays, Home, Tent, Users } from "lucide-react";
 import { Block, ExploreTiles, GuideFrame, PHOTOS, PhotoCards, CentredHero } from "@/components/blocks";
 import { KEY_EVENTS } from "@/components/campus-life/data";
 import { EventHighlights } from "@/components/campus-life/Highlights";
@@ -25,12 +24,6 @@ export default function CampusLifePage() {
       current={PATH}
       crumbs={[{ label: "Home", href: "/" }, ...SEO[PATH].crumbs]}
       hero={<CentredHero />}
-      facts={[
-        { icon: CalendarDays, label: "Key events", value: "Six, all year round" },
-        { icon: Users, label: "Clubs", value: "14 constituent clubs" },
-        { icon: Tent, label: "Student Life Fair", value: "200+ student groups" },
-        { icon: Home, label: "Home on campus", value: "Yusof Ishak House" },
-      ]}
       related={[
         { label: "Freshman", href: "/freshman" },
         { label: "Resources", href: "/resources" },
