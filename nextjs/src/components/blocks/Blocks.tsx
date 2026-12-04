@@ -348,7 +348,8 @@ export function Split({
   reverse = false,
   portrait = false,
 }: {
-  image: Photo;
+  /** Leave out for a text-only section (a body with no photo of its own). */
+  image?: Photo;
   /** Portrait image (4:5, aligned to the top), for NUSSU's explainer slides and posters. */
   portrait?: boolean;
   title?: string;
@@ -361,10 +362,12 @@ export function Split({
 }) {
   const H = `h${level}` as "h2" | "h3";
   return (
-    <div className={cx(s.split, reverse && s.splitReverse, (points?.length ?? 0) > 4 && s.splitTall)}>
-      <Appear className={cx(s.splitMedia, portrait && s.splitPortrait)} effect="info">
-        <img src={image.src} alt={image.alt} loading="lazy" decoding="async" style={image.position ? { objectPosition: image.position } : undefined} />
-      </Appear>
+    <div className={cx(s.split, reverse && s.splitReverse, (points?.length ?? 0) > 4 && s.splitTall, !image && s.splitSolo)}>
+      {image && (
+        <Appear className={cx(s.splitMedia, portrait && s.splitPortrait)} effect="info">
+          <img src={image.src} alt={image.alt} loading="lazy" decoding="async" style={image.position ? { objectPosition: image.position } : undefined} />
+        </Appear>
+      )}
       <Appear className={s.splitText}>
         {chips && <Chips items={chips} />}
         {title && <H className={s.h2}>{title}</H>}
@@ -786,8 +789,8 @@ export function RelatedCards({ items, columns = 4 }: { items: RelatedItem[]; col
         return (
           <Appear as="li" key={r.href} style={{ minWidth: 0 }}>
             <SmartLink href={r.href} className={s.related}>
-              <span className={s.relatedMedia}>
-                <img src={img.src} alt="" loading="lazy" decoding="async" />
+              <span className={cx(s.relatedMedia, img.fit === "contain" && s.relatedMediaContain)}>
+                <img src={img.src} alt="" loading="lazy" decoding="async" style={img.position ? { objectPosition: img.position } : undefined} />
               </span>
               <span className={s.relatedTitle}>
                 {r.label}
@@ -906,3 +909,8 @@ export function PostList({ items }: { items: PostItem[] }) {
 }
 
 export const blockStyles = s;
+
+/** Hero media for a body with no photo of its own: its crest, whole, on a plain panel. */
+export function CrestMedia({ logo }: { logo: { src: string; alt: string } }) {
+  return <img className={s.heroCrest} src={logo.src} alt={logo.alt} decoding="async" />;
+}

@@ -1,8 +1,8 @@
 import Link from "next/link";
 import { Bath, BedDouble, BookOpen, Compass, Flag, Snowflake, Sparkles, Trophy, Utensils } from "lucide-react";
 import type { FaqEntry } from "@/components/ds";
-import { Block, Callout, Channels, FeatureGrid, GuidePage, PHOTOS, Split, Steps, channelValue, type Fact, type Feature } from "@/components/blocks";
-import { residenceLogo, residencePhotos } from "@/components/pages/media";
+import { Block, Callout, Channels, CrestMedia, FeatureGrid, GuidePage, PHOTOS, Split, Steps, channelValue, type Fact, type Feature } from "@/components/blocks";
+import { crestPhoto, residenceLogo, residencePhotos } from "@/components/pages/media";
 import { SITE_URL } from "@/lib/site";
 import { OSA_OPTIONS, plainIntro, type Entity } from "@/content/halls";
 import { halls } from "@/content/halls";
@@ -52,6 +52,7 @@ export function ResidencePage({ entity: e }: { entity: Entity }) {
   const kindLabel = isHall ? "Hall of residence" : isHouse ? "House" : "Residential college";
   const unit = isHall ? "hall" : isHouse ? "House" : "college";
   const [heroPhoto, secondPhoto] = residencePhotos(e.slug);
+  const logo = residenceLogo(e.name);
   const site = e.links.find((l) => /website|site/i.test(l.label)) ?? e.links[0];
 
   const faq: FaqEntry[] = [
@@ -131,13 +132,14 @@ export function ResidencePage({ entity: e }: { entity: Entity }) {
           ...(site ? [{ label: site.label, href: site.url }] : [{ label: `All ${hubLabel.toLowerCase()}`, href: hubPath }]),
         ],
         image: heroPhoto,
-        logo: residenceLogo(e.name),
+        media: !heroPhoto && logo ? <CrestMedia logo={logo} /> : undefined,
+        logo: heroPhoto ? logo : undefined,
       }}
       facts={isHall ? HALL_FEATURES : isHouse ? HOUSE_FEATURES : collegeFeatures(e)}
       faq={faq}
       sources={e.sources.map((u) => ({ label: u.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""), href: u }))}
       related={[
-        ...siblings.map((s) => ({ label: s.name, href: `/${s.hub}/${s.slug}`, text: plainIntro(s.intro), image: residencePhotos(s.slug)[0] })),
+        ...siblings.map((s) => ({ label: s.name, href: `/${s.hub}/${s.slug}`, text: plainIntro(s.intro), image: residencePhotos(s.slug)[0] ?? crestPhoto(residenceLogo(s.name)) })),
         { label: `All ${hubLabel.toLowerCase()}`, href: hubPath, text: isHall ? "The six halls compared" : isHouse ? "The four Houses compared" : "The five colleges compared" },
         ...(isHall ? [] : [{ label: "Halls", href: "/halls", text: isHouse ? "The six halls of residence" : "How a hall differs from a college" }]),
         ...(isHouse ? [{ label: "Colleges", href: "/colleges", text: "The five residential colleges" }] : []),

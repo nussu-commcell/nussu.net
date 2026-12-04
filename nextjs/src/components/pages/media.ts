@@ -1,39 +1,23 @@
 import { ASSOCIATES, CLUBS } from "@/components/about/data";
 import { LOGO, PHOTOS, type Photo } from "@/components/blocks/photos";
+import { clubShots, residenceShots } from "@/content/entity-photos";
 
 /**
- * Pictures for the entity templates. Logos are the crests from the About page (public/framer). Photos are real NUS
- * and NUSSU photos chosen to match what the body does (a telescope for the Science Club, a charity run for the
- * Business Club); their alt text only says what is in the frame, never that it shows this body.
+ * Pictures for the entity templates. Logos are the crests from the About page (public/framer). Club and residence
+ * photos are each body's own (content/entity-photos); where a body has none, its pages show the crest.
  */
 
 const CLUB_LOGO_BY_NAME = new Map(CLUBS.map((c) => [c.name.trim().toLowerCase(), c.img.file]));
 const CLUB_LOGO_ALIAS: Record<string, string> = { "medicine-and-nursing": "Medicine & Nursing Club" };
-
-const CLUB_PHOTO: Record<string, [Photo, Photo]> = {
-  "arts-and-social-sciences": [PHOTOS.ragPerformers, PHOTOS.studentLifeFair],
-  business: [PHOTOS.run, PHOTOS.boothGame],
-  computing: [PHOTOS.studyLaptops, PHOTOS.workshop],
-  dental: [PHOTOS.studyTable, PHOTOS.studentLifeFair],
-  law: [PHOTOS.library, PHOTOS.studyWriting],
-  "medicine-and-nursing": [PHOTOS.nursing, PHOTOS.studentLifeFair],
-  science: [PHOTOS.stargazing, PHOTOS.natureWalk],
-  "design-and-engineering": [PHOTOS.awards, PHOTOS.workshopRoom],
-  conservatory: [PHOTOS.culturalShow, PHOTOS.concertNight],
-  "nus-college": [PHOTOS.utownDusk, PHOTOS.studyTable],
-  sports: [PHOTOS.badminton, PHOTOS.basketball],
-  "cultural-activities": [PHOTOS.lionDance, PHOTOS.danceStage],
-  "community-service": [PHOTOS.treePlanting2, PHOTOS.treePlanting],
-  "political-association": [PHOTOS.workshopRoom, PHOTOS.studentLifeFair2],
-};
 
 export function clubLogo(slug: string, name: string) {
   const file = CLUB_LOGO_BY_NAME.get((CLUB_LOGO_ALIAS[slug] ?? name).toLowerCase());
   return file ? { src: LOGO(file), alt: `${name} logo` } : undefined;
 }
 
-export function clubPhotos(slug: string): [Photo, Photo] {
-  return CLUB_PHOTO[slug] ?? [PHOTOS.studentLifeFair, PHOTOS.boothGame];
+/** The club's own photos (0 to 2). */
+export function clubPhotos(slug: string): Photo[] {
+  return clubShots(slug);
 }
 
 const RES_LOGO_BY_NAME = new Map(ASSOCIATES.map((a) => [a.name.trim().toLowerCase(), a.img.file]));
@@ -43,27 +27,9 @@ export function residenceLogo(name: string) {
   return file ? { src: LOGO(file), alt: `${name} crest` } : undefined;
 }
 
-/** Hall life photos (sport, performance, orientation); none of them is captioned as a particular hall. */
-const RES_PHOTO: Record<string, [Photo, Photo]> = {
-  eusoff: [PHOTOS.badminton, PHOTOS.orientationTeam],
-  "kent-ridge": [PHOTOS.cheer, PHOTOS.orientationBeach],
-  "king-edward-vii": [PHOTOS.basketball, PHOTOS.ragFloat],
-  raffles: [PHOTOS.danceStage, PHOTOS.orientationTeam],
-  sheares: [PHOTOS.festivalDance, PHOTOS.orientationBeach],
-  temasek: [PHOTOS.wushu, PHOTOS.ragPerformers],
-  capt: [PHOTOS.utown, PHOTOS.workshop],
-  rc4: [PHOTOS.utownDusk, PHOTOS.studyLaptops],
-  tembusu: [PHOTOS.campusBuilding, PHOTOS.workshopRoom],
-  rvrc: [PHOTOS.natureWalk, PHOTOS.studyTable],
-  acacia: [PHOTOS.campusSign, PHOTOS.studyTable],
-  helix: [PHOTOS.utown, PHOTOS.foosball],
-  lighthouse: [PHOTOS.utownDusk, PHOTOS.fieldFriends],
-  pioneer: [PHOTOS.campusBuilding, PHOTOS.foosball],
-  valour: [PHOTOS.sportsCentre, PHOTOS.fieldFriends],
-};
-
-export function residencePhotos(slug: string): [Photo, Photo] {
-  return RES_PHOTO[slug] ?? [PHOTOS.utown, PHOTOS.orientationTeam];
+/** The residence's own photos (0 to 2). */
+export function residencePhotos(slug: string): Photo[] {
+  return residenceShots(slug);
 }
 
 const COMMITTEE_PHOTO: Record<string, [Photo, Photo]> = {
@@ -81,4 +47,9 @@ const COMMITTEE_PHOTO: Record<string, [Photo, Photo]> = {
 
 export function committeePhotos(slug: string): [Photo, Photo] {
   return COMMITTEE_PHOTO[slug] ?? [PHOTOS.workshop, PHOTOS.council];
+}
+
+/** A crest as a card picture (shown whole on a plain panel), for bodies with no photo of their own. */
+export function crestPhoto(logo: { src: string; alt: string } | undefined): Photo | undefined {
+  return logo ? { src: logo.src, alt: logo.alt, fit: "contain" } : undefined;
 }

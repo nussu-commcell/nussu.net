@@ -10,6 +10,7 @@ import { SITE_URL } from "@/lib/site";
 
 const PATH = "/houses";
 
+import { residenceLogo, residencePhotos } from "@/components/pages/media";
 export const metadata: Metadata = pageMeta({
   label: "NUS Houses",
   description: "The four NUS Houses, Helix, LightHouse, Pioneer and Valour: how a House differs from a hall and a college, and how to apply.",
@@ -25,10 +26,10 @@ const faq: FaqEntry[] = [
 ];
 
 const pages = [
-  { text: "New, with the tagline 'DNA that binds' and residents who help shape the House.", image: PHOTOS.utown },
-  { text: "A home where connections thrive. Its freshmen camp ran from 31 July to 2 August 2026.", image: PHOTOS.campusSign },
-  { text: "Pastoral care and a Peer Mentorship Programme for freshmen.", image: PHOTOS.campusBuilding },
-  { text: "Beside the University Sports Centre, with a performance lab and a recovery lounge.", image: PHOTOS.sportsCentre },
+  { text: "New, with the tagline 'DNA that binds' and residents who help shape the House." },
+  { text: "A home where connections thrive. Its freshmen camp ran from 31 July to 2 August 2026." },
+  { text: "Pastoral care and a Peer Mentorship Programme for freshmen." },
+  { text: "Beside the University Sports Centre, with a performance lab and a recovery lounge." },
 ];
 
 export default function HousesPage() {
@@ -100,7 +101,8 @@ export default function HousesPage() {
           items={houses.map((h, i) => ({
             title: h.name,
             text: `${plainIntro(h.intro)} ${pages[i].text}`,
-            image: pages[i].image,
+            image: residencePhotos(h.slug)[0],
+            logo: residencePhotos(h.slug)[0] ? undefined : residenceLogo(h.name),
             chips: h.short === h.name ? ["House"] : ["House", h.short],
             href: `/houses/${h.slug}`,
             more: "House page",

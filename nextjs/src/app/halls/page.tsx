@@ -10,6 +10,7 @@ import { SITE_URL } from "@/lib/site";
 
 const PATH = "/halls";
 
+import { residencePhotos } from "@/components/pages/media";
 export const metadata: Metadata = pageMeta({
   label: "Halls",
   description: "The six NUS halls of residence on the NUSSU Council: Eusoff, Kent Ridge, King Edward VII, Raffles, Sheares and Temasek, and how to apply.",
@@ -112,8 +113,8 @@ export default function HallsPage() {
           items={halls.map((h) => ({
             title: h.name,
             text: plainIntro(h.intro),
-            logo: crest(h.name),
-            image: crest(h.name) ? undefined : PHOTOS.utown,
+            image: residencePhotos(h.slug)[0],
+            logo: residencePhotos(h.slug)[0] ? undefined : crest(h.name),
             chips: ["Hall of residence", h.short],
             href: `/halls/${h.slug}`,
             more: "Hall page",

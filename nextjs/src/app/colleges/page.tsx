@@ -11,6 +11,7 @@ import { SITE_URL } from "@/lib/site";
 
 const PATH = "/colleges";
 
+import { residencePhotos } from "@/components/pages/media";
 export const metadata: Metadata = pageMeta({
   label: "Colleges",
   description: "The five NUS residential colleges on the NUSSU Council: CAPT, RC4, Tembusu, Ridge View and Acacia, and how a college differs from a hall.",
@@ -96,8 +97,8 @@ export default function CollegesPage() {
           items={colleges.map((c) => ({
             title: c.name,
             text: plainIntro(c.intro),
-            logo: crest(c.name),
-            image: crest(c.name) ? undefined : PHOTOS.campusSign,
+            image: residencePhotos(c.slug)[0],
+            logo: residencePhotos(c.slug)[0] ? undefined : crest(c.name),
             chips: ["Residential college", c.short],
             href: `/colleges/${c.slug}`,
             more: "College page",

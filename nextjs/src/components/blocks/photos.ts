@@ -4,8 +4,10 @@
  * Alt text says only what is in the picture, never which club or hall it shows unless the source says so.
  */
 import { pageInfo } from "@/content/pages";
+import { entityPhotoForPath } from "@/content/entity-photos";
 
-export type Photo = { src: string; alt: string; position?: string };
+/** `fit: "contain"` shows the whole picture on a plain panel (crests and logos). */
+export type Photo = { src: string; alt: string; position?: string; fit?: "contain" };
 
 const p = (file: string, alt: string, position?: string): Photo => ({ src: `/images/nussu/${file}.webp`, alt, position });
 
@@ -92,5 +94,7 @@ export const LOGO = (file: string) => `/framer/${file}`;
 
 /** Photo for a page path (RelatedCards uses it so every related link has a picture). The map lives in content/pages.ts. */
 export function photoForPath(href: string): Photo {
+  const own = entityPhotoForPath(href);
+  if (own) return own;
   return PHOTOS[pageInfo(href)?.photo ?? "campusSign"];
 }

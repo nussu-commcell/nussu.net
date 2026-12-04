@@ -2,8 +2,8 @@ import Link from "next/link";
 import { ClipboardList, GraduationCap, Landmark, Users } from "lucide-react";
 import type { FaqEntry } from "@/components/ds";
 import { FEEDBACK_URL } from "@/components/shell/data";
-import { Block, Channels, GuidePage, PHOTOS, PhotoCards, Points, Split, Steps, channelValue, photoForPath } from "@/components/blocks";
-import { clubLogo, clubPhotos } from "@/components/pages/media";
+import { Block, Channels, CrestMedia, GuidePage, PHOTOS, PhotoCards, Points, Split, Steps, channelValue, photoForPath } from "@/components/blocks";
+import { clubLogo, clubPhotos, crestPhoto } from "@/components/pages/media";
 import { relatedClubs, type Club } from "@/content/clubs";
 import { workBySlug } from "@/content/work";
 import { SITE_URL } from "@/lib/site";
@@ -55,6 +55,7 @@ export function ClubPage({ club }: { club: Club }) {
   };
   const kindLabel = club.kind === "faculty club" ? "Faculty club" : "Open club";
   const [heroPhoto, secondPhoto] = clubPhotos(club.slug);
+  const logo = clubLogo(club.slug, club.name);
   const site = club.links.find((l) => l.url.startsWith("http"));
   const sources = club.sources.filter((u) => u.startsWith("http")).map((u) => ({ label: sourceLabel(u), href: u }));
 
@@ -74,7 +75,8 @@ export function ClubPage({ club }: { club: Club }) {
           { label: "All clubs", href: "/clubs" },
         ],
         image: heroPhoto,
-        logo: clubLogo(club.slug, club.name),
+        media: !heroPhoto && logo ? <CrestMedia logo={logo} /> : undefined,
+        logo: heroPhoto ? logo : undefined,
       }}
       facts={[
         { icon: Users, label: "Type", value: kindLabel },
@@ -85,7 +87,7 @@ export function ClubPage({ club }: { club: Club }) {
       faq={faq}
       sources={sources}
       related={[
-        ...siblings.map((c) => ({ label: c.name, href: `/clubs/${c.slug}`, text: `For ${c.serves}`, image: clubPhotos(c.slug)[0] })),
+        ...siblings.map((c) => ({ label: c.name, href: `/clubs/${c.slug}`, text: `For ${c.serves}`, image: clubPhotos(c.slug)[0] ?? crestPhoto(clubLogo(c.slug, c.name)) })),
         ...events.map((s) => ({ label: workName[s] ?? s, href: `/work/${s}`, text: "NUSSU event" })),
         { label: "All NUSSU clubs", href: "/clubs", text: "The 14 constituent clubs and how to join a CCA" },
         { label: "About NUSSU", href: "/about", text: "Who runs the Union this year." },

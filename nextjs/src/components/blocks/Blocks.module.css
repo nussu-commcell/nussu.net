@@ -557,6 +557,11 @@ a.feature:focus-visible,
   order: 2;
 }
 
+.splitSolo {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 860px;
+}
+
 .splitMedia {
   aspect-ratio: 5 / 4;
   border-radius: 20px;
@@ -1534,6 +1539,30 @@ a.feature:focus-visible,
 /* ---------- Hero stage (media instead of a photo) ---------- */
 .heroStage {
   background-color: var(--surface);
+}
+
+.heroMedia > img.heroCrest {
+  height: auto;
+  inset: 0;
+  margin: auto;
+  max-height: 56%;
+  max-width: 56%;
+  object-fit: contain;
+  position: absolute;
+  width: auto;
+}
+
+.relatedMediaContain {
+  align-items: center;
+  background-color: var(--surface);
+  display: flex;
+  justify-content: center;
+}
+
+.relatedMedia.relatedMediaContain img {
+  height: 62%;
+  object-fit: contain;
+  width: 62%;
 }
 
 /* ---------- Schedule (designed timeline) ----------
