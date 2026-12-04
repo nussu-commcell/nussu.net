@@ -159,7 +159,6 @@ export function EventsYear({ year }: { year: number }) {
                 title: WORK_NAMES[slug] ?? w.title.trim(),
                 text: `Mentioned in ${n} ${n === 1 ? "issue" : "issues"} in ${year}.`,
                 image: { ...photoForPath(`/work/${slug}`), alt: w.cover.alt },
-                chips: [{ label: "NUSSU event", tone: "orange" as const }],
                 href: `/work/${slug}`,
                 more: "Read more",
               };

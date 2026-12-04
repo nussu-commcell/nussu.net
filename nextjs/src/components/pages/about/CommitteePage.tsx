@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { telegramChannel } from "@/content/telegram";
 import type { ReactNode } from "react";
 import { Eye, GraduationCap, Landmark, UserPlus, Users, UserRound } from "lucide-react";
 import { FEEDBACK_URL } from "@/components/shell/data";
@@ -42,6 +43,7 @@ export function CommitteePage({ committee: c }: { committee: Committee }) {
   const siblings = relatedCommittees(c.slug);
   const [heroPhoto, secondPhoto] = committeePhotos(c.slug);
   const firstLink = c.links.find((l) => l.url.startsWith("http"));
+  const tg = telegramChannel("committee", c.slug);
   const events = c.events.filter((slug) => EVENT_LINES[slug]);
 
   const activity = (c.activity ?? []).map((a) => {
@@ -82,10 +84,17 @@ export function CommitteePage({ committee: c }: { committee: Committee }) {
         title: c.name,
         lead: <Rich text={firstSentence(c.intro)} />,
         chips: [{ label: isUnit ? "NUSSU unit" : "NUSSU committee", tone: "orange" }, ...(c.cell ? [c.cell] : []), c.short],
-        actions: [
-          ...(firstLink ? [{ label: firstLink.label, href: firstLink.url }] : []),
-          { label: "All committees", href: "/committees" },
-        ],
+        actions: tg
+          ? [
+              tg,
+              firstLink && !/t\.me\//.test(firstLink.url)
+                ? { label: firstLink.label, href: firstLink.url, variant: "outline" as const }
+                : { label: "All committees", href: "/committees", variant: "outline" as const },
+            ]
+          : [
+              ...(firstLink ? [{ label: firstLink.label, href: firstLink.url }] : []),
+              { label: "All committees", href: "/committees" },
+            ],
         image: heroPhoto,
         logo: c.logo ? { src: LOGO(c.logo), alt: `${c.name} logo` } : undefined,
       }}
@@ -109,7 +118,7 @@ export function CommitteePage({ committee: c }: { committee: Committee }) {
         <Split
           image={secondPhoto}
           title="Overview"
-          chips={[{ label: c.short, tone: "blue" }]}
+         
           points={c.facts.map((f) => <Rich key={f.text} text={f.text} />)}
         >
           <p>
@@ -140,7 +149,6 @@ export function CommitteePage({ committee: c }: { committee: Committee }) {
               title: EVENT_LINES[slug].label,
               text: EVENT_LINES[slug].text,
               image: { ...photoForPath(`/work/${slug}`), alt: `${EVENT_LINES[slug].label} at NUS` },
-              chips: [{ label: "Event", tone: "orange" as const }],
               href: `/work/${slug}`,
               more: "Read more",
             }))}

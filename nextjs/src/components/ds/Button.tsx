@@ -13,7 +13,7 @@ function ArrowRight() {
 /**
  * Pill button, the Linktree pill of the Navigation as a component.
  * Internal hrefs use next/link; "http", "mailto" and "tel" links are plain anchors (http opens a new tab).
- * `arrow` adds the right arrow icon. "dark" and "outlineDark" are for the orange CtaBanner (ink pill, blue on hover).
+ * `arrow` adds the right arrow icon. "dark" and "outlineDark" are for the orange CtaBanner: a white pill with orange text and a white outline (never ink on orange).
  */
 export function Button({
   href,

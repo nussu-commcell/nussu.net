@@ -4,6 +4,7 @@ import { clubs } from "@/content/clubs";
 import { colleges } from "@/content/colleges";
 import { committees } from "@/content/committees";
 import { halls } from "@/content/halls";
+import { FAQ_TOPICS } from "@/content/faq";
 import { houses } from "@/content/houses";
 import { work } from "@/content/work";
 import { SITE_URL } from "@/lib/site";
@@ -50,6 +51,7 @@ const entries: [string, number][] = [
   ...houses.map((h): [string, number] => [`/houses/${h.slug}`, 0.6]),
   ...colleges.map((c): [string, number] => [`/colleges/${c.slug}`, 0.6]),
   ...committees.map((c): [string, number] => [`/committees/${c.slug}`, 0.6]),
+  ...FAQ_TOPICS.map((t): [string, number] => [`/faq/${t.slug}`, 0.6]),
   // Events and posts
   ...work.map((w): [string, number] => [`/work/${w.slug}`, 0.6]),
   ...[2024, 2025, 2026].map((y): [string, number] => [`/events/${y}`, 0.6]),

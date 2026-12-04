@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { CalendarDays, Eye, Landmark, Megaphone, Target, UsersRound, Building2, Library } from "lucide-react";
 import { Block, FeatureGrid, Figure, GuideFrame, CentredHero, LogoTiles, MessageQuote, PHOTOS, PeopleGrid, Stats, ValueWords, type LogoTile } from "@/components/blocks";
-import { ASSOCIATES, CLUBS, COMMITTEES, HOLDERS, IMG, MESSAGE, MISSION, STATS, VISION, WORDS, type Club } from "@/components/about/data";
+import { ASSOCIATES, CLUBS, COMMITTEES, HOLDERS, IMG, MESSAGE, MISSION, STATS, VISION, WORDS, type Club, LOGO_CLEAN } from "@/components/about/data";
 import { HUB_GUIDES } from "@/content/guides";
 import { SITE_URL } from "@/lib/site";
 import { SEO, abs, orgRef, seoMetadata } from "@/lib/seo";
@@ -9,7 +9,7 @@ import { SEO, abs, orgRef, seoMetadata } from "@/lib/seo";
 const PATH = "/about";
 export const metadata: Metadata = seoMetadata(PATH);
 
-const tiles = (list: Club[]): LogoTile[] => list.map((c) => ({ name: c.name, src: IMG(c.img.file), href: c.href, fit: c.fit }));
+const tiles = (list: Club[]): LogoTile[] => list.map((c) => ({ name: c.name, src: LOGO_CLEAN(c.img.file), href: c.href, fit: "contain" }));
 const letter = MESSAGE.join("").replaceAll("<a href=", '<a target="_blank" rel="noopener noreferrer" href=');
 
 const aboutSchema = {

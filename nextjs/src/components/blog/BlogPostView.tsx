@@ -8,13 +8,15 @@ import styles from "./Blog.module.css";
 const center = { ["--framer-text-alignment" as string]: "center" };
 const right = { ["--framer-text-alignment" as string]: "right" };
 const ink = { ["--framer-text-color" as string]: "var(--token-2e55662e-d6bf-4329-b432-3c735e37723b, #111)" };
+/** Text on the orange category badge: white, never ink. */
+const onOrange = { ["--framer-text-color" as string]: "#ffffff" };
 
 function Badge({ text, right: r }: { text: string; right?: boolean }) {
   return (
     <div className={`${styles.postCategory} ${r ? styles.postCategoryRight : ""}`} data-section="Category">
       <div className={styles.badge} data-section="Background">
         <div className={styles.badgeText}>
-          <p className="p-1jkodg8" style={ink}>{text}</p>
+          <p className="p-1jkodg8" style={onOrange}>{text}</p>
         </div>
       </div>
     </div>
@@ -64,7 +66,7 @@ export function BlogPostView({ post }: { post: BlogPost }) {
           <div className={styles.category} data-section="Category">
             <div className={styles.badge} data-section="Background">
               <div className={styles.badgeText}>
-                <p className="p-1jkodg8" style={ink}>{post.category}</p>
+                <p className="p-1jkodg8" style={onOrange}>{post.category}</p>
               </div>
             </div>
           </div>

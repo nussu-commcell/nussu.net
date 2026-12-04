@@ -17,6 +17,8 @@
   --surface: #f1f1f0;
   --surface-hover: #e9e9e7;
   --orange-tint: #fdecd9;
+  /* Text and controls on an orange surface are always white, never ink (Edward, 4 Dec 2026). */
+  --on-orange: #ffffff;
   --blue-tint: #e3eaf2;
   --spring: linear(0, 0.0981, 0.2624, 0.4154, 0.5418, 0.6424, 0.7212, 0.7828, 0.8308, 0.8683, 0.8974, 0.9201, 0.9378, 0.9515, 0.9623, 0.9706, 0.9771, 0.9822, 0.9861, 0.9892, 0.9916, 0.9934, 0.9949, 0.996, 1);
   font-family: "Manrope", "Manrope Placeholder", sans-serif;
@@ -38,6 +40,10 @@
   width: 100%;
 }
 
+.blockAfterIntro {
+  padding-top: 48px;
+}
+
 .tint {
   background-color: var(--surface);
   margin-top: var(--rhythm);
@@ -51,6 +57,14 @@
   margin-top: var(--rhythm);
   padding-bottom: 112px;
   padding-top: 112px;
+}
+
+/* Two bands of the same tone in a row are one band: no white strip between them, and the gap between their contents
+ * is the page rhythm (the first band's bottom padding plus this top padding). */
+.tint + .tint,
+.dark + .dark {
+  margin-top: 0;
+  padding-top: calc(var(--rhythm) - 112px);
 }
 
 .wrap {
@@ -138,7 +152,7 @@
 
 .chip-orange {
   background-color: var(--orange);
-  color: var(--ink);
+  color: var(--on-orange);
 }
 
 .chip-blue {
@@ -445,6 +459,18 @@
   background-color: #fff;
 }
 
+.featureTop {
+  align-items: flex-start;
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.featureTopChips {
+  justify-content: flex-end;
+}
+
 .iconTile {
   align-items: center;
   background-color: var(--orange-tint);
@@ -506,19 +532,29 @@
   color: #c4c4c4;
 }
 
-.featureMore {
-  align-items: center;
-  color: var(--blue);
-  display: inline-flex;
-  font-size: 15px;
-  font-weight: 700;
-  gap: 8px;
-  margin-top: auto;
-  padding-top: 4px;
+.featureTitleLink {
+  align-items: flex-start;
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
 }
 
-.featureMore svg {
-  transition: transform 0.6s var(--spring);
+.featureGo {
+  color: var(--soft);
+  display: inline-flex;
+  flex: none;
+  margin-top: 2px;
+  transition: color 0.3s ease, transform 0.5s var(--spring);
+}
+
+@media (hover: hover) {
+  a.feature:hover .featureGo {
+    color: var(--orange);
+    transform: translateX(3px);
+  }
+  a.feature:hover .featureGo:has(svg.lucide-arrow-up-right) {
+    transform: translate(2px, -2px);
+  }
 }
 
 a.feature:focus-visible,
@@ -539,7 +575,7 @@ a.feature:focus-visible,
   a.feature:hover .featureTitle {
     color: var(--orange);
   }
-  a.feature:hover .featureMore svg {
+  a.feature:hover .featureGo svg {
     transform: translateX(4px);
   }
 }
@@ -684,7 +720,7 @@ a.feature:focus-visible,
   align-items: center;
   background-color: var(--orange);
   border-radius: 50%;
-  color: var(--ink);
+  color: var(--on-orange);
   display: flex;
   flex: none;
   height: 24px;
@@ -829,9 +865,9 @@ a.feature:focus-visible,
 }
 
 .cardMediaLogo img {
-  height: 62%;
+  height: 84%;
   object-fit: contain;
-  width: 62%;
+  width: 84%;
 }
 
 .cardChips {
@@ -886,12 +922,39 @@ a.feature:focus-visible,
   gap: 8px;
 }
 
+.cardGo {
+  align-items: center;
+  background-color: var(--orange);
+  border-radius: 999px;
+  bottom: 14px;
+  color: #fff;
+  display: flex;
+  height: 44px;
+  justify-content: center;
+  opacity: 0;
+  position: absolute;
+  right: 14px;
+  transform: translateY(6px) scale(0.9);
+  transition: opacity 0.3s ease, transform 0.5s var(--spring);
+  width: 44px;
+  z-index: 2;
+}
+
+a.card {
+  cursor: pointer;
+}
+
 @media (hover: hover) {
   a.card:hover .cardMedia img {
     transform: scale(1.05);
   }
   a.card:hover .cardTitle {
     color: var(--orange);
+  }
+  a.card:hover .cardGo,
+  a.card:focus-visible .cardGo {
+    opacity: 1;
+    transform: none;
   }
 }
 
@@ -961,12 +1024,16 @@ a.feature:focus-visible,
 @media (hover: hover) {
   a.channel:hover {
     background-color: var(--orange);
+    color: var(--on-orange);
   }
   a.channel:hover .channelIcon {
-    background-color: var(--ink);
+    background-color: var(--on-orange);
+    color: var(--orange);
   }
-  a.channel:hover .channelLabel {
-    color: var(--ink);
+  a.channel:hover .channelLabel,
+  a.channel:hover .channelValue,
+  a.channel:hover .channelArrow {
+    color: var(--on-orange);
   }
   a.channel:hover .channelArrow {
     opacity: 1;
@@ -999,7 +1066,7 @@ a.feature:focus-visible,
   align-items: center;
   background-color: var(--orange);
   border-radius: 12px;
-  color: var(--ink);
+  color: var(--on-orange);
   display: flex;
   height: 52px;
   justify-content: center;
@@ -1043,7 +1110,7 @@ a.feature:focus-visible,
 .cta {
   background-color: var(--orange);
   border-radius: 20px;
-  color: var(--ink);
+  color: var(--on-orange);
   display: grid;
   gap: 56px;
   grid-template-columns: minmax(0, 1fr);
@@ -1072,7 +1139,7 @@ a.feature:focus-visible,
 }
 
 .ctaLead {
-  color: rgba(17, 17, 17, 0.78);
+  color: rgba(255, 255, 255, 0.92);
   font-size: 20px;
   line-height: 1.6;
   margin: 0;
@@ -1198,9 +1265,10 @@ a.feature:focus-visible,
 @media (hover: hover) {
   .pill:hover {
     background-color: var(--orange);
+    color: var(--on-orange);
   }
   .pill:hover svg {
-    color: var(--ink);
+    color: var(--on-orange);
   }
 }
 
@@ -1309,6 +1377,10 @@ a.feature:focus-visible,
     padding-bottom: 88px;
     padding-top: 88px;
   }
+  .tint + .tint,
+  .dark + .dark {
+    padding-top: calc(var(--rhythm) - 88px);
+  }
   .h2,
   .ctaTitle {
     font-size: 38px;
@@ -1386,6 +1458,10 @@ a.feature:focus-visible,
   .dark {
     padding-bottom: 64px;
     padding-top: 64px;
+  }
+  .tint + .tint,
+  .dark + .dark {
+    padding-top: calc(var(--rhythm) - 64px);
   }
   .head {
     align-items: flex-start;
@@ -1545,8 +1621,8 @@ a.feature:focus-visible,
   height: auto;
   inset: 0;
   margin: auto;
-  max-height: 56%;
-  max-width: 56%;
+  max-height: 78%;
+  max-width: 78%;
   object-fit: contain;
   position: absolute;
   width: auto;
@@ -1560,9 +1636,9 @@ a.feature:focus-visible,
 }
 
 .relatedMedia.relatedMediaContain img {
-  height: 62%;
+  height: 84%;
   object-fit: contain;
-  width: 62%;
+  width: 84%;
 }
 
 /* ---------- Schedule (designed timeline) ----------
@@ -1801,10 +1877,12 @@ a.feature:focus-visible,
   a.schedLink:hover {
     background-color: var(--orange);
   }
+  a.schedLink:hover,
   a.schedLink:hover .schedMeta,
   a.schedLink:hover .schedMore,
-  a.schedLink:hover .schedMeta svg {
-    color: var(--ink);
+  a.schedLink:hover .schedMeta svg,
+  a.schedLink:hover .schedTitle {
+    color: var(--on-orange);
   }
 }
 
@@ -1871,7 +1949,7 @@ a.feature:focus-visible,
   align-items: center;
   background-color: var(--orange);
   border-radius: 50%;
-  color: var(--ink);
+  color: var(--on-orange);
   display: flex;
   font-size: 15px;
   font-weight: 700;
@@ -2077,5 +2155,41 @@ a.feature:focus-visible,
   }
   .postArrow {
     display: none;
+  }
+}
+
+/* ---------- Centred card grid: five cards as 3 + 2, the last row centred ---------- */
+.gridCentred {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+.gridCentred > li {
+  grid-column: span 2;
+}
+.gridCentred > li:nth-child(3n + 1):last-child {
+  grid-column: 3 / span 2;
+}
+.gridCentred > li:nth-child(3n + 1):nth-last-child(2) {
+  grid-column: 2 / span 2;
+}
+@media (min-width: 810px) and (max-width: 1279.98px) {
+  .gridCentred {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .gridCentred > li,
+  .gridCentred > li:nth-child(3n + 1):nth-last-child(2) {
+    grid-column: span 2;
+  }
+  .gridCentred > li:last-child:nth-child(odd) {
+    grid-column: 2 / span 2;
+  }
+}
+@media (max-width: 809.98px) {
+  .gridCentred {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .gridCentred > li,
+  .gridCentred > li:nth-child(3n + 1):last-child,
+  .gridCentred > li:nth-child(3n + 1):nth-last-child(2) {
+    grid-column: auto;
   }
 }

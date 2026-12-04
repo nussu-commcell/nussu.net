@@ -144,16 +144,11 @@ export default function HistoryPage() {
           image={PHOTOS.ragFlag}
           title="RAG & Flag"
           chips={[{ label: "Welfare Week 1957", tone: "orange", icon: Flag }]}
-          points={[
-            "In 1957 the 9th Student Union Executive Committee, led by President Frederick Samuel, planned the first Students' Welfare Week for November 1957.",
-            "The patron was Tunku Abdul Rahman, then Prime Minister of the Federation of Malaya.",
-            "The week included a forum on the student's role in society, a blood donation campaign, a mega concert, a Flag Day and a procession of floats through the city.",
-            "Flag Day proceeds went to the Singapore Association for the Deaf and Dumb, the Marymount Vocational School for Girls and a Johor project for children.",
-          ]}
           actions={[{ label: "RAG & Flag today", href: "/work/rag-flag" }]}
         >
           <p>
-            That grew into NUSSU RAG &amp; Flag, started in 1958 or 1959 depending on the source, and described by NUS as an annual signature orientation event since 1958. It supports the Community Chest. The project split into two events, Flag and Rag, in the 1980s. Rag Day stayed on campus from the 1980s, and in 2007 the Rag procession returned to the city.
+            It began as the Students&apos; Welfare Week in November 1957, with Tunku Abdul Rahman as patron and a Flag Day and a
+            procession of floats through the city. It grew into NUSSU RAG &amp; Flag, which still raises funds for charity every year.
           </p>
         </Split>
         <Stats
@@ -280,10 +275,12 @@ export default function HistoryPage() {
             { icon: Landmark, title: "Governance", text: "Oversight of orientation programmes, sponsorship guidelines, financial accountability and disciplinary proceedings." },
           ]}
         />
+      </Block>
+
+      <Block id="council">
         <Split
           reverse
           image={PHOTOS.council}
-          level={3}
           title="The Council"
           points={[
             "NUSSU calls itself a student-run institution that represents over 30,000 full-time NUS undergraduates, and says it does these three things in its own words.",

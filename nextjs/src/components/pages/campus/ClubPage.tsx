@@ -1,22 +1,15 @@
 import Link from "next/link";
-import { ClipboardList, GraduationCap, Landmark, Users } from "lucide-react";
+import { CalendarDays, ClipboardList, GraduationCap, Landmark, Users } from "lucide-react";
 import type { FaqEntry } from "@/components/ds";
 import { FEEDBACK_URL } from "@/components/shell/data";
-import { Block, Channels, CrestMedia, GuidePage, PHOTOS, PhotoCards, Points, Split, Steps, channelValue, photoForPath } from "@/components/blocks";
+import { Block, Channels, CrestMedia, FeatureGrid, GuidePage, PHOTOS, Points, Split, Steps, channelValue } from "@/components/blocks";
 import { clubLogo, clubPhotos, crestPhoto } from "@/components/pages/media";
 import { relatedClubs, type Club } from "@/content/clubs";
-import { workBySlug } from "@/content/work";
+import { clubEvents } from "@/content/club-events";
+import { telegramChannel } from "@/content/telegram";
 import { SITE_URL } from "@/lib/site";
 
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
-const workName: Record<string, string> = {
-  "rag-flag": "RAG & Flag",
-  "student-life-fair": "Student Life Fair",
-  "supernova": "Supernova",
-  "union-camp": "Union Camp",
-  "exam-welfare-pack": "Exam Welfare Pack",
-  "freshman-welfare-gift": "Freshman Welfare Gift",
-};
 const NUSYNC = "https://nusync.nus.edu.sg/club_signup";
 
 /** Source label: host and a short path, for the source pills. */
@@ -42,7 +35,9 @@ export function ClubPage({ club }: { club: Club }) {
     },
     { q: "How do I join?", a: club.join },
   ];
-  const events = club.events.filter((s) => workBySlug(s));
+  /** The club's own events (content/club-events.json, researched from its site, channel and news), never NUSSU-wide ones. */
+  const ownEvents = clubEvents(club.slug);
+  const tg = telegramChannel("club", club.slug);
   const siblings = relatedClubs(club.slug);
   const schema = {
     "@context": "https://schema.org",
@@ -70,10 +65,12 @@ export function ClubPage({ club }: { club: Club }) {
         title: club.name,
         lead: club.intro,
         chips: [{ label: kindLabel, tone: "orange" }, club.short, "NUSSU Council"],
-        actions: [
-          ...(site ? [{ label: site.label, href: site.url }] : [{ label: "NUSync sign-up", href: NUSYNC }]),
-          { label: "All clubs", href: "/clubs" },
-        ],
+        actions: tg
+          ? [tg, site ? { label: site.label, href: site.url, variant: "outline" as const } : { label: "NUSync sign-up", href: NUSYNC, variant: "outline" as const }]
+          : [
+              ...(site ? [{ label: site.label, href: site.url }] : [{ label: "NUSync sign-up", href: NUSYNC }]),
+              { label: "All clubs", href: "/clubs" },
+            ],
         image: heroPhoto,
         media: !heroPhoto && logo ? <CrestMedia logo={logo} /> : undefined,
         logo: heroPhoto ? logo : undefined,
@@ -88,7 +85,6 @@ export function ClubPage({ club }: { club: Club }) {
       sources={sources}
       related={[
         ...siblings.map((c) => ({ label: c.name, href: `/clubs/${c.slug}`, text: `For ${c.serves}`, image: clubPhotos(c.slug)[0] ?? crestPhoto(clubLogo(c.slug, c.name)) })),
-        ...events.map((s) => ({ label: workName[s] ?? s, href: `/work/${s}`, text: "NUSSU event" })),
         { label: "All NUSSU clubs", href: "/clubs", text: "The 14 constituent clubs and how to join a CCA" },
         { label: "About NUSSU", href: "/about", text: "Who runs the Union this year." },
       ]}
@@ -102,27 +98,28 @@ export function ClubPage({ club }: { club: Club }) {
     >
       {club.facts.length > 0 && (
         <Block id="what-it-does">
-          <Split image={secondPhoto} title="What it does" chips={[{ label: club.short, tone: "blue" }]} points={club.facts.map((f) => f.text)} />
+          <Split image={secondPhoto} title="What it does" points={club.facts.map((f) => f.text)} />
         </Block>
       )}
 
-      {(club.flagship.length > 0 || events.length > 0) && (
-        <Block id="events" title="Events" tone="tint" intro={club.flagship.length > 0 ? undefined : `NUSSU events the ${club.short} takes part in.`}>
-          {club.flagship.length > 0 && <Points columns={club.flagship.length > 2 ? 2 : 1} items={club.flagship.map((f) => f.text)} />}
-          {events.length > 0 && (
-            <PhotoCards
-              columns={events.length === 1 ? 3 : events.length >= 3 ? 3 : 2}
-              items={events.map((s) => ({
-                title: workName[s] ?? s,
-                image: photoForPath(`/work/${s}`),
-                chips: [{ label: "NUSSU event", tone: "orange" as const }],
-                href: `/work/${s}`,
-                more: "Read more",
-              }))}
-            />
-          )}
+      {ownEvents.length > 0 ? (
+        <Block id="events" title="Events" tone="tint">
+          <FeatureGrid
+            columns={ownEvents.length === 4 ? 2 : 3}
+            items={ownEvents.map((ev) => ({
+              icon: CalendarDays,
+              title: ev.name,
+              text: ev.text,
+              chips: ev.when ? [{ label: ev.when, tone: "soft" as const }] : undefined,
+              href: ev.href ?? undefined,
+            }))}
+          />
         </Block>
-      )}
+      ) : club.flagship.length > 0 ? (
+        <Block id="events" title="Events" tone="tint">
+          <Points columns={club.flagship.length > 2 ? 2 : 1} items={club.flagship.map((f) => f.text)} />
+        </Block>
+      ) : null}
 
       <Block id="join" title="How to join">
         <Steps

@@ -2,15 +2,15 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { Bath, BookOpen, Building2, ClipboardList, Flag, HandHelping, Trophy, Tent, UtensilsCrossed } from "lucide-react";
 import type { FaqEntry } from "@/components/ds";
-import { Block, Callout, FeatureGrid, GuidePage, LOGO, PHOTOS, PhotoCards, Split, Stats, Steps } from "@/components/blocks";
-import { ASSOCIATES } from "@/components/about/data";
+import { Block, Callout, FeatureGrid, GuidePage, PHOTOS, PhotoCards, Split, Stats, Steps } from "@/components/blocks";
+import { ASSOCIATES, LOGO_CLEAN } from "@/components/about/data";
 import { pageMeta } from "@/components/pages/freshman/meta";
 import { NUSSU_ABOUT, OSA_OPTIONS, halls, plainIntro } from "@/content/halls";
 import { SITE_URL } from "@/lib/site";
 
 const PATH = "/halls";
 
-import { residencePhotos } from "@/components/pages/media";
+import { residencePhotos, shortChip } from "@/components/pages/media";
 export const metadata: Metadata = pageMeta({
   label: "Halls",
   description: "The six NUS halls of residence on the NUSSU Council: Eusoff, Kent Ridge, King Edward VII, Raffles, Sheares and Temasek, and how to apply.",
@@ -28,7 +28,7 @@ const faq: FaqEntry[] = [
 
 const crest = (name: string) => {
   const a = ASSOCIATES.find((x) => x.name === name);
-  return a ? { src: LOGO(a.img.file), alt: `${name} logo` } : undefined;
+  return a ? { src: LOGO_CLEAN(a.img.file), alt: `${name} logo` } : undefined;
 };
 
 export default function HallsPage() {
@@ -115,7 +115,7 @@ export default function HallsPage() {
             text: plainIntro(h.intro),
             image: residencePhotos(h.slug)[0],
             logo: residencePhotos(h.slug)[0] ? undefined : crest(h.name),
-            chips: ["Hall of residence", h.short],
+            chips: shortChip(h.name, h.short),
             href: `/halls/${h.slug}`,
             more: "Hall page",
           }))}

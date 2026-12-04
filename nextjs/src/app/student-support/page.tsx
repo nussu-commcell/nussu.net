@@ -268,7 +268,6 @@ export default function StudentSupportPage() {
               text: "Two semesters and a special term.",
               href: "/academic-calendar",
               more: "Academic calendar",
-              chips: [{ label: "Guide", tone: "orange" }],
             },
             {
               image: PHOTOS.library,
@@ -276,7 +275,6 @@ export default function StudentSupportPage() {
               text: "Free packs for students, sent to the 10 major faculties to hand out.",
               href: "/welfare",
               more: "Welfare",
-              chips: [{ label: "NUSSU", tone: "orange" }],
             },
           ]}
         />

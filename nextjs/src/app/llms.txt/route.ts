@@ -1,3 +1,4 @@
+import { FAQ_TOPICS } from "@/content/faq";
 import { SITE_URL } from "@/lib/site";
 
 export const dynamic = "force-static";
@@ -38,6 +39,7 @@ const guides: [string, string, string][] = [
   ["FAQ", "/faq", "Answers about NUSSU, the Council, funds and events."],
   ["Get Involved", "/get-involved", "Volunteer and join committees."],
 ];
+const faq: [string, string, string][] = FAQ_TOPICS.map((t) => [`FAQ: ${t.name}`, `/faq/${t.slug}`, t.blurb]);
 const line = ([t, p, d]: [string, string, string]) => `- [${t}](${SITE_URL}${p === "/" ? "" : p}): ${d}`;
 
 export function GET() {
@@ -58,6 +60,10 @@ ${events.map(line).join("\n")}
 ## Guides
 
 ${guides.map(line).join("\n")}
+
+## FAQ topics
+
+${faq.map(line).join("\n")}
 
 ## Contact
 

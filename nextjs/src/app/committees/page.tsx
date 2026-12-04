@@ -1,14 +1,16 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { Building2, CalendarClock, Handshake, Globe, Laptop, Landmark, Sparkles, UsersRound, Video, type LucideIcon } from "lucide-react";
+import { Building2, CalendarClock, Handshake, Globe, Laptop, Landmark, Sparkles, UsersRound, type LucideIcon } from "lucide-react";
 import { committees } from "@/content/committees";
 import { SITE_URL } from "@/lib/site";
+import { LOGO_CLEAN } from "@/components/about/data";
 import { ABOUT_CRUMB, HOME_CRUMB } from "@/components/pages/about/data";
 import { pageMetadata, titleFor } from "@/components/pages/about/meta";
 import { faqEntries } from "@/components/pages/about/rich";
-import { Block, Callout, Channels, FeatureGrid, GuidePage, LOGO, PHOTOS, PhotoCards, Points, Split, Stats } from "@/components/blocks";
+import { Block, Callout, Channels, FeatureGrid, GuidePage, PHOTOS, PhotoCards, Points, Split, Stats } from "@/components/blocks";
 
 const PATH = "/committees";
+const VPC_LOGO = "wJZMN85VIEKkJxzzSfOa2AdiI.jpg";
 const crumbs = [HOME_CRUMB, ABOUT_CRUMB, { label: "Committees" }];
 
 export const metadata: Metadata = pageMetadata({
@@ -32,17 +34,6 @@ const faq = faqEntries([
   { q: "Who leads the committees?", a: "The Executive Committee, led by the President. Names and mailboxes are on the [About page](/about) and change each year. The Communications Director oversees The Ridge and the Videography & Photography Committee." },
   { q: "How do I join one?", a: "Follow the committee on Instagram for its call, and see [Get involved](/get-involved) for every way into NUSSU." },
 ]);
-
-const positions = [
-  "President",
-  "Vice President (Internal)",
-  "Vice President (External)",
-  "Student Life Secretary",
-  "General Secretary",
-  "Communications Secretary",
-  "Financial Secretary",
-  "Student Welfare Secretary",
-];
 
 const committeeList = committees.filter((c) => c.kind === "NUSSU committee");
 const unitList = committees.filter((c) => c.kind === "NUSSU unit");
@@ -79,8 +70,7 @@ export default function CommitteesPage() {
         eyebrow: "About",
         title: "NUSSU Committees",
         lead: "The students behind the events, welfare projects, sponsor perks, magazine and student programmes you see across NUS.",
-        chips: ["NUSSU committee", "NUSSU unit", "Welfare Cell", "Student Life Cell", "External Cell"],
-        actions: [
+                actions: [
           { label: "Get involved", href: "/get-involved" },
           { label: "About NUSSU", href: "/about", variant: "outline" },
         ],
@@ -110,19 +100,26 @@ export default function CommitteesPage() {
     >
       <Block id="the-committees" title="Committees">
         <PhotoCards
-          columns={2}
-          items={committeeList.map((c) => ({
-            title: c.name,
-            text: firstSentence(c.intro),
-            logo: c.logo ? { src: LOGO(c.logo), alt: `${c.name} logo` } : undefined,
-            chips: [{ label: c.kind, tone: "orange" as const }, { label: c.cell ?? c.kind, tone: "light" as const }],
-            href: `/committees/${c.slug}`,
-            more: c.short,
-          }))}
+          columns={3}
+          centred
+          items={[
+            ...committeeList.map((c) => ({
+              title: c.name,
+              text: firstSentence(c.intro),
+              logo: c.logo ? { src: LOGO_CLEAN(c.logo), alt: `${c.name} logo` } : undefined,
+              chips: c.cell ? [{ label: c.cell, tone: "light" as const }] : undefined,
+              href: `/committees/${c.slug}`,
+              more: c.short,
+            })),
+            {
+              title: "NUSSU Videography & Photography Committee",
+              text: "The Videography & Photography Committee, VPC, is overseen by the Communications Director. Find it on Instagram at @nussuvpc.",
+              logo: { src: LOGO_CLEAN(VPC_LOGO), alt: "NUSSU Videography & Photography Committee logo" },
+              href: "https://www.instagram.com/nussuvpc",
+              more: "@nussuvpc",
+            },
+          ]}
         />
-        <Callout tone="info" icon={Video} title="A fifth committee" action={{ label: "@nussuvpc", href: "https://www.instagram.com/nussuvpc/", variant: "outline" }}>
-          A fifth committee, Videography &amp; Photography, is listed on the About page. Follow it on Instagram at @nussuvpc.
-        </Callout>
       </Block>
 
       <Block id="units" title="Units" intro="NUSSU Communications has confirmed these six units as part of the Union. They run their own programmes alongside the committees." tone="tint">
@@ -130,7 +127,7 @@ export default function CommitteesPage() {
           items={unitList.map((c) => ({
             icon: UNIT_ICON[c.slug] ?? Sparkles,
             title: c.name,
-            chips: [{ label: c.kind, tone: "blue" as const }, ...(c.cell ? [{ label: c.cell, tone: "light" as const }] : [])],
+            chips: c.cell ? [{ label: c.cell, tone: "light" as const }] : undefined,
             text: firstSentence(c.intro),
             href: `/committees/${c.slug}`,
             more: c.short,
@@ -193,27 +190,6 @@ export default function CommitteesPage() {
             },
           ]}
         />
-      </Block>
-
-      <Block id="who-leads">
-        <Split
-          reverse
-          image={PHOTOS.explainer5}
-          portrait
-          title="Who leads"
-          points={[
-            "Eight Exco Representatives are elected by the Council to the constitutional positions.",
-            "Names and mailboxes are on the About page and change each year.",
-            "The About page lists the Student Life office as Student Life Secretary.",
-            "BizCom sits under the External Cell.",
-          ]}
-          actions={[{ label: "About NUSSU", href: "/about" }]}
-        >
-          <p>
-            Every other Exco Representative serves the undergraduates in their portfolio, and acts as the link between their constituent club and NUSSU Exco.
-          </p>
-        </Split>
-        <Points columns={2} items={positions} />
       </Block>
 
       <Block id="elections" title="Elections" tone="tint">

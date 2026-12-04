@@ -10,7 +10,7 @@ import { SITE_URL } from "@/lib/site";
 
 const PATH = "/houses";
 
-import { residenceLogo, residencePhotos } from "@/components/pages/media";
+import { residenceLogo, residencePhotos, shortChip } from "@/components/pages/media";
 export const metadata: Metadata = pageMeta({
   label: "NUS Houses",
   description: "The four NUS Houses, Helix, LightHouse, Pioneer and Valour: how a House differs from a hall and a college, and how to apply.",
@@ -103,7 +103,7 @@ export default function HousesPage() {
             text: `${plainIntro(h.intro)} ${pages[i].text}`,
             image: residencePhotos(h.slug)[0],
             logo: residencePhotos(h.slug)[0] ? undefined : residenceLogo(h.name),
-            chips: h.short === h.name ? ["House"] : ["House", h.short],
+            chips: shortChip(h.name, h.short),
             href: `/houses/${h.slug}`,
             more: "House page",
           }))}

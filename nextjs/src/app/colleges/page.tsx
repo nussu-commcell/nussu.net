@@ -2,8 +2,8 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { BedDouble, BookOpen, Bath, ClipboardList, GraduationCap, School, UtensilsCrossed, Users } from "lucide-react";
 import type { FaqEntry } from "@/components/ds";
-import { Block, FeatureGrid, GuidePage, LOGO, LogoWall, PHOTOS, PhotoCards, Split, Steps } from "@/components/blocks";
-import { ASSOCIATES } from "@/components/about/data";
+import { Block, FeatureGrid, GuidePage, LogoWall, PHOTOS, PhotoCards, Split, Steps } from "@/components/blocks";
+import { ASSOCIATES, LOGO_CLEAN } from "@/components/about/data";
 import { pageMeta } from "@/components/pages/freshman/meta";
 import { NUSSU_ABOUT, OSA_OPTIONS, halls, plainIntro } from "@/content/halls";
 import { colleges } from "@/content/colleges";
@@ -11,7 +11,7 @@ import { SITE_URL } from "@/lib/site";
 
 const PATH = "/colleges";
 
-import { residencePhotos } from "@/components/pages/media";
+import { residencePhotos, shortChip } from "@/components/pages/media";
 export const metadata: Metadata = pageMeta({
   label: "Colleges",
   description: "The five NUS residential colleges on the NUSSU Council: CAPT, RC4, Tembusu, Ridge View and Acacia, and how a college differs from a hall.",
@@ -27,7 +27,7 @@ const faq: FaqEntry[] = [
 
 const crest = (name: string) => {
   const a = ASSOCIATES.find((x) => x.name === name);
-  return a ? { src: LOGO(a.img.file), alt: `${name} logo` } : undefined;
+  return a ? { src: LOGO_CLEAN(a.img.file), alt: `${name} logo` } : undefined;
 };
 
 export default function CollegesPage() {
@@ -99,7 +99,7 @@ export default function CollegesPage() {
             text: plainIntro(c.intro),
             image: residencePhotos(c.slug)[0],
             logo: residencePhotos(c.slug)[0] ? undefined : crest(c.name),
-            chips: ["Residential college", c.short],
+            chips: shortChip(c.name, c.short),
             href: `/colleges/${c.slug}`,
             more: "College page",
           }))}

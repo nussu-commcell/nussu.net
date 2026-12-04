@@ -2,7 +2,7 @@ import Link from "next/link";
 import { CalendarDays, Globe, HandCoins, Landmark, Laptop, Lightbulb, Music, Palette, Trophy, Users, Video } from "lucide-react";
 import type { FaqEntry } from "@/components/ds";
 import { Block, Callout, FeatureGrid, GuidePage, PHOTOS, PhotoCards, Split, Stats, Steps } from "@/components/blocks";
-import { clubLogo } from "@/components/pages/media";
+import { clubLogo, shortChip } from "@/components/pages/media";
 import { clubs } from "@/content/clubs";
 import { SITE_URL } from "@/lib/site";
 
@@ -27,11 +27,11 @@ const faq: FaqEntry[] = [
 const faculty = clubs.filter((c) => c.kind === "faculty club");
 const open = clubs.filter((c) => c.kind === "open club");
 
-const card = (c: (typeof clubs)[number], kind: string) => ({
+const card = (c: (typeof clubs)[number]) => ({
   title: c.name,
   text: `For ${c.serves}.`,
   logo: clubLogo(c.slug, c.name),
-  chips: [{ label: kind, tone: "orange" as const }, { label: c.short, tone: "light" as const }],
+  chips: shortChip(c.name, c.short),
   href: `/clubs/${c.slug}`,
   more: "Club page",
 });
@@ -130,7 +130,7 @@ export function ClubsHub() {
           </>
         }
       >
-        <PhotoCards columns={3} items={faculty.map((c) => card(c, "Faculty club"))} />
+        <PhotoCards columns={3} items={faculty.map(card)} />
       </Block>
 
       <Block
@@ -139,7 +139,7 @@ export function ClubsHub() {
         tone="tint"
         intro="Four constituent clubs are open to any student rather than tied to a faculty. Membership is optional, and the Students' Political Association is open to Singapore citizens."
       >
-        <PhotoCards columns={4} items={open.map((c) => card(c, "Open club"))} />
+        <PhotoCards columns={4} items={open.map(card)} />
       </Block>
 
       <Block id="exco-reps">

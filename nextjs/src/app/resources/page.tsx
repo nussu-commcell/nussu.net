@@ -15,7 +15,6 @@ const SERVICES: CardItem[] = [
   {
     title: "Resilience Fund",
     logo: F("RXr0ONrulxE4mFFubdUl2srRFAs.png"),
-    chips: [{ label: "Fund", tone: "soft" }],
     text: "Up to $400 for online course certifications.",
     href: `${FOLDER}/Resilience%20Fund?csf=1&web=1&e=z11R82`,
     more: "Open folder",
@@ -31,7 +30,6 @@ const SERVICES: CardItem[] = [
   {
     title: "Council Funding",
     logo: F("ulz1ajlgeffmi2UI0dtMTZfMN8.png"),
-    chips: [{ label: "Fund", tone: "soft" }],
     text: "Up to $1,500 for student-led initiatives.",
     href: `${FOLDER}/Council%20funding?csf=1&web=1&e=mmJPpd`,
     more: "Open folder",
@@ -39,7 +37,6 @@ const SERVICES: CardItem[] = [
   {
     title: "Students' Fund",
     logo: F("KyocS81SLWN52YSWDUjzXm38a8.png"),
-    chips: [{ label: "Fund", tone: "soft" }],
     text: "$300 to $1,000 in financial support for students.",
     href: `${FOLDER}/Students%27%20Fund?csf=1&web=1&e=iRCGVG`,
     more: "Open folder",
