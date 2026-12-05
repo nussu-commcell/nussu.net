@@ -3,10 +3,6 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   trailingSlash: false,
   images: { unoptimized: true },
-  async rewrites() {
-    // The standalone campus tour page (plain HTML, not from Framer) keeps its URL.
-    return [{ source: "/campus-tour", destination: "/campus-tour.html" }];
-  },
   async redirects() {
     return [
       // Old Netlify _redirects: bogus nested paths from Framer's relative links.

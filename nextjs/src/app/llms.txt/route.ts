@@ -11,7 +11,7 @@ const pages: [string, string, string][] = [
   ["Freshman", "/freshman", "Freshman orientation 2026: camps, FOP, RAG & Flag, Student Life Fair, Open House Student Village."],
   ["FOP", "/fop", "Orientation finder for freshman orientation projects."],
   ["YIH Reopening", "/yih-reopening", "Yusof Ishak House reopening on 15 October 2025."],
-  ["Campus Tour", "/campus-tour", "Virtual campus tour of NUS."],
+  ["Campus Tour", "/campus-tour", "Book a student-led NUS campus tour, blackout dates and visitor rules."],
 ];
 const events: [string, string, string][] = [
   ["RAG & Flag", "/work/rag-flag", "Annual charity event: Flag Day fundraising and RAG Day performances."],
