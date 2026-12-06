@@ -167,7 +167,7 @@ export const ogImagePath = (title: string, eyebrow: string) => `/og?title=${enco
 
 export const OG_SIZE = { width: 1200, height: 630 };
 
-type Img = { url: string; width: number; height: number; alt: string };
+type Img = { url: string; width: number; height: number; alt: string; type?: string };
 
 /** Metadata for one route: title, description, canonical, Open Graph and Twitter. `image` overrides the generated one (work covers). */
 export function seoMetadata(path: string, image?: Img): Metadata {
@@ -178,7 +178,7 @@ export function seoMetadata(path: string, image?: Img): Metadata {
     description: e.description,
     alternates: { canonical: path },
     openGraph: { type: "website", siteName: SITE_NAME, title: e.title, description: e.description, url: path, images: [img] },
-    twitter: { card: "summary_large_image", title: e.title, description: e.description, images: [{ url: img.url, alt: img.alt }] },
+    twitter: { card: "summary_large_image", title: e.title, description: e.description, images: [{ url: img.url, alt: img.alt, ...(img.type ? { type: img.type } : {}) }] },
   };
 }
 
