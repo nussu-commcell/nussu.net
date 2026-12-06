@@ -65,5 +65,5 @@ const entries: [string, number][] = [
 const issueDate = new Map(posts.map((p) => [`/blog/${p.slug}`, p.iso]));
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return entries.map(([path, priority]) => ({ url: path === "/" ? SITE_URL : `${SITE_URL}${path}`, priority, lastModified: issueDate.get(path) }));
+  return entries.map(([path, priority]) => ({ url: path === "/" ? `${SITE_URL}/` : `${SITE_URL}${path}`, priority, lastModified: issueDate.get(path) }));
 }

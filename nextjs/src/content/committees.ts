@@ -330,7 +330,7 @@ export const committees: Committee[] = [
     sources: [ABOUT, ...[ "040324", "250324", "010424", "080424", "270125", "170325", "280126", "230326", "080724", "090625", "150626"].map(bc), "Telegram NUSSU ISR Channel, Aug 2024 to Oct 2026"],
     todo: ["Which cell ISR sits under"],
     seo: {
-      title: "NUSSU International Students' Relations",
+      title: "NUS ISR: International Students",
       description: "International Students' Relations (ISR) is the NUSSU body behind the Buddy Programme, Culture Connect and the Global Cultural Festival.",
     },
     verified: false,
@@ -420,7 +420,7 @@ export const committees: Committee[] = [
     sources: [ABOUT, ...["010424", "240325", "230226", "041124", "101125"].map(bc)],
     todo: ["Socials"],
     seo: {
-      title: "NUSSU Alumni Relations Unit (ARCEU)",
+      title: "NUSSU Alumni Relations (ARCEU)",
       description: "The Alumni Relations & Community Engagement Unit (ARCEU) connects NUS students with alumni and the community, in NUSSU's External Cell.",
     },
     verified: false,
@@ -459,7 +459,7 @@ export const committees: Committee[] = [
     sources: [ABOUT, ...["170225", "041124"].map(bc)],
     todo: ["Socials", "Other events (only one found in the emails)"],
     seo: {
-      title: "NUSSU Global Relations Unit (GRU)",
+      title: "NUSSU Global Relations (GRU)",
       description: "The Global Relations Unit (GRU) leads NUSSU's global engagement and student leader exchanges, in the External Cell.",
     },
     verified: false,
