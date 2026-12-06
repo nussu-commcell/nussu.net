@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Activity, Gauge, Image as ImageIcon, Megaphone, ShieldCheck, UserX, Layers } from "lucide-react";
+import { Activity, BarChart3, Gauge, MousePointerClick, Image as ImageIcon, Megaphone, ShieldCheck, UserX, Layers } from "lucide-react";
 import { ADDRESS, FEEDBACK_URL } from "@/components/shell/data";
 import { HOME_CRUMB } from "@/components/pages/about/data";
 import { pageMetadata, titleFor } from "@/components/pages/about/meta";
@@ -38,7 +38,7 @@ export default function PrivacyPage() {
       facts={[
         { icon: UserX, label: "Accounts, sign-in and forms", value: "None" },
         { icon: ShieldCheck, label: "Personal details asked on this site", value: "None" },
-        { icon: Layers, label: "Other services loaded", value: "Four, listed below" },
+        { icon: Layers, label: "Other services loaded", value: "Six, listed below" },
       ]}
       related={[
         { label: "Accessibility", href: "/accessibility", text: "How the site works for everyone, and what to report." },
@@ -54,7 +54,7 @@ export default function PrivacyPage() {
               body: (
                 <>
                   <P t="nussu.net is the website of the National University of Singapore Students' Union (NUSSU). It has no accounts, no sign-in and no forms. NUSSU does not ask you for your name, email address or any other personal details on this site." />
-                  <P t="The site does load a few services from other companies: Google Analytics, Cloudflare Web Analytics, Google AdSense and embedded Instagram posts. They can collect technical information about your visit. This page lists them." />
+                  <P t="The site does load a few services from other companies: Google Analytics, Cloudflare Web Analytics, Microsoft Clarity, PostHog, Google AdSense and embedded Instagram posts. They can collect technical information about your visit. This page lists them." />
                   <P t="This page describes how the site works in plain words. It is not legal advice." />
                 </>
               ),
@@ -88,6 +88,18 @@ export default function PrivacyPage() {
                         text: "Measures page loads and site speed. Cloudflare describes it as privacy-first and says it does not use cookies.",
                       },
                       {
+                        icon: MousePointerClick,
+                        title: "Microsoft Clarity",
+                        chips: [{ label: "Microsoft", tone: "orange" }],
+                        text: "Records how visitors scroll and click, as heatmaps and session replays, so we can see where a page is hard to use. Text you type into fields is masked. It sets cookies, such as one named _clck.",
+                      },
+                      {
+                        icon: BarChart3,
+                        title: "PostHog",
+                        chips: [{ label: "PostHog", tone: "orange" }],
+                        text: "Counts page views and records session replays and page errors, so we can fix broken pages. Text you type into fields is masked and form contents are not sent. It sets a cookie that starts with ph_.",
+                      },
+                      {
                         icon: Megaphone,
                         title: "Google AdSense",
                         chips: [{ label: "Google", tone: "orange" }],
@@ -101,14 +113,14 @@ export default function PrivacyPage() {
                       },
                     ]}
                   />
-                  <P t="Google and Cloudflare run their services in many countries, so data about your visit can be processed outside Singapore. Each company sets how long it keeps its data. Read their own policies for the details." />
+                  <P t="Google, Cloudflare, Microsoft and PostHog run their services in many countries, so data about your visit can be processed outside Singapore. Each company sets how long it keeps its data. Read their own policies for the details." />
                 </>
               ),
             },
             {
               title: "Cookies",
               body: (
-                <P t="Cookies are small files your browser keeps for a website. On this site they come from Google Analytics, Google AdSense and Instagram embeds. The site does not show a cookie banner at the moment, so use the choices in the next section if you want to limit them." />
+                <P t="Cookies are small files your browser keeps for a website. On this site they come from Google Analytics, Microsoft Clarity, PostHog, Google AdSense and Instagram embeds. The site does not show a cookie banner at the moment, so use the choices in the next section if you want to limit them." />
               ),
             },
             {
@@ -132,7 +144,7 @@ export default function PrivacyPage() {
               body: (
                 <>
                   <P t="Some links leave this site: NUSSU's Instagram, Telegram, TikTok and LinkedIn pages, the Microsoft Forms feedback form, and SharePoint documents with funding rules. Each has its own privacy policy, and NUSSU does not control what they collect." />
-                  <P t="Policies: [Google](https://policies.google.com/privacy), [Google cookies](https://policies.google.com/technologies/cookies), [Cloudflare](https://www.cloudflare.com/privacypolicy/), [Instagram](https://help.instagram.com/519522125107875) and [Microsoft](https://privacy.microsoft.com/en-us/privacystatement)." />
+                  <P t="Policies: [Google](https://policies.google.com/privacy), [Google cookies](https://policies.google.com/technologies/cookies), [Cloudflare](https://www.cloudflare.com/privacypolicy/), [Instagram](https://help.instagram.com/519522125107875), [Microsoft](https://privacy.microsoft.com/en-us/privacystatement) and [PostHog](https://posthog.com/privacy)." />
                   <P t="In Singapore, the Personal Data Protection Act 2012 sets rules for organisations that collect personal data. You can ask NUSSU what it holds about you by writing to the address below." />
                 </>
               ),
