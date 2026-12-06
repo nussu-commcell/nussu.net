@@ -99,7 +99,7 @@
   margin-top: 12px;
 }
 
-.answer a {
+.answer a:not([class]) {
   color: var(--token-344c1d07-4a95-4174-b644-c53d4db8840d, #003d7c);
   text-decoration: underline;
   text-decoration-thickness: 1px;
@@ -108,7 +108,7 @@
 }
 
 @media (hover: hover) {
-  .answer a:hover {
+  .answer a:not([class]):hover {
     color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
   }
 }

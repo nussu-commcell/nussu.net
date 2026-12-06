@@ -26,7 +26,7 @@
   overflow-wrap: anywhere;
 }
 
-.value a {
+.value a:not([class]) {
   color: inherit;
   text-decoration: underline;
   text-decoration-thickness: 1px;
@@ -35,7 +35,7 @@
 }
 
 @media (hover: hover) {
-  .value a:hover {
+  .value a:not([class]):hover {
     color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
   }
 }
