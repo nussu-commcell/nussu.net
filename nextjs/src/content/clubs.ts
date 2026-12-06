@@ -311,7 +311,7 @@ export const clubs: Club[] = [
     ],
     "verified": false,
     "seo": {
-      "title": "Dental Club (NUS)",
+      "title": "NUS Dental Club: Faculty of Dentistry Students' Club",
       "description": "The Dental Club is the NUSSU constituent club of the Faculty of Dentistry."
     },
     "updated": "2026-12-03"
@@ -396,8 +396,8 @@ export const clubs: Club[] = [
     ],
     "verified": false,
     "seo": {
-      "title": "Law Club (NUS)",
-      "description": "The Law Club is the NUSSU constituent club of the Faculty of Law."
+      "title": "NUS Law Club: Faculty of Law Students' Club",
+      "description": "The NUS Law Club is the NUSSU constituent club of the Faculty of Law: its camps, events, channels and how to get involved."
     },
     "updated": "2026-12-03"
   },
