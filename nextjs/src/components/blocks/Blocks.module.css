@@ -359,8 +359,8 @@
   overflow-wrap: anywhere;
 }
 
-.factValue a,
-.textLinks a {
+.factValue a:not([class]),
+.textLinks a:not([class]) {
   color: inherit;
   text-decoration: underline;
   text-decoration-thickness: 1px;
@@ -369,8 +369,8 @@
 }
 
 @media (hover: hover) {
-  .factValue a:hover,
-  .textLinks a:hover {
+  .factValue a:not([class]):hover,
+  .textLinks a:not([class]):hover {
     color: var(--orange);
   }
 }
@@ -654,12 +654,12 @@ a.feature:focus-visible,
   margin: 0;
 }
 
-.body a,
-.featureText a,
-.stepText a,
-.timeText a,
-.point a,
-.calloutBody a {
+.body a:not([class]),
+.featureText a:not([class]),
+.stepText a:not([class]),
+.timeText a:not([class]),
+.point a:not([class]),
+.calloutBody a:not([class]) {
   color: var(--blue);
   text-decoration: underline;
   text-decoration-thickness: 1px;
@@ -667,18 +667,18 @@ a.feature:focus-visible,
   transition: color 0.2s cubic-bezier(0.12, 0.23, 0.5, 1);
 }
 
-.dark .body a,
-.dark .featureText a {
+.dark .body a:not([class]),
+.dark .featureText a:not([class]) {
   color: var(--ground);
 }
 
 @media (hover: hover) {
-  .body a:hover,
-  .featureText a:hover,
-  .stepText a:hover,
-  .timeText a:hover,
-  .point a:hover,
-  .calloutBody a:hover {
+  .body a:not([class]):hover,
+  .featureText a:not([class]):hover,
+  .stepText a:not([class]):hover,
+  .timeText a:not([class]):hover,
+  .point a:not([class]):hover,
+  .calloutBody a:not([class]):hover {
     color: var(--orange);
   }
 }
