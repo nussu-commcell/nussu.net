@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
 import type { BlogPost } from "@/content/blog";
 import { shortDate } from "@/content/blog";
-import { OG_SIZE, SEO, abs, ogImagePath, orgRef } from "./seo";
+import { blogOgUrl } from "./blog-og";
+import { OG_SIZE, SEO, abs, orgRef } from "./seo";
 import { SITE_NAME, pageTitle } from "./site";
 
-const ogFor = (post: BlogPost) => {
-  const title = `${post.label ? `${post.label}, ` : ""}${shortDate(post.iso)}`;
-  return { url: ogImagePath(title, "NUS This Week"), ...OG_SIZE, alt: `${post.title}, NUSSU` };
-};
+/** Link preview: a real NUS photo with the NUSSU logo (public/og/blog/*.jpg, made by scripts/og-blog.mjs). */
+const ogFor = (post: BlogPost) => ({ url: blogOgUrl(post), ...OG_SIZE, type: "image/jpeg", alt: `${post.title}, NUSSU` });
 
 /** Title tag: "NUS This Week, 7 Oct 2024 | NUS Students' Union (NUSSU)" (under 60 characters). The 8 posts that were
  * already live keep the topical titles and descriptions written for them in seo.ts. */
