@@ -48,6 +48,12 @@ Contrast notes for new work: grey `#808080` on `#fafafa` is 3.8:1, fine for the 
 for body copy. Use `#666` (5.5:1) for any grey sentence of body size, as the Wellbeing cards do. Orange on `#fafafa` is
 2.7:1: use it for large type, hovers and shapes, not for small running text.
 
+**On orange: white only (Edward, 4 Dec 2026).** Anything that sits on an orange surface (the closing CtaBanner, orange
+chips and badges, tick and callout icons, the value panels, and every orange hover state: channel cards, link pills,
+schedule rows, the Linktree pill, buttons) uses white text, white icons and white controls. Never ink, black or a dark
+button on orange. Tokens: `--on-orange` in the blocks, the `dark` / `outlineDark` Button variants (a white pill with
+orange text, and a white outline). Check any new orange surface against this before shipping.
+
 ## 2. Typography
 
 ### Fonts (`src/app/fonts.css`, self-hosted in `public/fonts`)
@@ -138,7 +144,7 @@ Two kinds of page:
 | Content width | 1208px (>= 1280), 730px (810 to 1279), 90% (<= 809). About uses 84%, its stats block 80% on phones |
 | Side margin at 1440 | 116px |
 | Prose / Work text box | 900px max |
-| Section top padding | 150px (75px on phones). Sections carry space on top only; the last one adds 150px (75px) below. About stats: 240px |
+| Section top padding | 150px (75px on phones). Sections carry space on top only; the last one adds 150px (75px) below. About stats: 240px. New pages (`components/blocks`): one rhythm, 128px between the visible edges of consecutive sections (104px tablet, 72px phone), hero, facts, callouts, FAQ, sources, related and the closing band included; `Block` has no per-section override |
 | Section Name row | padding 20px 0, full width |
 | Gap Section Name to content | 24px (Section Wrapper) |
 | Menu Trigger | a 40px strip of ground colour that ends every body and hides the top of the sticky footer |
@@ -152,7 +158,7 @@ Two kinds of page:
 | Page intro | `height: 100vh`, content centred; title block 1208px (730, 90%); lead max 550px; scroll cue 50px from the bottom (75px phone) |
 | Blog intro | body padding-top 150px, intro padding 50px 0 80px |
 | Navigation | fixed, padding 40px 0 20px, bar 50px tall, max 1208px (730 on tablet, 90% phone). Logo 126x35. Linktree pill hidden on phones until the menu opens. Work and Blog use the compact variant (40px 0 0) |
-| Footer | sticky orange band, 724px tall at desktop (650 laptop and tablet), padding 80px 0 330px, inner 1208px, address and links in `p-10y4s5p`, "GET IN TOUCH" ticker behind. The page body (z-index 3) scrolls over it |
+| Footer | sticky orange band, padding 80px 0 330px (72px top on tablets, 64px 0 40px on phones), inner 1208px (84% laptop, 730px tablet, 90% phone). Volumet-style: a brand column on the left (320px; 210px tablet) with the NUSSU wordmark in white (the nav PNG through `filter: brightness(0) invert(1)`; its letters are transparent so the orange shows through), the address (`p-10y4s5p`), the four social icons and the Student welfare / Student life underline links; the sitemap on the right in 3 columns (two rows: Home, About, Campus Life / Resources, Freshman), section name as the underline link with no rule above it, pages as 16px links (15px tablet) whose underline grows in on hover. Phones stack the brand column above a 2-column sitemap. Then the copyright with Privacy and Accessibility in 13px at the very bottom. "GET IN TOUCH" ticker fills the bottom padding. Height comes from the content; `footer/StickyRoot` pins it with `bottom: min(0px, 100vh - height)` so a footer taller than the window is still seen in full. The page body (z-index 3) scrolls over it |
 
 The Page frame (`shell/Page.tsx`): Navigation (fixed), `<main>` (z-index 3, ground colour), then the sticky Footer (z-index 1).
 Nothing inside may create a stacking context above `main`. Props: `laptop`, `nav` ("default" | "compact" | "home"),
@@ -216,7 +222,9 @@ the project card.
 |---|---|
 | Project card (Home, Campus Life, Work related) | Picture grows from 100% x 100% to 109% x 110% at left -4.46429%, top -5.02137%; shade `rgba(0,0,0,.4)` (Work: `rgba(34,34,34,.5)`) fades in; the 60px arrow tile goes from opacity 0 and -135deg to opacity 1 and 0deg and from `right 94px, top 52%` to `right 25px, top 50%`; the title fades in. On phones the title is always visible and hover only shows the arrow |
 | Navigation Link (footer, "View All Projects") | 1px underline shrinks from full width to 2px and fades to 0 |
-| Menu link | label slides right (padding-left 0 to 50px) and turns orange |
+| Menu link | label slides right (padding-left 0 to 50px) and turns orange; a 30px orange rule draws in the space. The section shown in the panel keeps the slide and the rule |
+| Menu panel row | rows rise 16px one after another (UI spring, 0.035s apart); on hover the title and description slide 16px, the title turns orange and an orange arrow comes in |
+| Menu fold (tablet, phone) | height opens on the UI spring; the chevron turns 180deg and goes orange |
 | Linktree pill | background blue to orange, text to ink |
 | Burger | bars reshape on hover (grey), cross into an X when open |
 | Stat number | colour orange to `#111` and the gap to its label 16px to 0 |
@@ -249,7 +257,7 @@ Code paths are under `src/components/`. "Kit" names the component to use on a ne
 | # | Pattern | Looks like | Code | Screenshot | Kit |
 |---|---|---|---|---|---|
 | 1 | Page frame | Fixed nav, `main`, sticky orange footer | `shell/Page.tsx`, `Navigation.tsx`, `Footer.tsx` | `page-intro-1440.png`, `footer-1440.png` | `<Page laptop>` |
-| 2 | Navigation and menu | Logo, burger, Linktree pill; overlay on #111 with 72px links, address, feedback link | `shell/Navigation.tsx`, `shell/nav/MenuOverlay.tsx` | `menu-overlay-1440.png`, `menu-overlay-390.png` | in `Page` |
+| 2 | Navigation and menu | Logo, burger, Linktree pill; overlay on #111 with 72px links, address, feedback link. Desktop with a mouse: hovering or focusing a section shows its pages (title and grey description) in a panel column beside the links, no rules, spread over the full height of the link list (first title on the cap line of "Home", last description on the baseline of "YIH Reopening"). Tablets, phones and touch: a chevron folds each section's pages open under it | `shell/Navigation.tsx`, `shell/nav/MenuOverlay.tsx` | `menu-overlay-1440.png`, `menu-overlay-390.png` | in `Page` |
 | 3 | Page intro (hero) | Full height, eyebrow, 117px Frutiger title, grey lead, scroll cue | `campus-life/Intro.tsx`, `about/Intro.tsx`, `resources/ResourcesBody.tsx` | `page-intro-1440.png`, `page-intro-390.png` | `PageIntro` |
 | 4 | Home hero | Rotated photo ticker behind a difference-blend headline | `home/Intro.tsx`, `home/Ticker.tsx` | `home-hero-1440.png`, `home-hero-390.png` | not generalised |
 | 5 | Article intro | Date, 64px title, orange chip | `blog/BlogPostView.tsx` | `blog-intro-1440.png` | `PageIntro variant="article"` |
@@ -275,7 +283,7 @@ Code paths are under `src/components/`. "Kit" names the component to use on a ne
 | 25 | Work page | Title, description, info row, gallery, related, "View All Projects" | `work/WorkDetail.tsx` | `work-content-1440.png`, `work-content-390.png`, `work-related-1440.png` | `Prose`, `InfoList`, `CardGrid` |
 | 26 | Buttons and links | Blue pill (orange on hover), outline pill, underline link | `shell/Navigation.tsx`, `yih/Yih.module.css`, `shell/footer/UnderlineLink.tsx`, `work/NavLink.tsx` | `page-intro-1440.png`, `yih-hero-1440.png` | `Button` |
 | 27 | Social embeds | Three Instagram posts in a white row | `home/FollowUs.tsx` | `follow-us-1440.png`, `follow-us-390.png` | none |
-| 28 | Footer | Orange band, address, icons, text links, copyright, ticker | `shell/Footer.tsx` | `footer-1440.png`, `footer-390.png` | in `Page` |
+| 28 | Footer | Orange band, address, icons, text links, sitemap of every page, copyright and small legal links, ticker | `shell/Footer.tsx` | `footer-1440.png`, `footer-390.png` | in `Page` |
 
 ## 8. Component recipes
 
@@ -287,6 +295,12 @@ orange, text `#111`, 0.6s UI spring easing. Kit `Button`: variants `solid`, `out
 **Chip.** Orange `#ef7b00`, radius 4px, padding 4px 16px, label `p-1jkodg8` (ink on Blog, ground on Resources).
 
 **Dark panel.** `#111` with 4px radius and ground-coloured type is the menu overlay's look; the kit's `CtaBand` uses it.
+
+**Cards are the link (Edward, 4 Dec 2026).** A clickable card has no "Read more", "Open folder", "Find out more" or
+handle-and-arrow line under its text. The whole card is the link; it shows that on hover (the picture zooms, the title
+turns orange and an arrow appears: on the picture for photo cards, in the card's corner for feature cards). Do not add a
+blue text link under a card's text again. Tags that only repeat the section or page title ("NUSSU unit" in Units,
+"Hall of residence" in Halls) are not used either.
 
 ## 9. What the site does not have
 

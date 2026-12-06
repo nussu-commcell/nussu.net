@@ -1,0 +1,71 @@
+/*
+ * Body of a weekly-issue post (BroadcastBody). Full width of the content column (1208px, 730px tablet, 90% phone).
+ * Each item is a card row: the poster whole on the left (never cropped), the text on the right; phones stack them.
+ * Type from the site's presets: item title 28 / 25 / 22px, meta 16px grey, text 18 / 18 / 16px at 170%.
+ * Sections follow the blocks rhythm: 128px between them (104px tablet, 72px phone), 1px #303030 rules between items.
+ */
+.article {
+  --ink: var(--token-2e55662e-d6bf-4329-b432-3c735e37723b, #111);
+  --blue: var(--token-344c1d07-4a95-4174-b644-c53d4db8840d, #003d7c);
+  --orange: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
+  --rule: var(--token-53bffd67-7f50-4dcf-acfc-b8c0ff38d33d, #303030);
+  color: var(--ink);
+  font-family: "Manrope", "Manrope Placeholder", sans-serif;
+  width: 100%;
+  overflow-wrap: break-word;
+}
+.article a:not([class]) { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; transition: color 0.2s cubic-bezier(0.12, 0.23, 0.5, 1); }
+@media (hover: hover) { .article a:not([class]):hover { color: var(--orange); } }
+
+.lead { margin: 0; max-width: 760px; font-size: 20px; line-height: 170%; color: #666; }
+
+.section { margin-top: 128px; }
+.lead + .section { margin-top: 80px; }
+.items { margin-top: 24px; }
+
+.item {
+  display: grid;
+  grid-template-columns: minmax(0, 440px) minmax(0, 1fr);
+  gap: 24px 64px;
+  align-items: start;
+  padding: 48px 0 56px;
+  border-top: 1px solid var(--rule);
+}
+.itemText { grid-template-columns: minmax(0, 1fr); }
+.itemText .copy { max-width: 760px; }
+
+.posters { display: flex; flex-direction: column; gap: 16px; }
+.poster { display: block; line-height: 0; cursor: zoom-in; border-radius: 4px; }
+.poster img { display: block; width: auto; height: auto; max-width: 100%; max-height: 760px; border-radius: 4px; background: #f0f0f0; }
+.poster:focus-visible { outline: 2px solid var(--orange); outline-offset: 4px; }
+
+.copy { min-width: 0; }
+.itemTitle { margin: 0; font-size: 28px; font-weight: 400; line-height: 140%; }
+.meta { margin: 8px 0 0; font-size: 16px; font-weight: 500; letter-spacing: 0.04em; line-height: 180%; color: #666; }
+.entity { margin-left: 16px; font-size: 14px; color: var(--blue); text-decoration: underline; text-underline-offset: 3px; transition: color 0.2s cubic-bezier(0.12, 0.23, 0.5, 1); white-space: nowrap; }
+@media (hover: hover) { .entity:hover { color: var(--orange); } }
+.text { margin-top: 20px; font-size: 18px; font-weight: 400; line-height: 170%; }
+.text p { margin: 0; white-space: pre-line; }
+.text p + p { margin-top: 16px; }
+.ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+
+.note { margin: 96px 0 0; padding-top: 24px; border-top: 1px solid var(--rule); font-size: 16px; line-height: 180%; color: #666; }
+
+@media (max-width: 1439.98px) and (min-width: 810px) {
+  .section { margin-top: 104px; }
+  .item { grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 24px 36px; padding: 40px 0 48px; }
+  .itemTitle { font-size: 25px; }
+  .poster img { max-height: 620px; }
+}
+@media (max-width: 809.98px) {
+  .section { margin-top: 72px; }
+  .lead + .section { margin-top: 56px; }
+  .lead { font-size: 16px; }
+  .item { grid-template-columns: minmax(0, 1fr); gap: 24px; padding: 32px 0 40px; }
+  .poster img { max-height: 560px; }
+  .itemTitle { font-size: 22px; }
+  .text { font-size: 16px; margin-top: 16px; }
+  .ctas { margin-top: 24px; }
+  .note { margin-top: 72px; }
+}
+.item:last-child { padding-bottom: 0; }

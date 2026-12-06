@@ -1,0 +1,10 @@
+/* Wider gaps than the Framer rows (20px / 12px); the photos, order and row layout stay as on the live site. */
+.photos.photos { gap: 28px; overflow: visible; }
+.row.row { gap: 28px; }
+.photo.photo { border-radius: 10px; overflow: hidden; }
+@media (min-width: 810px) and (max-width: 1279.98px) {
+  .photos.photos, .row.row { gap: 22px; }
+}
+@media (max-width: 809.98px) {
+  .photos.photos, .row.row { gap: 16px; }
+}

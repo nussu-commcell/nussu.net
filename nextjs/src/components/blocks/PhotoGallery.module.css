@@ -1,0 +1,196 @@
+.gallery {
+  column-count: 3;
+  column-gap: 28px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+.item {
+  break-inside: avoid;
+  margin: 0 0 28px;
+}
+.figure {
+  background-color: #ececea;
+  border-radius: 12px;
+  margin: 0;
+  overflow: hidden;
+  width: 100%;
+}
+.figure img {
+  display: block;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.9s var(--spring);
+  width: 100%;
+}
+@media (hover: hover) {
+  .figure:hover img {
+    transform: scale(1.05);
+  }
+}
+
+.tiles {
+  display: grid;
+  gap: 28px;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+.tileWide {
+  grid-column: span 3;
+}
+.tileThird {
+  grid-column: span 2;
+}
+.tile {
+  aspect-ratio: 16 / 10;
+  border-radius: 12px;
+  color: #fafafa;
+  display: block;
+  overflow: hidden;
+  position: relative;
+  text-decoration: none;
+}
+.tileThird .tile {
+  aspect-ratio: 4 / 3;
+}
+.tile img {
+  display: block;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s var(--spring);
+  width: 100%;
+}
+.shade {
+  background-color: rgba(0, 0, 0, 0.32);
+  inset: 0;
+  position: absolute;
+  transition: background-color 0.5s var(--spring);
+}
+.tileBody {
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  left: 0;
+  padding: 28px;
+  position: absolute;
+  right: 96px;
+}
+.tileTitle {
+  font-size: 32px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+.tileThird .tileTitle {
+  font-size: 26px;
+}
+.tileText {
+  font-size: 16px;
+  line-height: 1.5;
+  opacity: 0.92;
+}
+.tileArrow {
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  bottom: 24px;
+  display: flex;
+  height: 56px;
+  justify-content: center;
+  position: absolute;
+  right: 24px;
+  transition: background-color 0.4s var(--spring), color 0.4s var(--spring), transform 0.6s var(--spring);
+  width: 56px;
+}
+.tile:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: 3px;
+}
+@media (hover: hover) {
+  .tile:hover img {
+    transform: scale(1.06);
+  }
+  .tile:hover .shade {
+    background-color: rgba(0, 0, 0, 0.45);
+  }
+  .tile:hover .tileArrow {
+    background-color: var(--orange);
+    color: #111;
+    transform: rotate(-45deg);
+  }
+}
+@media (min-width: 810px) and (max-width: 1279.98px) {
+  .gallery {
+    column-count: 2;
+  }
+  .tileWide {
+    grid-column: span 3;
+  }
+  .tileThird {
+    grid-column: span 3;
+  }
+  .tileThird:nth-child(5) {
+    grid-column: span 6;
+  }
+  .tileThird .tile {
+    aspect-ratio: 16 / 10;
+  }
+  .tileThird:nth-child(5) .tile {
+    aspect-ratio: 21 / 9;
+  }
+  .tileTitle,
+  .tileThird .tileTitle {
+    font-size: 24px;
+  }
+  .tileBody {
+    padding: 20px;
+    right: 84px;
+  }
+  .tileArrow {
+    bottom: 16px;
+    right: 16px;
+  }
+}
+@media (max-width: 809.98px) {
+  .gallery {
+    column-count: 2;
+    column-gap: 12px;
+  }
+  .item {
+    margin-bottom: 12px;
+  }
+  .figure {
+    border-radius: 8px;
+  }
+  .tiles {
+    gap: 12px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .tileWide,
+  .tileThird {
+    grid-column: auto;
+  }
+  .tile,
+  .tileThird .tile {
+    aspect-ratio: 4 / 3;
+  }
+  .tileTitle,
+  .tileThird .tileTitle {
+    font-size: 24px;
+  }
+  .tileBody {
+    padding: 18px;
+    right: 76px;
+  }
+  .tileArrow {
+    bottom: 14px;
+    height: 48px;
+    right: 14px;
+    width: 48px;
+  }
+}

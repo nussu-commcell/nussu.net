@@ -21,7 +21,7 @@ export function WorkDetail({ item }: { item: WorkItem }) {
         <Appear className={styles.head} section="Content" y={20} transition={workSpring} threshold={0.5}>
           <div className={styles.textBox} data-section="Title">
             <div className={styles.rich}>
-              <h3 className="p-4hdgv5">{item.title}</h3>
+              <h1 className="p-4hdgv5">{item.title}</h1>
             </div>
           </div>
           <div className={styles.textBox} data-section="Description">

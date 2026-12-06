@@ -10,7 +10,7 @@ schema: BreadcrumbList, ItemList
 
 # NUSSU Committees
 
-NUSSU runs five committees, led by the Executive Committee. They plan the events, welfare projects, sponsor perks and
+NUSSU runs five committees and six further units, led by the Executive Committee. They plan the events, welfare projects, sponsor perks and
 student media that students see across NUS. This page shows who does what and how to join.
 
 ## Overview
@@ -26,7 +26,16 @@ Student Life Cell and the External Cell. Committee members are students.
   the other large events.
 - [NUSSU Business Committee (BizCom)](/committees/bizcom). Under the External Cell. Sponsors, freebies and online giveaways.
 - [NUSSU The Ridge](/committees/the-ridge). The student life magazine.
-- [NUSSU Videography & Photography Committee](/committees/vpc). Listed on the About page, details to confirm.
+- [NUSSU Videography & Photography Committee](/committees/vpc). Overseen by the Communications Director.
+
+NUSSU has also confirmed six units as part of the Union:
+
+- [International Students' Relations](/committees/isr). Buddy programme, Culture Connect and the Global Cultural Festival.
+- [commIT](/committees/commit). Workshops and tech events.
+- [Alumni Relations & Community Engagement](/committees/arceu). Alumni and community events (External Cell).
+- [Global Relations Unit](/committees/global-relations). Global engagement and leader exchanges (External Cell).
+- [Venture Enterprise](/committees/nve). Student-designed merchandise.
+- [Special Projects](/committees/special-projects). Valentine's Day, Movie Under the Stars and HallowNUS (Student Life Cell).
 
 ## Who leads
 
@@ -34,7 +43,7 @@ The 47th Executive Committee has a President, a Vice-President (Internal), a Vic
 Secretary, a Financial Secretary, a Communications Secretary, a Student Life Secretary and a Student Welfare Secretary.
 Names and mailboxes are on the [About page](/about) and change each year.
 
-TODO: confirm which Executive Committee role oversees The Ridge and the VPC.
+The Communications Director oversees The Ridge and the VPC, and BizCom sits under the External Cell (both confirmed by NUSSU).
 
 ## Join a committee
 
@@ -56,6 +65,6 @@ TODO: ask NUSSU what each committee asks of applicants.
 
 ## Open items
 
-1. Oversight roles for The Ridge and the VPC.
+1. Which cell ISR, commIT and NVE sit under.
 2. Recruitment windows for each committee.
 3. A description of the VPC.

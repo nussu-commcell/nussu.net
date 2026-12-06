@@ -10,8 +10,7 @@ internal_links_out: /hostels, /clubs, /freshman-guide, /about, /open-house, /wor
 
 # NUS Halls
 
-NUS has six halls of residence and a growing set of residential colleges and houses. Ten of them, the six halls plus
-four colleges, sit on the NUS Students' Union Council as associate bodies. If you are choosing where to live, or
+NUS has six halls of residence, four Houses and five residential colleges. All fifteen sit on the NUS Students' Union Council as associate bodies. If you are choosing where to live, or
 wondering why your friends talk about their hall all the time, start here.
 
 ## Overview
@@ -33,8 +32,7 @@ NUSSU lists these ten associate bodies on its About page:
 - Tembusu College
 - Ridge View Residential College (RVRC)
 
-OSA also lists four houses (Helix, LightHouse, Pioneer and Valour) and Acacia College, which are not on NUSSU's list.
-TODO: ask NUSSU whether they are, or will become, associate bodies before this page says anything about them.
+NUSSU has also confirmed the four Houses (Helix, LightHouse, Pioneer and Valour) and Acacia College as associate bodies. See the [Houses hub](/houses) and [Colleges hub](/colleges).
 
 ## Eusoff Hall
 
@@ -167,7 +165,7 @@ That depends on what you want. Compare the questions above, read each hall's pag
 
 ## Open items
 
-1. NUSSU to confirm whether houses and Acacia College are associate bodies.
+1. Update the About page to list the four Houses and Acacia College.
 2. Photos and virtual tour links with permission from OSA and each hall.
 3. Current-year application window (OSA says the AY2026/27 college window has closed).
 4. Decide whether to build a page per hall (eusoff hall, sheares hall and kent ridge hall each show about 5,400 searches).

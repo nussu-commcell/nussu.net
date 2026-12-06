@@ -1,7 +1,9 @@
+import Link from "next/link";
 import type { CSSProperties } from "react";
-import { ADDRESS, COPYRIGHT_REST, FEEDBACK_URL, SOCIAL_ICONS, SOCIAL_LINKS } from "./data";
+import { ADDRESS, COPYRIGHT_REST, FOOTER_LEGAL, FOOTER_SITEMAP, SOCIAL_ICONS, SOCIAL_LINKS, type FooterLink } from "./data";
 import styles from "./Footer.module.css";
 import { SocialIcon } from "./footer/SocialIcon";
+import { StickyRoot } from "./footer/StickyRoot";
 import { Ticker } from "./footer/Ticker";
 import { UnderlineLink } from "./footer/UnderlineLink";
 import { Year } from "./footer/Year";
@@ -9,6 +11,31 @@ import { Year } from "./footer/Year";
 const LIGHT = "var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa)";
 const light = { "--framer-text-color": LIGHT } as CSSProperties;
 
+/** A small footer link: no underline at rest, a 1px underline grows in on hover (the footer link's underline, reversed). */
+function SmallLink({ link, className }: { link: FooterLink; className: string }) {
+  const body = (
+    <>
+      <span className={styles.smallText}>{link.label}</span>
+      {link.external && (
+        <svg className={styles.ext} viewBox="0 0 256 256" aria-hidden="true">
+          <path d="M200 64v104a8 8 0 0 1-16 0V83.3L69.7 197.7a8 8 0 0 1-11.4-11.4L172.7 72H88a8 8 0 0 1 0-16h104a8 8 0 0 1 8 8Z" />
+        </svg>
+      )}
+    </>
+  );
+  return link.external ? (
+    <a className={className} href={link.href} target="_blank" rel="noopener">
+      {body}
+      <span className={styles.srOnly}> (opens in a new tab)</span>
+    </a>
+  ) : (
+    <Link className={className} href={link.href}>
+      {body}
+    </Link>
+  );
+}
+
+/** Bottom row: copyright on the left, Privacy and Accessibility small on the right. */
 function Copyright({ small }: { small?: boolean }) {
   return (
     <>
@@ -19,11 +46,11 @@ function Copyright({ small }: { small?: boolean }) {
           {COPYRIGHT_REST}
         </p>
       </div>
-      <div className={styles.copyText}>
-        <p className="p-1jkodg8" style={{ ...light, "--framer-text-alignment": "right" } as CSSProperties}>
-          Singapore
-        </p>
-      </div>
+      <nav className={styles.legal} aria-label="Legal">
+        {FOOTER_LEGAL.map((g) => (
+          <SmallLink key={g.href} link={g} className={styles.legalLink} />
+        ))}
+      </nav>
     </>
   );
 }
@@ -54,6 +81,69 @@ function TextLinks() {
   );
 }
 
+/**
+ * Sitemap: every page, one column per section, on the right of the brand column. The section name is the footer's
+ * own underline link (it opens the hub); its pages sit under it as small links. 3 columns on desktop, laptop and
+ * tablets (two rows, Volumet-style), 2 on phones.
+ */
+function Sitemap() {
+  return (
+    <nav className={styles.sitemap} aria-label="Sitemap" data-section="Sitemap">
+      {FOOTER_SITEMAP.map((group) => (
+        <div className={styles.group} key={group.href}>
+          <div className={styles.linkHolder}>
+            <UnderlineLink href={group.href} external={false}>
+              {group.label}
+            </UnderlineLink>
+          </div>
+          <ul className={styles.groupLinks}>
+            {group.links.map((l) => (
+              <li key={l.href}>
+                <SmallLink link={l} className={styles.siteLink} />
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </nav>
+  );
+}
+
+/** Left column: the NUSSU wordmark in white, the address, the social icons and the two Instagram text links. */
+function Brand() {
+  return (
+    <div className={styles.brand} data-section="Brand">
+      <Link href="/" className={styles.logo} aria-label="NUSSU home">
+        {/* The wordmark's letters are transparent, so a white filter leaves the orange showing through them. */}
+        <img src="/framer/qupX9Wo64wAOHY9aGIlwZ1Zp5kU.png" width={742} height={205} alt="" loading="lazy" decoding="async" />
+      </Link>
+      <div className={styles.addressText} data-section="Address">
+        <p className="p-10y4s5p" style={light}>
+          {/* Clean line breaks: building and level, street, postcode. */}
+          {ADDRESS.replace(/, (31|Singapore)/g, ",\n$1")}
+        </p>
+      </div>
+      <IconLinks />
+      <TextLinks />
+    </div>
+  );
+}
+
+/** The content every variant shares: brand column and sitemap side by side (stacked on phones), then the copyright. */
+function FooterBody({ small }: { small?: boolean }) {
+  return (
+    <div className={styles.section} data-section="Section">
+      <div className={styles.top}>
+        <Brand />
+        <Sitemap />
+      </div>
+      <div className={styles.copy} data-section="Info">
+        <Copyright small={small} />
+      </div>
+    </div>
+  );
+}
+
 function TickerItem() {
   return (
     <div className={styles.tickerItem} data-section="Scrolling Text">
@@ -68,30 +158,7 @@ function TickerItem() {
 function FooterMain({ kind }: { kind: "desktop" | "laptop" | "phone" }) {
   return (
     <footer className={kind === "desktop" ? styles.footer : `${styles.footer} ${styles[kind]}`} data-section={kind === "laptop" ? "Desktop 2" : kind[0].toUpperCase() + kind.slice(1)}>
-      <div className={styles.section} data-section="Section">
-        <div className={styles.sectionName} data-section="Section Name" />
-        <div className={styles.info} data-section="Info">
-          <div className={styles.address} data-section="Address">
-            <div className={styles.addressText}>
-              <p className="p-10y4s5p" style={light}>
-                {ADDRESS}
-              </p>
-            </div>
-          </div>
-          <div className={styles.contact} data-section="Contact">
-            <div className={styles.linkHolder}>
-              <UnderlineLink href={FEEDBACK_URL}>Feedback Form</UnderlineLink>
-            </div>
-          </div>
-          <div className={styles.social} data-section="Social">
-            <IconLinks />
-            <TextLinks />
-          </div>
-        </div>
-        <div className={styles.copy} data-section="Info">
-          <Copyright small={kind === "phone"} />
-        </div>
-      </div>
+      <FooterBody small={kind === "phone"} />
       {kind !== "phone" && (
         <div className={styles.tickerWrap}>
           <div className={styles.tickerBox}>
@@ -108,34 +175,7 @@ function FooterMain({ kind }: { kind: "desktop" | "laptop" | "phone" }) {
 function FooterTablet() {
   return (
     <footer className={styles.tablet} data-section="Tablet">
-      <div className={styles.tabletBox}>
-        <div className={styles.section} data-section="Section">
-          <div className={styles.sectionName} data-section="Section Name" />
-          <div className={styles.info} data-section="Info">
-            <div className={styles.address} data-section="Address">
-              <div className={styles.addressText}>
-                <p className="p-10y4s5p" style={light}>
-                  {ADDRESS}
-                </p>
-              </div>
-            </div>
-            <div className={styles.tabletSide}>
-              <div className={styles.tabletSocial} data-section="Social">
-                <IconLinks />
-                <TextLinks />
-              </div>
-              <div className={styles.tabletContact} data-section="Contact">
-                <div className={styles.linkHolder}>
-                  <UnderlineLink href={FEEDBACK_URL}>Feedback Form</UnderlineLink>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div className={styles.copy} data-section="Info">
-            <Copyright />
-          </div>
-        </div>
-      </div>
+      <FooterBody />
       <div className={styles.tickerWrap}>
         <div className={styles.tickerBox}>
           <Ticker>
@@ -154,11 +194,7 @@ function FooterTablet() {
  */
 export function Footer({ laptop = false, reveal = true }: { laptop?: boolean; reveal?: boolean }) {
   return (
-    <div
-      className={`${styles.root} ${laptop ? styles.bp4 : styles.bp3}`}
-      data-section="Footer"
-      style={reveal ? undefined : { position: "relative", bottom: "auto" }}
-    >
+    <StickyRoot className={`${styles.root} ${laptop ? styles.bp4 : styles.bp3}`} reveal={reveal}>
       <div className={styles.holder}>
         <div className={`${styles.variant} ${styles.vDesktop}`}>
           <FooterMain kind="desktop" />
@@ -175,6 +211,6 @@ export function Footer({ laptop = false, reveal = true }: { laptop?: boolean; re
           <FooterMain kind="phone" />
         </div>
       </div>
-    </div>
+    </StickyRoot>
   );
 }

@@ -34,8 +34,15 @@ SoC undergraduates are members automatically. The club's Telegram channel has po
 
 Browse every group on [NUSync's club sign-up page](https://nusync.nus.edu.sg/club_signup), or meet clubs at the [Student Life Fair](/work/student-life-fair).
 
+## Recent activity
+
+From NUSSU's weekly emails, 2024 to 2026 (the date is the email's issue date).
+
+- Freshmen Social Camp ran from 16 to 19 June 2026 and Freshmen Orientation Week from 21 to 24 July 2026, both posted under the Computing Club. (emails of 25 May 2026, 22 Jun 2026)
+
 ## Contact
 
+- Website: https://www.nuscomputing.com/
 - Instagram: https://www.instagram.com/NUSComputingClub/
 - Telegram announcements: https://t.me/nuscomputingclub
 - NUSSU feedback form: in the footer of every page.
@@ -61,9 +68,11 @@ Back to the [Clubs hub](/clubs) and the [About page](/about).
 - https://www.comp.nus.edu.sg/wp-content/uploads/2026/07/Academic-Day-Sharing-2026.pdf
 - https://nussu.net/about
 - https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf
+- Broadcast 25 May 2026: https://nussuwebsite-broadcast.netlify.app/250526
+- Broadcast 22 Jun 2026: https://nussuwebsite-broadcast.netlify.app/220626
 
 ## Open items
 
-1. Confirm whether the club organises the School of Computing Freshmen Finale Camp (4 to 6 August 2026)
+1. Freshmen Finale Camp (4 to 6 August 2026): confirm the organiser. The emails show the club running Freshmen Social Camp (16 to 19 June 2026) and Freshmen Orientation Week (21 to 24 July 2026)
 2. LifeHack hackathon: confirm the organiser
 3. Current committee number and contact email

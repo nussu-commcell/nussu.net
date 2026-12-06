@@ -32,6 +32,12 @@ Apply through the NUS hostel application run by OSA.
 
 Read the [Hostels guide](/hostels) for how applications work, and visit during [Open House](/open-house).
 
+## Recent activity
+
+From NUSSU's weekly emails, 2024 to 2026 (the date is the email's issue date).
+
+- Temasek Hall's dance production 'The Wish' ran on 11 March 2024. (emails of 11 Mar 2024)
+
 ## Contact
 
 - Hall website: https://temasek.nus.edu.sg/
@@ -58,6 +64,7 @@ Back to the [Halls hub](/halls) and the [About page](/about).
 - https://temasek.nus.edu.sg/event/ihg/
 - https://temasek.nus.edu.sg/
 - https://nussu.net/about
+- Broadcast 11 Mar 2024: https://nussuwebsite-broadcast.netlify.app/110324
 
 ## Open items
 

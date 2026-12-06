@@ -28,12 +28,23 @@ The NUSSU Student Welfare serves all full-time NUS undergraduates.
 
 ## How to join
 
-Follow @nussuwelfare for events and recruitment. TODO: confirm committee recruitment window.
+Follow @nussuwelfare for events and recruitment. Welfare Projects last recruited main and sub committees in August 2024 (emails of 12 Aug 2024); confirm the next window.
 
 To work with NUSSU, see [Get involved](/get-involved).
 
+## Recent activity
+
+From NUSSU's weekly emails, 2024 to 2026 (the date is the email's issue date).
+
+- The first school-wide treasure hunt, Finders Keepers, ran in January 2024 with clues sent on Telegram at 8am each day. (emails of 22 Jan 2024)
+- A Back to School event ran on 30 August 2024, 1 to 5pm at UTown Plaza, with wellness workshops. (emails of 26 Aug 2024)
+- Welfare Projects recruited main and sub committee members in August 2024. (emails of 12 Aug 2024)
+- The Exam Welfare Pack event of November 2024 came with BizCom exam welfare promo codes. (emails of 19 Nov 2024)
+- A Back To School Giveaway ran in September 2026. (emails of 20 Sep 2026)
+
 ## Contact
 
+- Telegram: https://t.me/nussuwelfare
 - Instagram: https://www.instagram.com/nussuwelfare/
 - Student Welfare Secretary: nussu.studentwelfaresec@u.nus.edu
 - NUSSU feedback form: in the footer of every page.
@@ -58,8 +69,13 @@ Back to the [Committees hub](/committees) and the [About page](/about).
 - https://nussu.net/work/exam-welfare-pack
 - https://nussu.net/work/freshman-welfare-gift
 - https://nussu.net/yih-reopening
+- Broadcast 22 Jan 2024: https://nussuwebsite-broadcast.netlify.app/220124
+- Broadcast 26 Aug 2024: https://nussuwebsite-broadcast.netlify.app/260824
+- Broadcast 12 Aug 2024: https://nussuwebsite-broadcast.netlify.app/120824
+- Broadcast 19 Nov 2024: https://nussuwebsite-broadcast.netlify.app/191124
+- Broadcast 20 Sep 2026: https://nussuwebsite-broadcast.netlify.app/200926
 
 ## Open items
 
-1. Recruitment dates and roles
+1. Roles for the next Welfare Projects recruitment (last seen August 2024)
 2. 2026/27 pack dates

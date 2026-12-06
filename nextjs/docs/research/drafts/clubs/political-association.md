@@ -33,8 +33,17 @@ Open to NUS undergraduates who are Singapore citizens. Follow its Telegram chann
 
 Browse every group on [NUSync's club sign-up page](https://nusync.nus.edu.sg/club_signup), or meet clubs at the [Student Life Fair](/work/student-life-fair).
 
+## Recent activity
+
+From NUSSU's weekly emails, 2024 to 2026 (the date is the email's issue date).
+
+- Events in the digest: Global Asia Forum (2024, 2025, 2026), Social Policy Forum (2024, 17 June 2025), Top Guns Forum 2024, Singapore Model Cabinet 2024, Dialogues with the Prime Minister (June 2024, January 2025), Kent Ridge Ministerial Forum (2024, 2025) and the Varsity Voices Dialogue (29 July 2026). (emails of 4 Mar 2024, 25 Mar 2024, 6 May 2024 and others)
+- It recruited its 50th sub-committee in November 2024. (emails of 4 Nov 2024)
+
 ## Contact
 
+- Telegram: https://t.me/nuspasg
+- Email: nuspa.president@u.nus.edu (as listed on NUSync)
 - Contact email (as listed on NUSync): nuspa.president@u.nus.edu
 - Telegram: https://t.me/nuspasg
 - NUSSU feedback form: in the footer of every page.
@@ -59,6 +68,19 @@ Back to the [Clubs hub](/clubs) and the [About page](/about).
 - https://theridge.sg/?p=1575
 - https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf
 - https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Statute05.pdf
+- Broadcast 4 Mar 2024: https://nussuwebsite-broadcast.netlify.app/040324
+- Broadcast 25 Mar 2024: https://nussuwebsite-broadcast.netlify.app/250324
+- Broadcast 6 May 2024: https://nussuwebsite-broadcast.netlify.app/060524
+- Broadcast 17 Jun 2024: https://nussuwebsite-broadcast.netlify.app/170624
+- Broadcast 24 Jun 2024: https://nussuwebsite-broadcast.netlify.app/240624
+- Broadcast 29 Jul 2024: https://nussuwebsite-broadcast.netlify.app/290724
+- Broadcast 6 Jan 2025: https://nussuwebsite-broadcast.netlify.app/060125
+- Broadcast 11 Mar 2025: https://nussuwebsite-broadcast.netlify.app/110325
+- Broadcast 9 Jun 2025: https://nussuwebsite-broadcast.netlify.app/090625
+- Broadcast 20 Aug 2025: https://nussuwebsite-broadcast.netlify.app/200825
+- Broadcast 16 Mar 2026: https://nussuwebsite-broadcast.netlify.app/160326
+- Broadcast 13 Jul 2026: https://nussuwebsite-broadcast.netlify.app/130726
+- Broadcast 4 Nov 2024: https://nussuwebsite-broadcast.netlify.app/041124
 
 ## Open items
 

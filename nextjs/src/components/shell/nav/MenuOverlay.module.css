@@ -17,14 +17,22 @@
   gap: 0;
   height: 100%;
   justify-content: center;
+  justify-content: safe center;
   left: calc(50.00000000000002% - 100% / 2);
-  overflow: hidden;
-  padding: 0;
+  overflow: hidden auto;
+  padding: 40px 0;
   position: fixed;
   top: 0;
   width: 100%;
   will-change: transform;
   z-index: 3;
+}
+
+/* Short desktop windows: the list is taller than the window, so start below the logo bar and scroll. */
+@media (min-width: 1280px) and (max-height: 899px) {
+  .wrapper {
+    padding-top: 104px;
+  }
 }
 
 .holder {
@@ -47,13 +55,13 @@
   align-content: flex-start;
   align-items: flex-start;
   display: flex;
-  flex: 1 0 0;
+  flex: 1.5 0 0;
   flex-direction: column;
   flex-wrap: nowrap;
   gap: 0;
   height: min-content;
   justify-content: center;
-  max-width: 45%;
+  max-width: 62%;
   overflow: hidden;
   padding: 0;
   position: relative;
@@ -125,16 +133,34 @@
     padding: 150px 0 0;
   }
   .holder {
+    gap: 40px;
     max-width: 730px;
     padding: 0 0 30px;
   }
+  /* The widest label ("YIH Reopening", 379px at 56px) plus the 50px hover slide must fit, or the Feedback link meets it. */
+  .left {
+    flex: none;
+    max-width: none;
+    width: 430px;
+  }
   .right {
     flex-direction: column;
+    min-width: 0;
   }
   .address {
     flex: none;
     min-width: 200px;
     width: 100%;
+  }
+  /* Feedback link above the address: side by side they need more than the 300px left beside the labels. */
+  .address {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+    justify-content: flex-end;
+  }
+  .contact {
+    padding-bottom: 0;
   }
 }
 
@@ -146,16 +172,32 @@
     padding: 150px 0 0;
   }
   .bp3 .holder {
+    gap: 40px;
     max-width: 730px;
     padding: 0 0 30px;
   }
+  .bp3 .left {
+    flex: none;
+    max-width: none;
+    width: 430px;
+  }
   .bp3 .right {
     flex-direction: column;
+    min-width: 0;
   }
   .bp3 .address {
     flex: none;
     min-width: 200px;
     width: 100%;
+  }
+  .bp3 .address {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+    justify-content: flex-end;
+  }
+  .bp3 .contact {
+    padding-bottom: 0;
   }
 }
 
@@ -240,5 +282,76 @@
   }
   .workContact {
     width: 200px;
+  }
+}
+
+/*
+ * Desktop panel layout (1280 up, 1440 up on three-breakpoint pages, mouse only):
+ *   big links (540px) | 60px | the active section's pages (fills) | 48px | Feedback Form over the address (200px).
+ * The panel is placed against this holder, so the link column and its entries must not be positioned.
+ */
+.panelMode {
+  overflow: visible;
+}
+
+.panelMode .left {
+  flex: none;
+  max-width: none;
+  overflow: visible;
+  position: static;
+  width: 540px;
+}
+
+.panelMode .left > div {
+  position: static;
+}
+
+/* Pinned to the full height of the big link list (the holder is as tall as the list). */
+.panel {
+  /* measured: cap line of "Home" (72px, 140%) vs the 24px title; baseline of "YIH Reopening" vs the 16px text */
+  --rows-top: 18px;
+  --rows-bottom: 17px;
+  bottom: 0;
+  left: 600px;
+  position: absolute;
+  right: 248px;
+  top: 0;
+}
+
+.panelMode .right {
+  flex: none;
+  flex-direction: column;
+  gap: 24px;
+  width: 200px;
+}
+
+.panelMode .address,
+.panelMode .workAddress {
+  align-content: flex-start;
+  align-items: flex-start;
+  flex: none;
+  flex-direction: column;
+  gap: 24px;
+  justify-content: flex-end;
+  width: 100%;
+}
+
+.panelMode .contact {
+  padding-bottom: 0;
+}
+
+.panelMode .workContact {
+  width: 100%;
+}
+
+/* 1280 to 1439 the big links are 56px: "YIH Reopening" plus the 50px slide needs 430px. */
+@media (max-width: 1439px) {
+  .panelMode .left {
+    width: 430px;
+  }
+  .panel {
+    --rows-top: 12.5px;
+    --rows-bottom: 11.5px;
+    left: 486px;
   }
 }

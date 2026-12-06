@@ -23,6 +23,11 @@ The College of Design and Engineering Club serves students of the NUS College of
 - Under NUS Regulation 9, every full-time undergraduate is a member of the constituent club of their faculty, and the club is managed by a management committee elected by its members. Each club sends representatives to the NUSSU Council, so your faculty's voice reaches the Union.
 - The club's budget is approved each year by the Dean of its Faculty or equivalent, and its funds are held by the University.
 
+## Structure
+
+- The CDE Club was established in 2022 from the merger of the Students' Engineering Club (Engin Club) and the Students' Design and Environment Club (DE Club).
+- Sub-clubs found on the CDE site: Materials Science and Engineering Club, Civil Engineering Club, Engineering Science Programme sub-club, Electrical & Computer Engineering Club and an Industrial Design Club. An earlier CDE page also lists the Biomedical Engineering Club, the Building & Estate Management Society and the Chemical Engineering Students' Society.
+
 ## Flagship events
 
 - CDE Day
@@ -34,8 +39,15 @@ CDE students are members automatically. Sub-clubs and committees recruit separat
 
 Browse every group on [NUSync's club sign-up page](https://nusync.nus.edu.sg/club_signup), or meet clubs at the [Student Life Fair](/work/student-life-fair).
 
+## Recent activity
+
+From NUSSU's weekly emails, 2024 to 2026 (the date is the email's issue date).
+
+- CDE O'Week for freshmen was promoted on 29 June 2026. (emails of 29 Jun 2026)
+
 ## Contact
 
+- Website (listed by a directory, verify): nuscdeclub.com
 - CDE Club page: https://cde.nus.edu.sg/student-life/cde_club
 - NUSSU feedback form: in the footer of every page.
 
@@ -62,6 +74,8 @@ Back to the [Clubs hub](/clubs) and the [About page](/about).
 - https://cde.nus.edu.sg/?p=1972
 - https://nussu.net/about
 - https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf
+- https://cde.nus.edu.sg/student-life/cde_club
+- Broadcast 29 Jun 2026: https://nussuwebsite-broadcast.netlify.app/290626
 
 ## Open items
 

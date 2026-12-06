@@ -105,7 +105,7 @@ function prep(t: THREE.Texture | THREE.Texture[]) {
   }
 }
 
-function Band({ cardSrc, onReady }: { cardSrc: string; onReady: () => void }) {
+function Band({ cardSrc, onReady, shiftPx }: { cardSrc: string; onReady: () => void; shiftPx: number }) {
   const size = useThree((st) => st.size);
   const fixed = useRef<RapierRigidBody>(null);
   const j1 = useRef<RapierRigidBody>(null);
@@ -180,7 +180,7 @@ function Band({ cardSrc, onReady }: { cardSrc: string; onReady: () => void }) {
 
   return (
     <>
-      <group position={[0, 4, 0]}>
+      <group position={[(shiftPx * 2 * CAMERA_DISTANCE * Math.tan((FOV / 2) * (Math.PI / 180))) / size.height, 4, 0]}>
         <RigidBody ref={fixed} {...body} type="fixed" />
         <RigidBody position={[sx * 0.5, sy * 0.5, 0]} ref={j1} {...body}>
           <BallCollider args={[0.1]} />
@@ -248,7 +248,7 @@ function Camera() {
   return null;
 }
 
-export default function LanyardScene({ onReady }: { onReady: () => void }) {
+export default function LanyardScene({ onReady, shiftPx = 0 }: { onReady: () => void; shiftPx?: number }) {
   const cardSrc = useCardFace();
   const k = 1 + (LIGHTING - 50) / 50;
   return (
@@ -261,7 +261,7 @@ export default function LanyardScene({ onReady }: { onReady: () => void }) {
       <Camera />
       <ambientLight intensity={Math.PI * k} />
       <Physics gravity={[0, -GRAVITY, 0]} timeStep={1 / 60}>
-        {cardSrc ? <Band cardSrc={cardSrc} onReady={onReady} /> : null}
+        {cardSrc ? <Band cardSrc={cardSrc} onReady={onReady} shiftPx={shiftPx} /> : null}
       </Physics>
       <Environment blur={0.75}>
         <Lightformer intensity={2 * k} color="white" position={[0, -1, 5]} rotation={[0, 0, Math.PI / 3]} scale={[100, 0.1, 1]} />

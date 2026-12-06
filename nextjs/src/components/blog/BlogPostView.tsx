@@ -1,19 +1,22 @@
 import Link from "next/link";
 import type { BlogPost } from "@/content/blog";
-import { otherPosts } from "@/content/blog";
+import { neighbours } from "@/content/blog";
+import { BroadcastBody } from "./BroadcastBody";
 import { Appear, blogTween } from "@/components/work/Appear";
 import styles from "./Blog.module.css";
 
 const center = { ["--framer-text-alignment" as string]: "center" };
 const right = { ["--framer-text-alignment" as string]: "right" };
 const ink = { ["--framer-text-color" as string]: "var(--token-2e55662e-d6bf-4329-b432-3c735e37723b, #111)" };
+/** Text on the orange category badge: white, never ink. */
+const onOrange = { ["--framer-text-color" as string]: "#ffffff" };
 
 function Badge({ text, right: r }: { text: string; right?: boolean }) {
   return (
     <div className={`${styles.postCategory} ${r ? styles.postCategoryRight : ""}`} data-section="Category">
       <div className={styles.badge} data-section="Background">
         <div className={styles.badgeText}>
-          <p className="p-1jkodg8" style={ink}>{text}</p>
+          <p className="p-1jkodg8" style={onOrange}>{text}</p>
         </div>
       </div>
     </div>
@@ -43,9 +46,9 @@ function Neighbour({ post, side }: { post: BlogPost; side: "left" | "right" }) {
   );
 }
 
-/** Blog post page body (Framer Body layer): Intro, Content (embedded broadcast + Recent Posts), rendered inside <Page>. */
+/** Blog post page body (Framer Body layer): Intro, Content (the parsed issue + more issues), rendered inside <Page>. */
 export function BlogPostView({ post }: { post: BlogPost }) {
-  const [prev, next] = otherPosts(post.slug);
+  const [prev, next] = neighbours(post.slug);
   return (
     <div className={styles.body} data-section="Body">
       <Appear className={styles.intro} section="Intro" y={40} perspective={1200} transition={blogTween}>
@@ -63,7 +66,7 @@ export function BlogPostView({ post }: { post: BlogPost }) {
           <div className={styles.category} data-section="Category">
             <div className={styles.badge} data-section="Background">
               <div className={styles.badgeText}>
-                <p className="p-1jkodg8" style={ink}>{post.category}</p>
+                <p className="p-1jkodg8" style={onOrange}>{post.category}</p>
               </div>
             </div>
           </div>
@@ -71,25 +74,13 @@ export function BlogPostView({ post }: { post: BlogPost }) {
       </Appear>
       <div className={styles.content} data-section="Content">
         <div className={styles.wrap} data-section="Section Wrapper">
-          <Appear className={styles.embedRow} section="Image" y={40} perspective={1200} transition={blogTween}>
-            <div className={styles.embed}>
-              {post.body.map((b, i) => (
-                <iframe
-                  key={i}
-                  className={styles.embedFrame}
-                  src={b.src}
-                  title={post.title}
-                  loading="lazy"
-                  referrerPolicy="no-referrer"
-                  sandbox="allow-same-origin allow-scripts allow-downloads allow-forms allow-modals allow-orientation-lock allow-pointer-lock allow-popups allow-popups-to-escape-sandbox allow-presentation allow-storage-access-by-user-activation allow-top-navigation-by-user-activation"
-                />
-              ))}
-            </div>
+          <Appear className={styles.articleRow} section="Issue" y={40} perspective={1200} transition={blogTween}>
+            <BroadcastBody post={post} />
           </Appear>
           <Appear className={styles.recent} section="Recent Posts" y={40} perspective={1200} transition={blogTween}>
             <Appear className={styles.sectionName} section="Section Name" y={40} perspective={1200} transition={blogTween}>
               <div className={styles.sectionTitle}>
-                <h2 className="p-1hurup3" style={ink}>MORE RECENT STORIES</h2>
+                <h2 className="p-1hurup3" style={ink}>MORE ISSUES</h2>
               </div>
             </Appear>
             <div className={styles.separator} data-section="Separator">
@@ -99,6 +90,10 @@ export function BlogPostView({ post }: { post: BlogPost }) {
               {prev && <Neighbour post={prev} side="left" />}
               {next && <Neighbour post={next} side="right" />}
             </div>
+            <p className={styles.allLinks}>
+              <Link href="/blog">All posts</Link>
+              <Link href="/events">Events</Link>
+            </p>
           </Appear>
         </div>
       </div>

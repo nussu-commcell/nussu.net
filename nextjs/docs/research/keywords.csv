@@ -109,6 +109,7 @@ kent ridge singapore,140,LOW,1,,,210,"(area term, not targeted)",none,siteSeed:n
 national university of singapore job vacancies,140,LOW,31,0.21,1.24,210,"(generic NUS terms, not targeted)",none,siteSeed:nussu.net
 national university of singapore singapore address,140,LOW,0,,,140,/campus-guide,"new (campus-tour exists, static)",siteSeed:nussu.net
 nus counselling,140,LOW,5,1.14,5.30,210,/student-support,new,historical-metrics;ideas-seed
+nus csc,140,LOW,0,,,210,/clubs/community-service,new,historical-metrics-4
 nus lighthouse,140,LOW,1,,,320,"(houses, not NUSSU bodies; hold)",none,historical-metrics-2
 nus orientation,140,LOW,0,,,390,/freshman-guide,new,ideas-batch;ideas-seed
 nus pioneer house,140,LOW,2,,,320,"(houses, not NUSSU bodies; hold)",none,historical-metrics-2
@@ -134,24 +135,30 @@ nus student email,110,LOW,0,,,170,/student-support,new,ideas-seed
 nus student life fair,110,LOW,0,,,880,/work/student-life-fair,existing (enrich),historical-metrics;ideas-batch;ideas-seed;siteSeed:nussu.net
 nus usp,110,LOW,0,,,210,"(generic, not targeted)",none,historical-metrics-3
 nus utown residence,110,LOW,2,,,210,/campus-guide,new,historical-metrics-2
+runnus,110,LOW,0,,,590,/events/<event> or /clubs/<club>,new,historical-metrics-4
 yusof ishak house nus,110,LOW,0,,,210,/yusof-ishak-house,new,historical-metrics
 national university of singapore staff directory,90,LOW,0,,,110,"(generic NUS terms, not targeted)",none,siteSeed:nussu.net
 nus eusoff hall,90,LOW,0,,,140,/halls/<hall>,new,historical-metrics-2
 nus exam,90,LOW,0,,,320,"(generic NUS terms, not targeted)",none,siteSeed:nussu.net
 nus pitstop,90,LOW,0,,,210,"(generic, not targeted)",none,historical-metrics-2
 nus rag and flag 2026,90,LOW,0,,,720,/work/rag-flag,existing (enrich),historical-metrics
+runnus 2026,90,LOW,0,,,480,/events/<event> or /clubs/<club>,new,historical-metrics-4
 nus arts fest,70,LOW,0,,,210,/events,new,historical-metrics;ideas-seed
 nus arts festival,70,LOW,0,,,210,/events (and entity pages),new,historical-metrics-3
 nus care unit,70,LOW,0,,,90,/student-support,new,historical-metrics;ideas-seed
 nus computing club,70,LOW,0,,,140,/clubs/computing,new,historical-metrics-2
+nus hackathon,70,LOW,3,,,140,/blog (digest) or /events,new,historical-metrics-4
 nus international students,70,LOW,11,1.67,4.77,90,"(generic NUS terms, not targeted)",none,historical-metrics;ideas-seed
 nus scholars,70,LOW,0,,,140,"(generic, not targeted)",none,historical-metrics-3
 nus sheares hall,70,LOW,3,,,140,/halls/<hall>,new,historical-metrics-2
 nus sports club,70,LOW,1,,,170,/clubs/sports,new,historical-metrics-2
 nus student life fair 2026,70,LOW,0,,,720,"/committees/<committee>, /welfare",new,historical-metrics-2
+sunnus,70,LOW,0,,,260,/events/<event> or /clubs/<club>,new,historical-metrics-4
 acceptance rate national university of singapore,50,LOW,9,1.00,5.27,70,"(generic NUS terms, not targeted)",none,siteSeed:nussu.net
 bizad charity run,50,LOW,0,,,210,/events (and entity pages),new,historical-metrics-3
 national university of singapore acceptance rate,50,LOW,9,1.00,5.27,70,"(generic NUS terms, not targeted)",none,siteSeed:nussu.net
+nus biathlon,50,LOW,1,,,170,/events/<event> or /clubs/<club>,new,historical-metrics-4
+nus camp,50,LOW,1,,,170,/blog (digest) or /events,new,historical-metrics-4
 nus leave of absence,50,LOW,0,,,90,/academic-calendar,new,historical-metrics;ideas-seed
 nus matriculation card,50,LOW,0,,,140,/student-support,new,historical-metrics;ideas-seed
 nus national university of singapore,50,LOW,10,0.49,2.55,70,"(generic NUS terms, not targeted)",none,siteSeed:nussu.net
@@ -159,9 +166,12 @@ nus orientation camp,50,LOW,0,,,210,/freshman-guide,new,historical-metrics
 nus orientation camps,50,LOW,0,,,210,/freshman-guide,new,ideas-batch;ideas-seed
 nus room booking,50,LOW,1,,,90,/campus-guide,new,historical-metrics-3
 nus semester dates,50,LOW,0,,,70,/academic-calendar,new,historical-metrics;ideas-seed
+nus sports camp,50,LOW,0,,,390,/events/<event> or /clubs/<club>,new,historical-metrics-4
 nus student pass,50,LOW,0,,,90,/student-support,new,historical-metrics;ideas-seed
 nus volunteer,50,LOW,3,,,70,/get-involved,new,historical-metrics;ideas-seed
+nus volunteering,50,LOW,3,,,70,/clubs/community-service,new,historical-metrics-4
 rag and flag nus,50,LOW,0,,,260,/work/rag-flag,existing (enrich),historical-metrics
+nus climbing,40,LOW,0,,,170,/blog (digest) or /events,new,historical-metrics-4
 nus freshman guide,40,LOW,0,,,140,/freshman-guide,new,historical-metrics;ideas-seed
 nus interest groups,40,LOW,0,,,90,/clubs,new,historical-metrics;ideas-batch;ideas-seed
 nus mental health,40,LOW,6,,,50,/student-support,new,historical-metrics;ideas-seed
@@ -171,6 +181,7 @@ nus societies,40,LOW,0,,,50,/clubs,new,historical-metrics;ideas-batch;ideas-seed
 nus student life,40,LOW,0,,,90,"(generic NUS terms, not targeted)",none,historical-metrics;ideas-batch;ideas-seed
 nus week 0,40,LOW,0,,,170,/freshman-guide,new,historical-metrics;ideas-seed
 nus yst conservatory,40,LOW,0,,,110,"(faculty terms, not targeted)",none,historical-metrics
+nus bizad charity run,30,LOW,0,,,140,/events/<event> or /clubs/<club>,new,historical-metrics-4
 nus business camp,30,LOW,0,,,140,/freshman-guide,new,historical-metrics-3
 nus community service club,30,LOW,0,,,70,/clubs/community-service,new,historical-metrics-2
 nus exam timetable,30,LOW,0,,,70,/academic-calendar,new,historical-metrics;ideas-seed
@@ -200,14 +211,20 @@ nus orientation week,20,LOW,0,,,70,/freshman-guide,new,historical-metrics;ideas-
 nus sports facilities,20,LOW,2,,,30,"(generic, not targeted)",none,historical-metrics-2
 nus student ambassador,20,LOW,0,,,40,/get-involved,new,historical-metrics;ideas-seed
 nus student discount,20,LOW,0,,,40,/student-support,new,historical-metrics;ideas-seed
+nus student discounts,20,LOW,0,,,40,/blog (digest) or /events,new,historical-metrics-4
 nus student residences,20,LOW,2,,,40,"(generic, not targeted)",none,historical-metrics-2
 nus union camp,20,n/a,,,,110,/work/union-camp,existing (enrich),historical-metrics;ideas-batch;ideas-seed
 nus university counselling services,20,LOW,5,,,30,/student-support,new,historical-metrics
 nus visitor centre,20,LOW,0,,,40,/campus-guide,"new (campus-tour exists, static)",historical-metrics
 nus welfare pack,20,LOW,0,,,50,/welfare,new,historical-metrics;ideas-seed
+sunnus 2026,20,LOW,0,,,90,/events/<event> or /clubs/<club>,new,historical-metrics-4
+bizad charity run 2027,10,LOW,0,,,30,/events/<event> or /clubs/<club>,new,historical-metrics-4
 cde day,10,LOW,0,,,10,/clubs/design-and-engineering,new,historical-metrics-3
+ethelonter,10,LOW,0,,,50,/clubs/community-service,new,historical-metrics-4
 nus adobe license,10,LOW,19,,,10,/student-support,new,historical-metrics;ideas-seed
+nus amplitude,10,LOW,0,,,10,/events/<event> or /clubs/<club>,new,historical-metrics-4
 nus bizcom,10,LOW,0,,,10,"/committees/bizcom, /partnerships",new,historical-metrics-2
+nus buddy programme,10,LOW,0,,,10,/blog (digest) or /events,new,historical-metrics-4
 nus business club,10,LOW,0,,,20,/clubs/business,new,historical-metrics-2
 nus campus visit,10,LOW,5,,,10,/campus-guide,"new (campus-tour exists, static)",historical-metrics
 nus cde day,10,LOW,0,,,10,/clubs/design-and-engineering,new,historical-metrics-3
@@ -215,6 +232,7 @@ nus community service,10,LOW,0,,,10,/get-involved,new,historical-metrics;ideas-s
 nus computing camp,10,n/a,,,,30,/freshman-guide,new,historical-metrics-3
 nus dance studio,10,LOW,0,,,20,"(generic, not targeted)",none,historical-metrics-3
 nus event calendar,10,LOW,4,,,10,/events,new,historical-metrics
+nus events 2025,10,n/a,,,,10,/blog (digest) or /events,new,historical-metrics-4
 nus fass camp,10,LOW,0,,,20,/freshman-guide,new,historical-metrics-3
 nus feedback,10,LOW,0,,,40,/feedback,new,historical-metrics-2
 nus flag day 2026,10,n/a,,,,70,"(generic, not targeted)",none,historical-metrics-2
@@ -223,7 +241,9 @@ nus freshman,10,LOW,0,,,40,/freshman-guide,new,ideas-batch
 nus freshman orientation,10,n/a,,,,30,/freshman-guide,new,ideas-batch
 nus freshmen,10,LOW,0,,,40,/freshman-guide,new,ideas-seed
 nus freshmen orientation,10,n/a,,,,30,/freshman-guide,new,historical-metrics
+nus halloween,10,LOW,1,,,110,/blog (digest) or /events,new,historical-metrics-4
 nus icg,10,LOW,0,,,40,/events,new,historical-metrics
+nus ifg 2026,10,LOW,0,,,50,/events/<event> or /clubs/<club>,new,historical-metrics-4
 nus inter faculty games,10,LOW,0,,,30,/events,new,historical-metrics;ideas-seed
 nus international student orientation,10,LOW,0,,,30,/freshman-guide,new,historical-metrics;ideas-seed
 nus isb route,10,LOW,0,,,50,/campus-guide,new,historical-metrics-2
@@ -242,15 +262,20 @@ nus student council,10,LOW,0,,,30,/ (home) and /faq,existing + new /faq,historic
 nus student groups,10,LOW,0,,,10,/clubs,new,historical-metrics
 nus supernova 2025,10,LOW,0,,,30,"(generic, not targeted)",none,historical-metrics-2
 nus survival guide,10,n/a,,,,10,/freshman-guide,new,historical-metrics
+nus tourist,10,LOW,1,,,30,/blog (digest) or /events,new,historical-metrics-4
 nus volunteer opportunities,10,LOW,0,,,20,/get-involved,new,historical-metrics-3
 nussu welfare,10,LOW,0,,,30,"/committees/<committee>, /welfare",new,historical-metrics-2
 nusync nus,10,LOW,0,,,40,/clubs,new,historical-metrics
 overdrive nus,10,LOW,0,,,40,/events (and entity pages),new,historical-metrics-3
+runnus 2025,10,LOW,0,,,20,/events/<event> or /clubs/<club>,new,historical-metrics-4
 student union nus,10,LOW,0,,,10,/ (home) and /faq,existing + new /faq,historical-metrics
 things to do in nus,10,HIGH,67,,,10,"(generic NUS terms, not targeted)",none,ideas-seed
 cape nus,0,n/a,,,,,/halls,new,historical-metrics
 college of alice and peter tan,0,n/a,,,,,/colleges/<college>,new,historical-metrics-2
+ethelonter nus,0,n/a,,,,,/clubs/community-service,new,historical-metrics-4
 fass club nus,0,n/a,,,,,/clubs/<club>,new,historical-metrics-2
+global cultural festival nus,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
+hallownus,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
 how to join nus club,0,n/a,,,,,/clubs,new,ideas-seed
 nus 1949,0,n/a,,,,,/history,new,historical-metrics
 nus acacia college,0,n/a,,,,,/colleges/<college>,new,historical-metrics-2
@@ -260,10 +285,13 @@ nus advertise,0,n/a,,,,,"/committees/bizcom, /partnerships",new,historical-metri
 nus advocacy,0,n/a,,,,,/feedback,new,historical-metrics-3
 nus arts and social sciences club,0,n/a,,,,,/clubs/<club>,new,historical-metrics-2
 nus arts fest 2026,0,n/a,,,,,/events (and entity pages),new,historical-metrics-2
+nus book grant,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
+nus bursary award,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
 nus business school,0,n/a,,,,,"(faculty terms, not targeted)",none,historical-metrics
 nus canvas luminus,0,n/a,,,,,"(generic NUS terms, not targeted)",none,ideas-seed
 nus cape,0,n/a,,,,,/colleges/<college>,new,historical-metrics-2
 nus cca recruitment,0,n/a,,,,,/get-involved,new,historical-metrics-3
+nus chec,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
 nus club funding,0,n/a,,,,,/funding,new,historical-metrics-3
 nus club recruitment,0,n/a,,,,,/get-involved,new,historical-metrics-3
 nus club registration,0,n/a,,,,,/clubs,new,ideas-seed
@@ -271,19 +299,28 @@ nus club room,0,n/a,,,,,"(generic, not targeted)",none,historical-metrics-2
 nus college,0,n/a,,,,,"(faculty terms, not targeted)",none,historical-metrics
 nus college club,0,n/a,,,,,/clubs/<club>,new,historical-metrics-2
 nus colours awards,0,n/a,,,,,/events (and entity pages),new,historical-metrics-3
+nus combined hall ensemble concert,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
 nus committee recruitment,0,n/a,,,,,/get-involved,new,historical-metrics-3
 nus community involvement,0,n/a,,,,,/get-involved,new,historical-metrics-3
 nus conservatory club,0,n/a,,,,,/clubs/<club>,new,historical-metrics-2
 nus council funding,0,n/a,,,,,/funding,new,historical-metrics-3
+nus csc day,0,n/a,,,,,/clubs/community-service,new,historical-metrics-4
+nus csc outreach,0,n/a,,,,,/clubs/community-service,new,historical-metrics-4
+nus csc recruitment,0,n/a,,,,,/clubs/community-service,new,historical-metrics-4
 nus cultural activities club,0,n/a,,,,,/clubs/<club>,new,historical-metrics-2
 nus dental club,0,n/a,,,,,/clubs/<club>,new,historical-metrics-2
 nus dentistry camp,0,n/a,,,,,/freshman-guide,new,historical-metrics-3
 nus design and engineering club,0,n/a,,,,,/clubs/design-and-engineering,new,historical-metrics-2
+nus dream composition,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
 nus engineering camp,0,n/a,,,,,/freshman-guide,new,historical-metrics-3
 nus engineering club,0,n/a,,,,,/clubs/design-and-engineering,new,historical-metrics-2
+nus ethelonter 2026,0,n/a,,,,,/clubs/community-service,new,historical-metrics-4
+nus events 2026,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
+nus events this week,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
 nus exam welfare,0,n/a,,,,,"(generic, not targeted)",none,historical-metrics-2
 nus exam welfare pack,0,n/a,,,,,/welfare,new,historical-metrics;ideas-batch
 nus exco,0,n/a,,,,,"(generic, not targeted)",none,historical-metrics-3
+nus exco recruitment,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
 nus faculty camp,0,n/a,,,,,"(faculty terms, not targeted)",none,historical-metrics
 nus faculty clubs,0,n/a,,,,,/clubs,new,historical-metrics;ideas-seed
 nus first day,0,n/a,,,,,"(generic NUS terms, not targeted)",none,ideas-seed
@@ -293,61 +330,90 @@ nus freshman orientation programme,0,n/a,,,,,/freshman-guide,new,historical-metr
 nus freshman shirt,0,n/a,,,,,/freshman-guide,new,historical-metrics
 nus freshman welfare gift,0,n/a,,,,,/freshman-guide,new,historical-metrics
 nus freshmen camp,0,n/a,,,,,/freshman-guide,new,historical-metrics
+nus freshmen camp 2026,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
+nus giveaway,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
 nus giveaways,0,n/a,,,,,"(generic, not targeted)",none,historical-metrics-2
+nus global asia forum,0,n/a,,,,,/events/<event> or /clubs/<club>,new,historical-metrics-4
+nus global cultural festival,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
 nus global fest,0,n/a,,,,,/events,new,historical-metrics
+nus grant a wish,0,n/a,,,,,/clubs/community-service,new,historical-metrics-4
 nus hall attachment,0,n/a,,,,,/halls,new,ideas-seed
+nus hall dinner,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
 nus hall events,0,n/a,,,,,/halls,new,ideas-seed
 nus house hostel,0,n/a,,,,,"(generic, not targeted)",none,historical-metrics-3
 nus houses of residence,0,n/a,,,,,"(houses, not NUSSU bodies; hold)",none,historical-metrics-3
 nus ice breaker,0,n/a,,,,,/freshman-guide,new,ideas-seed
 nus ice breakers,0,n/a,,,,,/freshman-guide,new,historical-metrics
 nus inter college games,0,n/a,,,,,/events (and entity pages),new,historical-metrics-3
+nus inter faculty games 2026,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
 nus inter hall games,0,n/a,,,,,/halls,new,historical-metrics;ideas-seed
+nus international students buddy programme,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
 nus join club,0,n/a,,,,,/clubs,new,historical-metrics
 nus medical club,0,n/a,,,,,/clubs/<club>,new,historical-metrics-2
 nus medicine camp,0,n/a,,,,,/freshman-guide,new,historical-metrics-3
 nus medicine club,0,n/a,,,,,/clubs/<club>,new,historical-metrics-2
 nus mid term welfare,0,n/a,,,,,"(generic, not targeted)",none,historical-metrics-3
+nus model cabinet,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
+nus movie under the stars,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
 nus music studio,0,n/a,,,,,"(generic, not targeted)",none,historical-metrics-3
 nus nus college,0,n/a,,,,,"(faculty terms, not targeted)",none,historical-metrics
 nus nusc,0,n/a,,,,,"(generic, not targeted)",none,historical-metrics-3
 nus nusync,0,n/a,,,,,/clubs,new,ideas-seed
 nus nusync login,0,n/a,,,,,"(generic, not targeted)",none,historical-metrics-3
 nus open house student village,0,n/a,,,,,/open-house,new,historical-metrics
+nus orientation camp 2026,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
 nus orientation freshmen,0,n/a,,,,,/freshman-guide,new,historical-metrics-3
+nus paint a home,0,n/a,,,,,/clubs/community-service,new,historical-metrics-4
 nus partnership,0,n/a,,,,,"/committees/bizcom, /partnerships",new,historical-metrics-3
 nus pitstop yih,0,n/a,,,,,"(generic, not targeted)",none,historical-metrics-3
+nus project can,0,n/a,,,,,/clubs/community-service,new,historical-metrics-4
+nus project directors,0,n/a,,,,,/clubs/community-service,new,historical-metrics-4
+nus promo codes,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
 nus residential college,0,n/a,,,,,/halls,new,historical-metrics
 nus residential life,0,n/a,,,,,"(generic NUS terms, not targeted)",none,ideas-seed
 nus resilience fund,0,n/a,,,,,/welfare,new,historical-metrics
+nus ridge magazine,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
 nus ridge view residential college,0,n/a,,,,,/colleges/<college>,new,historical-metrics-2
+nus runnus,0,n/a,,,,,/events/<event> or /clubs/<club>,new,historical-metrics-4
 nus school of computing,0,n/a,,,,,"(faculty terms, not targeted)",none,historical-metrics
 nus space credits,0,n/a,,,,,/funding,new,historical-metrics-3
 nus sponsors,0,n/a,,,,,"/committees/bizcom, /partnerships",new,historical-metrics-3
 nus student accessibility,0,n/a,,,,,"(generic, not targeted)",none,historical-metrics-3
 nus student activities,0,n/a,,,,,"(generic NUS terms, not targeted)",none,historical-metrics;ideas-seed
 nus student ambassadors,0,n/a,,,,,/get-involved,new,historical-metrics-3
+nus student associates,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
 nus student club funding,0,n/a,,,,,/clubs,new,ideas-seed
 nus student election,0,n/a,,,,,"(generic, not targeted)",none,historical-metrics-3
 nus student feedback form,0,n/a,,,,,/feedback,new,historical-metrics-3
+nus student fund,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
 nus student government,0,n/a,,,,,/ (home) and /faq,existing + new /faq,historical-metrics
 nus student leader,0,n/a,,,,,/get-involved,new,historical-metrics;ideas-seed
 nus student leaders,0,n/a,,,,,"(generic, not targeted)",none,historical-metrics-3
 nus student life cell,0,n/a,,,,,"/committees/<committee>, /welfare",new,historical-metrics-2
 nus student life committee,0,n/a,,,,,"/committees/<committee>, /welfare",new,historical-metrics-3
+nus student magazine,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
+nus student perks,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
+nus student publication,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
 nus student representation,0,n/a,,,,,/feedback,new,historical-metrics-2
 nus student representative,0,n/a,,,,,"(generic NUS terms, not targeted)",none,ideas-seed
 nus student support,0,n/a,,,,,/student-support,new,historical-metrics;ideas-batch;ideas-seed
 nus student welfare,0,n/a,,,,,/welfare,new,historical-metrics
 nus students business club,0,n/a,,,,,/clubs/business,new,historical-metrics-2
+nus students fund,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
 nus students political association,0,n/a,,,,,/clubs/political-association,new,historical-metrics-2
 nus supernova rising star,0,n/a,,,,,"(generic, not targeted)",none,historical-metrics-2
 nus sustainability guide,0,n/a,,,,,/sustainability,new,historical-metrics-3
 nus sustainable events,0,n/a,,,,,/sustainability,new,historical-metrics-3
 nus tembusu college,0,n/a,,,,,/colleges/<college>,new,historical-metrics-2
+nus top guns forum,0,n/a,,,,,/events/<event> or /clubs/<club>,new,historical-metrics-4
+nus treasure hunt,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
 nus union camp 2026,0,n/a,,,,,/freshman-guide,new,historical-metrics-2
+nus union walkabout,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
 nus university of malaya,0,n/a,,,,,/history,new,historical-metrics
+nus utown restricted access,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
+nus valentines day,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
 nus videography,0,n/a,,,,,"(generic, not targeted)",none,historical-metrics-2
+nus visitors restriction,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
 nus welfare,0,n/a,,,,,/welfare,new,historical-metrics;ideas-batch;ideas-seed
 nus welfare cell,0,n/a,,,,,"(generic, not targeted)",none,historical-metrics-2
 nus welfare projects,0,n/a,,,,,"/committees/<committee>, /welfare",new,historical-metrics-3
@@ -360,12 +426,17 @@ nussu council funding,0,n/a,,,,,/welfare,new,historical-metrics
 nussu election,0,n/a,,,,,"(generic, not targeted)",none,historical-metrics-3
 nussu exco,0,n/a,,,,,/ (home) and /faq,existing + new /faq,historical-metrics
 nussu external cell,0,n/a,,,,,"(generic, not targeted)",none,historical-metrics-2
+nussu recruitment,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
 nussu student life,0,n/a,,,,,"/committees/<committee>, /welfare",new,historical-metrics-2
+nussu walkabout,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
+project can nus,0,n/a,,,,,/clubs/community-service,new,historical-metrics-4
 residential college 4,0,n/a,,,,,/colleges/<college>,new,historical-metrics-2
 ridge view residential college,0,n/a,,,,,/halls,new,historical-metrics
 singapore university student union,0,n/a,,,,,/ (home) and /faq,existing + new /faq,historical-metrics;ideas-seed
+sparkfest nus,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
 student union singapore,0,n/a,,,,,/ (home) and /faq,existing + new /faq,historical-metrics;ideas-seed
 tembusu college,0,n/a,,,,,/halls,new,historical-metrics
+the ridge magazine nus,0,n/a,,,,,/blog (digest) or /events,new,historical-metrics-4
 university student union singapore,0,n/a,,,,,/ (home) and /faq,existing + new /faq,historical-metrics;ideas-seed
 what to bring nus orientation,0,n/a,,,,,/freshman-guide,new,historical-metrics
 what to bring to nus,0,n/a,,,,,"(generic NUS terms, not targeted)",none,ideas-seed

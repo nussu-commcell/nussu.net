@@ -1,36 +1,62 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Page } from "@/components/shell/Page";
-import { WorkDetail } from "@/components/work/WorkDetail";
+import { EventPage } from "@/components/work/EventPage";
 import { work, workBySlug } from "@/content/work";
-import { itemTitle } from "@/lib/site";
+import { SITE_URL } from "@/lib/site";
+import { SEO, abs, orgRef, seoMetadata } from "@/lib/seo";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => work.map((w) => ({ slug: w.slug }));
 
-const summary = (s: string) => (s.length <= 160 ? s : s.slice(0, 157).replace(/\s+\S*$/, "") + "...");
-
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const item = workBySlug((await params).slug);
   if (!item) return {};
-  const title = itemTitle(item.title);
-  const description = summary(item.description);
   const image = { url: item.cover.src, width: item.cover.width, height: item.cover.height, alt: item.cover.alt || item.title.trim() };
+  return seoMetadata(`/work/${item.slug}`, image);
+}
+
+/** Dates and places as printed on each page. Student Life Fair, Freshman Welfare Gift and Exam Welfare Pack have no reliable date, so they are CreativeWork. */
+const EVENTS: Record<string, { name: string; start: string; end?: string; place: string }> = {
+  "rag-flag": { name: "NUSSU RAG & Flag 2025: RAG Day", start: "2025-08-08", place: "NUS UTown Green" },
+  "union-camp": { name: "NUSSU Union Camp 2025", start: "2025-07-11", end: "2025-07-13", place: "Across NUS Campus" },
+  supernova: { name: "NUSSU Supernova 2025", start: "2025-08-15", place: "NUS UTown Green" },
+};
+
+function workSchema(item: NonNullable<ReturnType<typeof workBySlug>>) {
+  const url = abs(`/work/${item.slug}`);
+  const image = abs(item.cover.src);
+  const description = SEO[`/work/${item.slug}`].description;
+  const ev = EVENTS[item.slug];
+  if (ev) {
+    return {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      name: ev.name,
+      description,
+      startDate: ev.start,
+      ...(ev.end ? { endDate: ev.end } : {}),
+      eventStatus: "https://schema.org/EventScheduled",
+      eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+      location: { "@type": "Place", name: ev.place, address: { "@type": "PostalAddress", addressLocality: "Singapore", addressCountry: "SG" } },
+      image: [image],
+      url,
+      organizer: { "@type": "Organization", name: "NUS Students' Union (NUSSU)", url: SITE_URL, ...orgRef },
+    };
+  }
   return {
-    title,
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    name: item.title.trim(),
     description,
-    alternates: { canonical: `/work/${item.slug}` },
-    openGraph: { type: "website", title, description, url: `/work/${item.slug}`, images: [image] },
-    twitter: { card: "summary_large_image", title, description, images: [image.url] },
+    image,
+    url,
+    inLanguage: "en-SG",
+    publisher: { "@type": "Organization", name: "NUS Students' Union (NUSSU)", url: SITE_URL, ...orgRef },
   };
 }
 
 export default async function WorkPage({ params }: { params: Promise<{ slug: string }> }) {
   const item = workBySlug((await params).slug);
   if (!item) notFound();
-  return (
-    <Page nav="compact">
-      <WorkDetail item={item} />
-    </Page>
-  );
+  return <EventPage item={item} schema={[workSchema(item)]} />;
 }

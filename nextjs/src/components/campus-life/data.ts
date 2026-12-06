@@ -6,7 +6,7 @@ export const KEY_EVENTS: KeyEvent[] = [
     "img": "xDi3pMODivzxZ8ZFqN9jcIv1w.png",
     "w": 353,
     "h": 240,
-    "alt": "example",
+    "alt": "",
     "title": "SUPERNOVA "
   },
   {
@@ -14,7 +14,7 @@ export const KEY_EVENTS: KeyEvent[] = [
     "img": "G0k3fT6rtPqZruG1qiSPW2dxODk.png",
     "w": 353,
     "h": 240,
-    "alt": "abstract shape",
+    "alt": "",
     "title": "Student Life Fair"
   },
   {
@@ -30,7 +30,7 @@ export const KEY_EVENTS: KeyEvent[] = [
     "img": "Z9plf2eNI5KtqXFaSjiJAIRSU.jpg",
     "w": 353,
     "h": 240,
-    "alt": "example one",
+    "alt": "",
     "title": "Freshman Welfare Gift "
   },
   {
@@ -38,7 +38,7 @@ export const KEY_EVENTS: KeyEvent[] = [
     "img": "MZAMRPXSYtzcG9twaPw6PTvalfw.jpg",
     "w": 353,
     "h": 240,
-    "alt": "image one",
+    "alt": "",
     "title": "Union Camp"
   },
   {
@@ -46,8 +46,8 @@ export const KEY_EVENTS: KeyEvent[] = [
     "img": "pMHz9nWjg6Ntqka5OC3qLvkGvs.jpg",
     "w": 353,
     "h": 240,
-    "alt": "experimental shape one",
-    "title": "Blueprints of the Union: The People, The Moments, Our Legacy"
+    "alt": "",
+    "title": "RAG & Flag"
   }
 ];
 

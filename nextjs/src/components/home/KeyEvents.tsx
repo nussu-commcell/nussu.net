@@ -5,16 +5,16 @@ import s from "./home.module.css";
 type Item = { href: string; title: string; image: string; alt: string };
 
 const ITEMS: Item[] = [
-  { href: "/work/supernova", title: "SUPERNOVA ", image: "xDi3pMODivzxZ8ZFqN9jcIv1w.png", alt: "example" },
-  { href: "/work/student-life-fair", title: "Student Life Fair", image: "G0k3fT6rtPqZruG1qiSPW2dxODk.png", alt: "abstract shape" },
+  { href: "/work/supernova", title: "SUPERNOVA ", image: "xDi3pMODivzxZ8ZFqN9jcIv1w.png", alt: "" },
+  { href: "/work/student-life-fair", title: "Student Life Fair", image: "G0k3fT6rtPqZruG1qiSPW2dxODk.png", alt: "" },
   { href: "/work/exam-welfare-pack", title: "Exam Welfare Pack", image: "EyED9Aho2BHaF2F7397gVxZ2DFY.jpg", alt: "" },
-  { href: "/work/freshman-welfare-gift", title: "Freshman Welfare Gift ", image: "Z9plf2eNI5KtqXFaSjiJAIRSU.jpg", alt: "example one" },
-  { href: "/work/union-camp", title: "Union Camp", image: "MZAMRPXSYtzcG9twaPw6PTvalfw.jpg", alt: "image one" },
+  { href: "/work/freshman-welfare-gift", title: "Freshman Welfare Gift ", image: "Z9plf2eNI5KtqXFaSjiJAIRSU.jpg", alt: "" },
+  { href: "/work/union-camp", title: "Union Camp", image: "MZAMRPXSYtzcG9twaPw6PTvalfw.jpg", alt: "" },
   {
     href: "/work/rag-flag",
-    title: "Blueprints of the Union: The People, The Moments, Our Legacy",
+    title: "RAG & Flag",
     image: "pMHz9nWjg6Ntqka5OC3qLvkGvs.jpg",
-    alt: "experimental shape one",
+    alt: "",
   },
 ];
 

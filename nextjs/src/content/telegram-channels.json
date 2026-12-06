@@ -1,0 +1,184 @@
+{
+  "nussu:nussu": [
+    {
+      "url": "https://t.me/nushappenings",
+      "label": "Telegram channel",
+      "source": "t.me/s/nushappenings: \"NUSSU's Official Telegram Channel\"; in Edward's export; linked on nussu.net FAQ",
+      "verified": true
+    },
+    {
+      "url": "https://t.me/nussufop",
+      "label": "Freshmen channel",
+      "source": "t.me/s/nussufop: NUSSU Freshman Orientation Programme 2026; linked from NUSSU channel",
+      "verified": true
+    }
+  ],
+  "committee:student-welfare": [
+    {
+      "url": "https://t.me/nussuwelfare",
+      "label": "Telegram channel",
+      "source": "t.me/s/nussuwelfare: NUSSU Student Welfare Telegram; in Edward's export",
+      "verified": true
+    }
+  ],
+  "committee:student-life": [
+    {
+      "url": "https://t.me/nussuslc",
+      "label": "Telegram channel",
+      "source": "t.me/s/nussuslc: NUSSU Student Life Cell Channel; in Edward's export",
+      "verified": true
+    }
+  ],
+  "committee:bizcom": [
+    {
+      "url": "https://t.me/nussubizcom",
+      "label": "Telegram channel",
+      "source": "t.me/s/nussubizcom: NUSSU Bizcom, NUS Student Perks; in Edward's export and committees.ts",
+      "verified": true
+    }
+  ],
+  "committee:the-ridge": [
+    {
+      "url": "https://t.me/nussutheridge",
+      "label": "Telegram channel",
+      "source": "t.me/s/nussutheridge: NUSSU The Ridge Telegram Channel; in Edward's export",
+      "verified": true
+    }
+  ],
+  "committee:isr": [
+    {
+      "url": "https://t.me/nussuisr",
+      "label": "Telegram channel",
+      "source": "t.me/s/nussuisr: NUSSU ISR Channel; in Edward's export",
+      "verified": true
+    }
+  ],
+  "committee:commit": [
+    {
+      "url": "https://t.me/nussucommit",
+      "label": "Telegram channel",
+      "source": "t.me/s/nussucommit: NUSSU CommIT Official Announcement",
+      "verified": true
+    }
+  ],
+  "committee:special-projects": [
+    {
+      "url": "https://t.me/nussuspecialprojects",
+      "label": "Telegram channel",
+      "source": "t.me/s/nussuspecialprojects: NUSSU SLC Special Projects; committees.ts link",
+      "verified": true
+    }
+  ],
+  "club:computing": [
+    {
+      "url": "https://t.me/nuscomputingclub",
+      "label": "Telegram channel",
+      "source": "t.me/s/nuscomputingclub: official channel of NUS Students' Computing Club; in Edward's export",
+      "verified": true
+    }
+  ],
+  "club:science": [
+    {
+      "url": "https://t.me/NUSScienceClub",
+      "label": "Telegram channel",
+      "source": "t.me/s/NUSScienceClub: NUS Science Club; in Edward's export",
+      "verified": true
+    }
+  ],
+  "club:design-and-engineering": [
+    {
+      "url": "https://t.me/nuscdeclub",
+      "label": "Telegram channel",
+      "source": "t.me/s/nuscdeclub: NUS College of Design and Engineering Club Announcements",
+      "verified": true
+    }
+  ],
+  "club:sports": [
+    {
+      "url": "https://t.me/nussportsclub",
+      "label": "Telegram channel",
+      "source": "t.me/s/nussportsclub: NUS Sports Club; in Edward's export",
+      "verified": true
+    }
+  ],
+  "club:cultural-activities": [
+    {
+      "url": "https://t.me/nuscac",
+      "label": "Telegram channel",
+      "source": "t.me/s/nuscac: NUS Students' Cultural Activities Club (CAC); in Edward's export",
+      "verified": true
+    }
+  ],
+  "club:community-service": [
+    {
+      "url": "https://t.me/nuscsc",
+      "label": "Telegram channel",
+      "source": "t.me/s/nuscsc: NUS Students' Community Service Club channel, links nus-csc.org; in Edward's export",
+      "verified": true
+    }
+  ],
+  "club:political-association": [
+    {
+      "url": "https://t.me/nuspasg",
+      "label": "Telegram channel",
+      "source": "t.me/s/nuspasg: NUSPA, links nuspa.org",
+      "verified": true
+    }
+  ],
+  "club:business": [
+    {
+      "url": "https://t.me/thebizadbulletin",
+      "label": "Telegram channel (The Bizad Bulletin)",
+      "source": "t.me/thebizadbulletin: \"official NUS Students' Business Club channel\"",
+      "verified": true
+    }
+  ],
+  "club:nus-college": [
+    {
+      "url": "https://t.me/NUSChannel",
+      "label": "Telegram channel (NUSC Channel)",
+      "source": "linked from nusc.club; t.me/s/NUSChannel covers NUSC Club and the college",
+      "verified": true
+    }
+  ],
+  "club:law": [
+    {
+      "url": "https://t.me/nuslaw",
+      "label": "Faculty backup channel",
+      "source": "t.me/nuslaw is the Faculty of Law official backup channel, not confirmed as the Law Club",
+      "verified": false
+    }
+  ],
+  "hall:raffles": [
+    {
+      "url": "https://t.me/raffles_hall_incoming",
+      "label": "Incoming freshmen channel",
+      "source": "t.me/raffles_hall_incoming: Raffles Hall Tele Channel for incoming freshmen; looks old, may be inactive",
+      "verified": false
+    }
+  ],
+  "hall:kent-ridge": [
+    {
+      "url": "https://t.me/kentridgehall2020",
+      "label": "e-CBB 2020 channel",
+      "source": "t.me/s/kentridgehall2020: Kent Ridge Hall e-CBB 2020, a camp channel, likely inactive",
+      "verified": false
+    }
+  ],
+  "house:helix": [
+    {
+      "url": "https://t.me/helixhouse",
+      "label": "Telegram channel",
+      "source": "t.me/s/helixhouse: \"Information and Events for Helix Residents\"; not linked from an official page",
+      "verified": true
+    }
+  ],
+  "house:pioneer": [
+    {
+      "url": "https://t.me/nuspioneer",
+      "label": "Telegram channel",
+      "source": "t.me/s/nuspioneer; linked from Pioneer House's own Linktree linktr.ee/nuspioneer",
+      "verified": true
+    }
+  ]
+}

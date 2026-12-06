@@ -71,3 +71,225 @@
     font-size: 40px;
   }
 }
+
+/* The entry's row: the big link, plus the fold toggle on tablets and phones. */
+.head {
+  align-items: center;
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+}
+
+/*
+ * Desktop: the section whose pages show in the panel. The label keeps the hover slide and a 30px orange rule
+ * draws in the space it leaves, so the panel always points back to its entry.
+ */
+.link::before {
+  background-color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
+  content: "";
+  height: 2px;
+  left: 0;
+  position: absolute;
+  top: 50%;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.6s var(--spring);
+  width: 30px;
+}
+
+.active {
+  padding-left: 50px;
+}
+
+.active::before {
+  transform: scaleX(1);
+}
+
+@media (hover: hover) {
+  .link:hover::before {
+    transform: scaleX(1);
+  }
+}
+
+/* ---------- Desktop panel rows ----------
+ * No dividers; the rows spread over the full height of the big link list (the panel is pinned to it), so the first
+ * title's cap line meets the cap line of "Home" and the last description's baseline meets the baseline of
+ * "YIH Reopening". --rows-top / --rows-bottom take up the big links' extra leading (MenuOverlay.module.css sets them).
+ */
+.rows {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: space-between;
+  list-style: none;
+  margin: 0;
+  padding: var(--rows-top, 0px) 0 var(--rows-bottom, 0px);
+}
+
+.rowItem {
+  flex: none;
+}
+
+.row {
+  --spring: linear(0, 0.0981, 0.2624, 0.4154, 0.5418, 0.6424, 0.7212, 0.7828, 0.8308, 0.8683, 0.8974, 0.9201, 0.9378, 0.9515, 0.9623, 0.9706, 0.9771, 0.9822, 0.9861, 0.9892, 0.9916, 0.9934, 0.9949, 0.996, 1);
+  display: grid;
+  gap: 4px 16px;
+  grid-template-columns: minmax(0, 1fr) 24px;
+  padding: 0;
+  text-decoration: none;
+}
+
+.rowTitle {
+  color: var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa);
+  font-family: "Manrope", "Manrope Placeholder", sans-serif;
+  font-size: 24px;
+  font-weight: 500;
+  grid-column: 1;
+  letter-spacing: 0;
+  line-height: 130%;
+  transition: color 0.6s var(--spring), transform 0.6s var(--spring);
+}
+
+.rowText {
+  color: var(--token-0afd1640-42dc-4cc1-b5d4-5e8497504d30, gray);
+  font-family: "Manrope", "Manrope Placeholder", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  grid-column: 1;
+  letter-spacing: 0.01em;
+  line-height: 150%;
+  transition: transform 0.6s var(--spring);
+}
+
+.rowArrow {
+  align-self: center;
+  fill: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  height: 24px;
+  opacity: 0;
+  transform: translateX(-12px);
+  transition: opacity 0.6s var(--spring), transform 0.6s var(--spring);
+  width: 24px;
+}
+
+.row.current .rowTitle {
+  color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
+}
+
+@media (hover: hover) {
+  .row:hover .rowTitle {
+    color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
+    transform: translateX(16px);
+  }
+  .row:hover .rowText {
+    transform: translateX(16px);
+  }
+  .row:hover .rowArrow {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.row:focus-visible,
+.foldLink:focus-visible,
+.toggle:focus-visible {
+  outline: 2px solid var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
+  outline-offset: 2px;
+}
+
+/* ---------- Tablet and phone: fold-out list ---------- */
+.foldItem {
+  width: 100%;
+}
+
+.toggle {
+  --spring: linear(0, 0.0981, 0.2624, 0.4154, 0.5418, 0.6424, 0.7212, 0.7828, 0.8308, 0.8683, 0.8974, 0.9201, 0.9378, 0.9515, 0.9623, 0.9706, 0.9771, 0.9822, 0.9861, 0.9892, 0.9916, 0.9934, 0.9949, 0.996, 1);
+  align-items: center;
+  background: none;
+  border: 0;
+  border-radius: 50%;
+  color: var(--token-0afd1640-42dc-4cc1-b5d4-5e8497504d30, gray);
+  cursor: pointer;
+  display: flex;
+  flex: none;
+  height: 48px;
+  justify-content: center;
+  padding: 0;
+  transition: color 0.6s var(--spring), transform 0.6s var(--spring);
+  width: 48px;
+}
+
+.toggle svg {
+  height: 28px;
+  width: 28px;
+}
+
+.toggleOpen {
+  color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
+  transform: rotate(180deg);
+}
+
+@media (hover: hover) {
+  .toggle:hover {
+    color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
+  }
+}
+
+.fold {
+  overflow: hidden;
+}
+
+.foldList {
+  border-left: 1px solid var(--token-53bffd67-7f50-4dcf-acfc-b8c0ff38d33d, #303030);
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  margin: 4px 0 20px;
+  padding: 0 0 0 24px;
+}
+
+.foldLink {
+  --spring: linear(0, 0.0981, 0.2624, 0.4154, 0.5418, 0.6424, 0.7212, 0.7828, 0.8308, 0.8683, 0.8974, 0.9201, 0.9378, 0.9515, 0.9623, 0.9706, 0.9771, 0.9822, 0.9861, 0.9892, 0.9916, 0.9934, 0.9949, 0.996, 1);
+  display: block;
+  padding: 8px 0;
+  text-decoration: none;
+  transition: padding-left 0.6s var(--spring);
+}
+
+.foldText {
+  color: var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa);
+  display: block;
+  font-family: "Manrope", "Manrope Placeholder", sans-serif;
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 140%;
+  transition: color 0.6s var(--spring);
+}
+
+.foldLink.current .foldText {
+  color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
+}
+
+@media (hover: hover) {
+  .foldLink:hover {
+    padding-left: 16px;
+  }
+  .foldLink:hover .foldText {
+    color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
+  }
+}
+
+@media (max-width: 809px) {
+  .foldList {
+    padding-left: 20px;
+  }
+  .foldLink {
+    padding: 7px 0;
+  }
+  .foldText {
+    font-size: 18px;
+  }
+}

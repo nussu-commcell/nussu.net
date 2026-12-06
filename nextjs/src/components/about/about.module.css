@@ -133,20 +133,6 @@
 .comSec { align-items: center; background-color: var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa); display: flex; flex: none; flex-direction: column; flex-wrap: nowrap; gap: 0px; height: min-content; justify-content: flex-start; overflow: visible; padding: 150px 0px 0px 0px; position: relative; width: 100%; z-index: 2; }
 @media (min-width: 810px) and (max-width: 1279.98px) { .comSec { order: 9; } }
 @media (max-width: 809.98px) { .comSec { padding: 75px 0px 0px 0px; } }
-.comWrap { align-items: center; display: flex; flex: none; flex-direction: column; flex-wrap: nowrap; gap: 260px; height: 434px; justify-content: center; overflow: visible; padding: 0px; position: relative; width: 1208px; }
-@media (min-width: 810px) and (max-width: 1279.98px) { .comWrap { height: min-content; margin-top: -115px; width: 730px; } } /* UI fix: Framer fixed 74px, so the carousel hid behind the next section */
-@media (max-width: 809.98px) { .comWrap { flex-wrap: wrap; gap: 75px; height: min-content; overflow: hidden; width: 90%; } }
-.comInner { align-items: flex-start; display: flex; flex: none; flex-direction: column; flex-wrap: nowrap; gap: 15px; height: 100%; justify-content: flex-start; max-width: 100%; overflow: hidden; padding: 0px; position: relative; width: 1208px; }
-@media (min-width: 810px) and (max-width: 1279.98px) { .comInner { height: min-content; width: 730px; } }
-.comSlides { flex: none; height: 83%; max-height: 100%; overflow: visible; position: relative; width: 27%; }
-@media (min-width: 810px) and (max-width: 1279.98px) { .comSlides { height: 230px; order: 1; width: 196px; } }
-@media (max-width: 809.98px) { .comSlides { height: 372px; width: 99%; } }
-.comShow { flex: none; height: 100%; left: 0px; position: absolute; top: calc(50.00000000000002% - 100% / 2); width: 100%; }
-.slideCard { align-items: center; display: flex; flex-direction: column; flex-wrap: nowrap; gap: 12px; height: 450px; justify-content: flex-start; padding: 0px; position: relative; text-decoration: none; width: 400px; }
-.slideImg12 { border-bottom-left-radius: 12px; border-bottom-right-radius: 12px; border-top-left-radius: 12px; border-top-right-radius: 12px; flex: 1 0 0px; height: 1px; position: relative; width: 100%; }
-.slideImg14 { border-bottom-left-radius: 14px; border-bottom-right-radius: 14px; border-top-left-radius: 14px; border-top-right-radius: 14px; flex: 1 0 0px; height: 1px; position: relative; width: 100%; }
-.slideRow { align-items: center; display: flex; flex: none; flex-direction: row; flex-wrap: nowrap; height: 28px; justify-content: space-between; overflow: hidden; padding: 0px; position: relative; width: 100%; }
-.slideTitle { flex: none; height: auto; position: relative; white-space: pre; width: auto; }
 .clubsSec { align-items: center; background-color: var(--token-2507b644-ca70-48b4-8a80-9e3124a5c985, #fafafa); display: flex; flex: none; flex-direction: column; flex-wrap: nowrap; gap: 0px; height: min-content; justify-content: flex-start; overflow: visible; padding: 150px 0px 0px 0px; position: relative; width: 100%; z-index: 2; }
 @media (min-width: 810px) and (max-width: 1279.98px) { .clubsSec { order: 10; } }
 @media (max-width: 809.98px) { .clubsSec { padding: 75px 0px 0px 0px; } }
@@ -231,7 +217,7 @@
 /* Position holders */
 .holderName { margin: 0; font-family: "Inter", "Inter Placeholder", sans-serif; font-weight: 500; letter-spacing: -0.8px; text-align: left; color: rgb(51, 51, 51); }
 .holderRole { margin: 0; font: 500 20px/1.4em "Manrope", "Manrope Placeholder", sans-serif; letter-spacing: -0.5px; text-align: left; color: var(--token-1021654d-251a-4750-952b-de3f7005260e, rgb(136, 136, 136)); }
-.holderImg, .cellImg, .cellImgFixed, .slideImg12, .slideImg14 { will-change: transform; }
+.holderImg, .cellImg, .cellImgFixed { will-change: transform; }
 
 /* President's message */
 .pmContent { scrollbar-width: none; }
@@ -241,8 +227,23 @@
 .pmText a { color: inherit; text-decoration: none; }
 @media (max-width: 809.98px) { .pmText h2 { font-size: 20px; } .pmText :global(.s24) { font-size: 24px; line-height: 1.5em; } }
 
-/* Committees slides */
-.slideCard { display: flex; }
+/* Logo cards (committees, clubs, associate bodies): the whole card is the link. Hover lifts the card, grows the logo a
+   little and turns the name orange, on the site's 500/60 spring (CSS_SPRING in ds/motion.ts) and link colour curve. */
+.cellCard { align-items: center; border-radius: 10px; color: inherit; display: flex; flex-direction: column; gap: 20px; justify-content: center; text-decoration: none; width: 100%; }
+.cellLink { cursor: pointer; transition: transform 0.6s linear(0, 0.0981, 0.2624, 0.4154, 0.5418, 0.6424, 0.7212, 0.7828, 0.8308, 0.8683, 0.8974, 0.9201, 0.9378, 0.9515, 0.9623, 0.9706, 0.9771, 0.9822, 0.9861, 0.9892, 0.9916, 0.9934, 0.9949, 0.996, 1); }
+.cellLink .fillImg { transition: transform 0.6s linear(0, 0.0981, 0.2624, 0.4154, 0.5418, 0.6424, 0.7212, 0.7828, 0.8308, 0.8683, 0.8974, 0.9201, 0.9378, 0.9515, 0.9623, 0.9706, 0.9771, 0.9822, 0.9861, 0.9892, 0.9916, 0.9934, 0.9949, 0.996, 1); }
+.cellLink h6 { transition: color 0.2s cubic-bezier(0.12, 0.23, 0.5, 1); }
+@media (hover: hover) {
+  .cellLink:hover { transform: translateY(-6px); }
+  .cellLink:hover .fillImg { transform: scale(1.04); }
+  .cellLink:hover h6 { --framer-text-color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00); }
+}
+.cellLink:focus-visible { outline: 2px solid var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00); outline-offset: 4px; }
+.cellLink:focus-visible h6 { --framer-text-color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00); }
+/* Framer clipped these boxes; let the card lift and the focus ring show past the grid edge. */
+.clubsInner, .assocInner { overflow: visible; }
+@media (max-width: 809.98px) { .clubsWrap, .assocWrap { overflow: visible; } }
+@media (prefers-reduced-motion: reduce) { .cellLink, .cellLink .fillImg { transition: none; } .cellLink:hover, .cellLink:hover .fillImg { transform: none; } }
 
 /* the shell's Menu Trigger follows the body, so the body must not be re-ordered */
 @media (min-width: 810px) and (max-width: 1279.98px) { .body { order: 0; } }

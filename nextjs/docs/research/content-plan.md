@@ -449,3 +449,32 @@ From the peers and keywords, beyond the first plan:
 | Accessibility statement | all peers | /accessibility | none | not drafted, standard legal page |
 | Houses (Helix, LightHouse, Pioneer, Valour) | none | /houses | 720 (valour house 480) | held, ask NUSSU |
 | Careers, alumni, internships | UCL, Manchester jobs | none | 5,400, 390, 390 | skipped, NUS offices own them |
+
+
+---
+
+## Part 3: Houses, Acacia and the six units (3 Dec 2026)
+
+NUSSU Communications confirmed the four Houses, Acacia College and six units (ISR, commIT, ARCEU, NVE, Special Projects, Global Relations Unit) as NUSSU bodies. Additions to the tree in section 10:
+
+```
+/freshman
+  **/houses**                       NEW hub (nus houses 720)
+    /houses/helix                   NEW (nus helix house 110)
+    /houses/lighthouse              NEW (nus lighthouse 140)
+    /houses/pioneer                 NEW (nus pioneer house 140)
+    /houses/valour                  NEW (nus valour house 480)
+  /colleges/acacia                  NEW (fifth college)
+/about
+  /committees/isr                   NEW  (units sit under the committees hub)
+  /committees/commit                NEW
+  /committees/arceu                 NEW  (External Cell)
+  /committees/global-relations      NEW  (External Cell)
+  /committees/nve                   NEW
+  /committees/special-projects      NEW  (Student Life Cell)
+```
+
+New count: 20 + 1 hub (houses) = 21 hub or top-level pages, and 29 + 11 = 40 entity pages (14 clubs, 6 halls, 4 houses, 5 colleges, 11 committees and units). All have drafts except `/hostels`.
+The `Entity` type in section 13 gets two changes: `hub` adds `"houses"`, and `kind` adds `"house"` and `"NUSSU unit"`. The nav "Freshman" menu adds Houses.
+Edward's confirmations also change the plan: the Tourist Taskforce is a paid role (use on `/campus-guide` and `/get-involved`), Union Camp 2026 timing follows 2025, and `/events/runnus` and similar pages
+still wait on club facts.

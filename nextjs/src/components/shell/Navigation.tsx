@@ -32,6 +32,15 @@ export function Navigation({
 }) {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+  // Sticky header (Edward, 4 Dec 2026): a frosted glass bar fades in once the page scrolls; the smart header
+  // below slides it away on scroll down and brings it back on scroll up.
+  const [scrolled, setScrolled] = useState(false);
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 8);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
   const [hidden, setHidden] = useState(false);
   const navRef = useRef<HTMLElement | null>(null);
   const openRef = useRef(false);
@@ -44,7 +53,10 @@ export function Navigation({
   // Live menus: six entries on the main pages, five on blog posts and the 404, a template menu on work pages.
   const kind: MenuKind = menu ?? (pathname.startsWith("/work/") || pathname.startsWith("/blog/") ? "blog" : "full");
   const animated = variant !== "home";
-  const cls = [styles.nav, hidden && !open && styles.hidden, styles[variant], bp3 && styles.bp3, pathname === "/about" && styles.about, open && styles.open].filter(Boolean).join(" ");
+  // Pages rebuilt from Framer keep Framer's nav offset; every new page uses the home page's offset.
+  const framerPage = ["/", "/about", "/resources", "/freshman", "/campus-life", "/yih-reopening"].includes(pathname) || pathname.startsWith("/work/") || pathname.startsWith("/blog/");
+  const guide = variant === "default" && !framerPage;
+  const cls = [styles.nav, hidden && !open && styles.hidden, styles[variant], guide && styles.guide, bp3 && styles.bp3, pathname === "/about" && styles.about, styles.sticky, scrolled && styles.scrolled, open && styles.open].filter(Boolean).join(" ");
 
   // Smart header: hide on scroll down, show on scroll up. Never hides near the top, while the menu is
   // open, or while keyboard focus is inside the bar. Passive listener, throttled with rAF.
@@ -135,7 +147,7 @@ export function Navigation({
           </div>
         </div>
       </motion.nav>
-      <MenuOverlay open={open} current={active} bp3={bp3} kind={kind} onClose={close} />
+      <MenuOverlay open={open} current={active} path={pathname} bp3={bp3} kind={kind} onClose={close} />
     </>
   );
 }

@@ -3,7 +3,7 @@ import { Navigation, type MenuKind, type NavVariant } from "./Navigation";
 import styles from "./Page.module.css";
 
 /**
- * The frame every route except /fop renders in: fixed Navigation, the page body, then the sticky Footer.
+ * The frame every route renders in: fixed Navigation, the page body, then the sticky Footer.
  * Put your sections in `children`; do not add Navigation, Footer or the 40px Menu Trigger yourself.
  *
  * Optional props (defaults are the common Framer setup, used by Campus Life, Resources, Freshman, 404):

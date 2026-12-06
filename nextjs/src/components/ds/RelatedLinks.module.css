@@ -59,6 +59,13 @@
   width: 32px;
 }
 
+/* Desktop rows: the arrow takes no room, so the grey text ends exactly where the rule ends. */
+@media (min-width: 810px) {
+  .arrow {
+    display: none;
+  }
+}
+
 .arrow svg {
   display: block;
   height: 100%;

@@ -1,0 +1,30 @@
+.link {
+  align-items: center;
+  color: var(--token-344c1d07-4a95-4174-b644-c53d4db8840d, #003d7c);
+  display: inline-flex;
+  font-family: "Manrope", "Manrope Placeholder", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  gap: 8px;
+  margin-top: 48px;
+  text-decoration: none;
+  transition: color 0.6s linear(0, 0.0981, 0.2624, 0.4535, 0.6354, 0.7873, 0.8997, 0.9741, 1);
+}
+
+.link svg {
+  transition: transform 0.6s linear(0, 0.0981, 0.2624, 0.4535, 0.6354, 0.7873, 0.8997, 0.9741, 1);
+}
+
+.link:focus-visible {
+  outline: 2px solid var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
+  outline-offset: 4px;
+}
+
+@media (hover: hover) {
+  .link:hover {
+    color: var(--token-7b3bf30e-65f7-4cb4-ba22-c3ecbe3743d5, #ef7b00);
+  }
+  .link:hover svg {
+    transform: translateX(-4px);
+  }
+}

@@ -20,6 +20,11 @@ The YST Conservatory Club serves students of the Yong Siew Toh Conservatory of M
 - Under NUS Regulation 9, every full-time undergraduate is a member of the constituent club of their faculty, and the club is managed by a management committee elected by its members. Each club sends representatives to the NUSSU Council, so your faculty's voice reaches the Union.
 - The club's budget is approved each year by the Dean of its Faculty or equivalent, and its funds are held by the University.
 
+## Structure
+
+- The club was set up in 2018 with the election of its first Student Management Committee. Every registered YST undergraduate is automatically a member of NUSSU and the Conservatory Club.
+- Its remit: student engagement, promoting students' interests, awareness of school policies, welfare activities and feedback on student life. The page listed the 7th Student Management Committee.
+
 ## How to join
 
 Conservatory students are members automatically.
@@ -28,6 +33,7 @@ Browse every group on [NUSync's club sign-up page](https://nusync.nus.edu.sg/clu
 
 ## Contact
 
+- Instagram: @yststudentlife
 - TODO: add official links and contact once confirmed by the body.
 - NUSSU feedback form: in the footer of every page.
 
@@ -50,6 +56,7 @@ Back to the [Clubs hub](/clubs) and the [About page](/about).
 - https://nussu.net/about
 - https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/Regn09.pdf
 - https://www.ystmusic.nus.edu.sg/event/soundbites-090326
+- https://ystmusic.nus.edu.sg/student-leadership
 
 ## Open items
 

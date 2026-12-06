@@ -3,7 +3,10 @@
 import { readFileSync } from "node:fs";
 import { chromium } from "playwright";
 const OURS = (process.env.OURS_URL || "http://localhost:3400").replace(/\/$/, "");
-const routes = [...readFileSync("qa/framer/routes.txt", "utf8").split("\n").filter(Boolean)];
+// Routes: the Framer list plus every URL in the sitemap (src/app/sitemap.ts), so new pages are crawled too.
+const sitemapXml = await (await fetch(OURS + "/sitemap.xml")).text();
+const fromSitemap = [...sitemapXml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname || "/");
+const routes = [...new Set([...readFileSync("qa/framer/routes.txt", "utf8").split("\n").filter(Boolean), ...fromSitemap])];
 const b = await chromium.launch({ channel: "chromium" });
 const hrefs = new Map(), problems = [];
 let i = 0;

@@ -46,7 +46,7 @@ export function Intro() {
           {/* Tablet */}
           <svg className={`${s.heading} ${s.hTablet}`} viewBox="0 0 740 352">
             <foreignObject width="100%" height="100%" style={{ overflow: "visible" }}>
-              <h1 className={s.fx} style={heading("97.7349233703497px", "67px")}>
+              <div role="heading" aria-level={1} className={s.fx} style={heading("97.7349233703497px", "67px")}>
                 <span style={spanStyle("97.7349233703497px")}>Empowering </span>
                 <span style={spanStyle("97.7349233703497px")}>
                   <br />
@@ -56,13 +56,13 @@ export function Intro() {
                   <br />
                 </span>
                 <span style={spanStyle("97.7349233703497px")}>Shaping Futures.</span>
-              </h1>
+              </div>
             </foreignObject>
           </svg>
           {/* Phone */}
           <svg className={`${s.heading} ${s.hPhone} ${s.svgPhone}`} viewBox="0 0 315 250">
             <foreignObject width="100%" height="100%" style={{ overflow: "visible" }}>
-              <h1 className={s.fx} style={heading("52.114094004044674px", "30.58410604226283px")}>
+              <div role="heading" aria-level={1} className={s.fx} style={heading("52.114094004044674px", "30.58410604226283px")}>
                 <span style={spanStyle("52.114094004044674px")}>Empowering </span>
                 <span style={spanStyle("52.114094004044674px")}>
                   <br />
@@ -76,7 +76,7 @@ export function Intro() {
                   <br />
                 </span>
                 <span style={spanStyle("52.114094004044674px")}>Futures.</span>
-              </h1>
+              </div>
             </foreignObject>
           </svg>
         </div>
