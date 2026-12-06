@@ -9,7 +9,7 @@ const pages: [string, string, string][] = [
   ["Campus Life", "/campus-life", "Events and student groups run by NUSSU."],
   ["Resources", "/resources", "Guides for new NUS students and weekly event updates."],
   ["Freshman", "/freshman", "Freshman orientation 2026: camps, FOP, RAG & Flag, Student Life Fair, Open House Student Village."],
-  ["FOP", "/fop", "Orientation finder for freshman orientation projects."],
+  ["FOP", "/fop", "The Freshman Orientation Programme: 2026 camp dates, signature events and sign-up links."],
   ["YIH Reopening", "/yih-reopening", "Yusof Ishak House reopening on 15 October 2025."],
   ["Campus Tour", "/campus-tour", "Book a student-led NUS campus tour, blackout dates and visitor rules."],
 ];

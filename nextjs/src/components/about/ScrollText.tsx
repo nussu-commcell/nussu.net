@@ -17,9 +17,9 @@ const MIDDLE = " dedicated to promoting and safeguarding the interests and welfa
 const LAST = "The Union strives to be approachable and useful, supporting students throughout their university journey.";
 
 const PICTURES = [
-  { file: "3aKJ6O4CJ5zaY4fMCmv9nqVvGE.jpg", w: 880, h: 528, alt: "about me 01", cls: s.stPic1 },
-  { file: "zwiMPCwVFWQqnPmfB1tkYxZ3sq0.jpg", w: 799, h: 541, alt: "example 02", cls: s.stPic2 },
-  { file: "AsvHsMkh1Xz7bTFLRnImf8VJs.jpg", w: 965, h: 650, alt: "example 03", cls: s.stPic3 },
+  { file: "3aKJ6O4CJ5zaY4fMCmv9nqVvGE.jpg", w: 880, h: 528, alt: "The NUS sign at Kent Ridge, with greenery and faculty buildings behind", cls: s.stPic1 },
+  { file: "zwiMPCwVFWQqnPmfB1tkYxZ3sq0.jpg", w: 799, h: 541, alt: "The orange NUS sign against a blue sky", cls: s.stPic2 },
+  { file: "AsvHsMkh1Xz7bTFLRnImf8VJs.jpg", w: 965, h: 650, alt: "The NUS sign in front of NUS Business School", cls: s.stPic3 },
 ];
 
 export function ScrollText() {

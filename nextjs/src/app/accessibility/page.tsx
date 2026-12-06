@@ -79,9 +79,7 @@ export default function AccessibilityPage() {
                 <Points
                   items={[
                     "Grey text, such as the line under a page title and small labels, is lighter than the 4.5 to 1 contrast ratio that WCAG AA asks for on normal text. It is about 3.8 to 1.",
-                    "The menu bar has no background, so on long pages the logo can sit on top of the text as you scroll.",
                     "Older pages, such as Home, About and Freshman, use scroll-driven motion, and Freshman has an interactive 3D lanyard. They may not follow the reduced motion setting.",
-                    "Some event photos on older pages carry placeholder descriptions left over from the site template, not a description of the photo.",
                   ]}
                 />
               ),

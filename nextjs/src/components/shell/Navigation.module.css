@@ -1,8 +1,8 @@
 /*
  * Framer "Navigation": fixed bar with the NUSSU logo, the burger and the Linktree pill.
- * default  = most pages (fixed; on phones it scrolls away and the Linktree pill hides until the menu opens)
+ * default  = most pages (fixed; on phones the Linktree pill hides until the menu opens)
  * compact  = work and blog pages (fixed, 40px top padding only, full bar at every width)
- * home     = the home page (absolute, 20px padding, bar centred in a 64px strip)
+ * home     = the home page (fixed, 20px padding, bar centred in a 64px strip)
  * bp3      = the page only has three Framer breakpoints: the tablet layout runs up to 1439px.
  */
 .nav {
@@ -23,6 +23,19 @@
   top: 0;
   width: 100%;
   z-index: 9;
+  /* Smart header: slides away on scroll down, back on scroll up (see Navigation.tsx). The individual
+     `translate` property composes with the transform that motion sets for the entrance animation. */
+  transition: translate 250ms ease;
+}
+
+.hidden {
+  translate: 0 -100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav {
+    transition: none;
+  }
 }
 
 .compact {
@@ -40,7 +53,6 @@
   align-items: center;
   flex-direction: column;
   padding: 20px 0;
-  position: absolute;
   z-index: 10;
 }
 
@@ -253,9 +265,6 @@
     align-items: center;
     flex-direction: column;
   }
-  .default {
-    position: absolute;
-  }
   .wrapper {
     flex: none;
     max-width: 90%;
@@ -265,10 +274,6 @@
   .default:not(.open) .linktreeHolder,
   .home:not(.open) .linktreeHolder {
     display: none;
-  }
-  /* Framer home phone: the bar sits 1766px down the body (top:1766px), not at the top. */
-  .home {
-    top: 1766px;
   }
   .default:not(.open) .burgerHolder,
   .home:not(.open) .burgerHolder {
@@ -286,7 +291,7 @@
 .nav.sticky {
   position: fixed;
   top: 0;
-  transition: padding 0.45s cubic-bezier(0.4, 0, 0, 1);
+  transition: padding 0.45s cubic-bezier(0.4, 0, 0, 1), translate 250ms ease;
 }
 
 .nav.sticky::before {
@@ -328,5 +333,11 @@
   .nav.sticky.scrolled:not(.open) {
     padding-bottom: 10px;
     padding-top: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav.sticky {
+    transition: none;
   }
 }

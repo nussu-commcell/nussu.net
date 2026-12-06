@@ -56,10 +56,10 @@ export const SEO: Record<string, SeoEntry> = {
     crumbs: [CAMPUS],
   },
   "/fop": {
-    title: pageTitle("NUS FOP Orientation Finder"),
+    title: pageTitle("NUS FOP 2026"),
     description:
-      "NUS FOP orientation finder: filter camps, RAG & Flag and faculty events by school and interest to plan your freshman orientation with NUSSU.",
-    og: { title: "NUS FOP Orientation Finder", eyebrow: "Freshman" },
+      "NUS FOP 2026: camp dates for hostels, faculty clubs and international students, NUSSU's RAG & Flag, Student Life Fair and Supernova, and where to sign up.",
+    og: { title: "NUS FOP 2026", eyebrow: "Freshman" },
     crumbs: [{ label: "Freshman", href: "/freshman" }, { label: "FOP", href: "/fop" }],
   },
   "/yih-reopening": {
