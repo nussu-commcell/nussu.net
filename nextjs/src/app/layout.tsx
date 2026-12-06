@@ -4,6 +4,8 @@ import "./globals.css";
 import { SITE_URL, DEFAULT_TITLE, DEFAULT_DESCRIPTION, SITE_NAME } from "@/lib/site";
 import { JsonLd } from "@/components/ds/JsonLd";
 import { OG_SIZE, ogImagePath, siteSchema } from "@/lib/seo";
+import { CLARITY_LOADER } from "@/lib/measurement";
+import { PostHogLoader } from "@/components/measurement/PostHogLoader";
 
 const OG_IMAGE = { url: ogImagePath("NUS Students' Union (NUSSU)", "Events and student welfare"), ...OG_SIZE, alt: SITE_NAME };
 
@@ -36,6 +38,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <Script id="ga4" strategy="afterInteractive">{`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-7RFLG1JT42');`}</Script>
             <Script src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2504205396698437" crossOrigin="anonymous" strategy="afterInteractive" />
             <Script src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "65c1b8d33c464887a3a183bf4fd03813"}' strategy="afterInteractive" />
+            {/* Microsoft Clarity and PostHog: src/lib/measurement.ts (production host only, after load). */}
+            {CLARITY_LOADER && <Script id="clarity" strategy="afterInteractive">{CLARITY_LOADER}</Script>}
+            <PostHogLoader />
           </>
         )}
       </body>
