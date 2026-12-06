@@ -31,6 +31,16 @@ Breakpoints are Framer's: desktop >= 1440, laptop 1280..1439, tablet 810..1279, 
 To add a project or a weekly post: add an entry to `src/content/work.ts` or `blog.ts`; the page,
 the lists and the sitemap pick it up.
 
+## Blog link previews
+
+Every `/blog/<slug>` shares as a real NUS photo, 1200x630, with the NUSSU logo top left and a soft shade behind it
+(the shared blog template, `~/Images/Logos/_tools/og_blog.py nussu`). The weekly issues are poster roundups with no
+photo of their own, so `src/lib/blog-og.ts` matches the item titles to a theme (RAG & Flag, camps, volunteering, ...)
+from `src/content/blog-og.json` and picks one of that theme's photos by week. The finished JPEGs are in
+`public/og/blog/<photo>.jpg`. A new issue needs nothing. To add or change photos, edit `blog-og.json` (photo keys are
+files in `public/images/{nussu,clubs,residences}`) and run `node scripts/og-blog.mjs` (needs Chrome, on the laptop),
+then commit the JPEGs.
+
 ## Hosting
 
 Vercel project `nussu-net` (Kelin Studio team), Git-connected to `nussu-commcell/nussu.net`, Root

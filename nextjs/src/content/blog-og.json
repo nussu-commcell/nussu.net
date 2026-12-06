@@ -1,0 +1,427 @@
+{
+  "note": "Photo pool for the blog link previews. Each issue is matched to a theme by the words in its item titles, then gets one of that theme's photos (the week number picks which). Photo keys are file names in public/images/{nussu,clubs,residences}. Run scripts/og-blog.mjs after changing this file.",
+  "themes": [
+    {
+      "id": "rag-flag",
+      "match": [
+        "rag\\s*(&|and)\\s*flag",
+        "flag carnival",
+        "rag exposure",
+        "\\brag\\b"
+      ],
+      "photos": [
+        "rag-flag",
+        "rag-float",
+        "rag-day",
+        "stage-flags"
+      ]
+    },
+    {
+      "id": "supernova",
+      "match": [
+        "supernova",
+        "charlie puth",
+        "concert",
+        "music festival",
+        "nebula"
+      ],
+      "photos": [
+        "supernova-stage",
+        "concert-night",
+        "dance-stage"
+      ]
+    },
+    {
+      "id": "performing",
+      "match": [
+        "dance",
+        "musical",
+        "a cappella",
+        "symphony",
+        "orchestra",
+        "guitar",
+        "fingerstyle",
+        "wushu",
+        "piano",
+        "choir",
+        "recital",
+        "production",
+        "estrella",
+        "emerge"
+      ],
+      "photos": [
+        "festival-dance",
+        "dance-stage",
+        "wushu",
+        "concert-night"
+      ]
+    },
+    {
+      "id": "camp",
+      "match": [
+        "camp\\b",
+        "orientation",
+        "\\bfop\\b",
+        "o'week",
+        "\\bogl\\b",
+        "\\bohl\\b",
+        "freshm[ae]n",
+        "welcome tea"
+      ],
+      "photos": [
+        "union-camp",
+        "union-camp-crowd",
+        "orientation-beach",
+        "orientation-team",
+        "field-friends"
+      ]
+    },
+    {
+      "id": "open-house",
+      "match": [
+        "open house",
+        "student life fair",
+        "student village",
+        "roadshow",
+        "walkabout",
+        "student innovation carnival"
+      ],
+      "photos": [
+        "open-house",
+        "student-life-fair",
+        "booth-game",
+        "mascot-finish"
+      ]
+    },
+    {
+      "id": "sustainability",
+      "match": [
+        "sustainab",
+        "\\bgreen\\b",
+        "\\beco",
+        "trees",
+        "climate",
+        "earth day",
+        "reusable",
+        "clothes swap",
+        "seed",
+        "planet",
+        "garden",
+        "nature"
+      ],
+      "photos": [
+        "tree-planting-2",
+        "nature-walk"
+      ]
+    },
+    {
+      "id": "sports",
+      "match": [
+        "\\brun\\b",
+        "runnus",
+        "charity run",
+        "splashdown",
+        "floorball",
+        "sports",
+        "biathlon",
+        "climbnus",
+        "inter-faculty games",
+        "\\bifg\\b",
+        "sunnus",
+        "volleyball",
+        "badminton",
+        "basketball",
+        "formula sae"
+      ],
+      "photos": [
+        "run",
+        "basketball",
+        "badminton",
+        "cheer",
+        "valour-2",
+        "business-1",
+        "business-2"
+      ]
+    },
+    {
+      "id": "health",
+      "match": [
+        "blood",
+        "health",
+        "screening",
+        "nursing",
+        "medic",
+        "audiology",
+        "pharm",
+        "first aid",
+        "bone marrow",
+        "wellness",
+        "yoga",
+        "meditat",
+        "counsel",
+        "mental",
+        "happiness"
+      ],
+      "photos": [
+        "nursing",
+        "counselling"
+      ]
+    },
+    {
+      "id": "volunteer",
+      "match": [
+        "volunteer",
+        "\\bcsc\\b",
+        "community service",
+        "fundraiser",
+        "donation",
+        "heart",
+        "paint-a-home",
+        "wao",
+        "pro bono",
+        "dignity",
+        "outreach",
+        "charity"
+      ],
+      "photos": [
+        "community-service-1",
+        "community-service-2",
+        "freshman-gift",
+        "tree-planting-2"
+      ]
+    },
+    {
+      "id": "career-tech",
+      "match": [
+        "hack",
+        "career",
+        "\\baws\\b",
+        "workshop",
+        "tech",
+        "\\bai\\b",
+        "hackathon",
+        "enterprise",
+        "pitch",
+        "stock",
+        "case comp",
+        "commit",
+        "html",
+        "photoshop",
+        "illustrator",
+        "premiere",
+        "talent",
+        "invest",
+        "entrepreneur",
+        "learning journey",
+        "shopee",
+        "google",
+        "analytics",
+        "data"
+      ],
+      "photos": [
+        "computing-1",
+        "computing-2",
+        "capt-2",
+        "workshop-group",
+        "workshop-room"
+      ]
+    },
+    {
+      "id": "talks",
+      "match": [
+        "forum",
+        "dialogue",
+        "lecture",
+        "speaker",
+        "\\btalk",
+        "fireside",
+        "survey",
+        "policy",
+        "foreign",
+        "ministerial",
+        "sharing",
+        "success",
+        "friendships",
+        "thesis",
+        "showcase",
+        "information session",
+        "human library",
+        "model cabinet",
+        "security"
+      ],
+      "photos": [
+        "lifelong-learning",
+        "law-1",
+        "students-walking",
+        "study-table"
+      ]
+    },
+    {
+      "id": "perks",
+      "match": [
+        "promo",
+        "perks",
+        "giveaway",
+        "discount",
+        "bizcom",
+        "welfare",
+        "paylah",
+        "voucher",
+        "goodie",
+        "casetify",
+        "zenyum",
+        "starter pack",
+        "merch"
+      ],
+      "photos": [
+        "freshman-gift",
+        "plushies",
+        "freshmen-mascot",
+        "mascot-finish",
+        "gong"
+      ]
+    },
+    {
+      "id": "recruitment",
+      "match": [
+        "recruit",
+        "exco",
+        "hiring",
+        "associates",
+        "ambassador",
+        "docent",
+        "organising committee",
+        "sub-?comm"
+      ],
+      "photos": [
+        "nussu-council",
+        "recruitment-booths",
+        "student-life-fair",
+        "field-friends"
+      ]
+    },
+    {
+      "id": "cny",
+      "match": [
+        "\\bcny\\b",
+        "lunar",
+        "chinese new year",
+        "lion dance",
+        "photowalk"
+      ],
+      "photos": [
+        "lion-dance",
+        "gong"
+      ]
+    },
+    {
+      "id": "awards",
+      "match": [
+        "award",
+        "\\bnaa\\b",
+        "graduat",
+        "achievement"
+      ],
+      "photos": [
+        "graduation",
+        "award-plaques"
+      ]
+    },
+    {
+      "id": "alumni",
+      "match": [
+        "alumni",
+        "homecoming"
+      ],
+      "photos": [
+        "homecoming"
+      ]
+    },
+    {
+      "id": "stargazing",
+      "match": [
+        "stargaz",
+        "telescope",
+        "astronom"
+      ],
+      "photos": [
+        "stargazing"
+      ]
+    },
+    {
+      "id": "hall-life",
+      "match": [
+        "\\bhall\\b",
+        "kevii",
+        "kent ridge hall",
+        "temasek hall",
+        "raffles",
+        "eusoff",
+        "sheares",
+        "tembusu",
+        "\\brc4\\b",
+        "college",
+        "residen"
+      ],
+      "photos": [
+        "raffles-2",
+        "eusoff-2",
+        "capt-2",
+        "pioneer-2",
+        "tembusu-2"
+      ]
+    },
+    {
+      "id": "culture-craft",
+      "match": [
+        "crochet",
+        "craft",
+        "culture",
+        "gimbap",
+        "waltz",
+        "market",
+        "tea party",
+        "beach day",
+        "exchange",
+        "international",
+        "buddy",
+        "movie",
+        "party",
+        "halloween",
+        "valentine",
+        "makers"
+      ],
+      "photos": [
+        "exchange-booth",
+        "foosball",
+        "workshop-room",
+        "booth-game",
+        "orientation-beach"
+      ]
+    }
+  ],
+  "weekThemes": [
+    {
+      "id": "exam",
+      "match": [
+        "exam",
+        "reading",
+        "recess"
+      ],
+      "photos": [
+        "library",
+        "study-table"
+      ]
+    }
+  ],
+  "fallback": [
+    "utown",
+    "utown-dusk",
+    "campus-building",
+    "students-walking",
+    "field-friends",
+    "yih",
+    "sports-centre",
+    "open-house"
+  ]
+}
