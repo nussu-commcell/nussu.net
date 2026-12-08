@@ -1,0 +1,16 @@
+{
+  "baseUrl": "https://nussu.net",
+  "routes": [
+    "/",
+    "/about",
+    "/blog",
+    "/work/supernova",
+    "/campus-guide",
+    "/academic-calendar",
+    "/accessibility"
+  ],
+  "ignoreConsole": [
+    "is not a function"
+  ],
+  "name": "nussu"
+}
