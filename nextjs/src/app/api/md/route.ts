@@ -1,5 +1,7 @@
 import { SITE_URL } from "@/lib/site";
 
+export const dynamic = "force-dynamic";
+
 /* Markdown copy of a page for agents. Reached by an `Accept: text/markdown` request (src/proxy.ts) or by
    adding .md to a page URL (next.config.ts rewrite). It reads the page's own HTML and keeps the <main> part. */
 
@@ -20,7 +22,7 @@ function toMarkdown(html: string): string {
     .replace(/<!--[\s\S]*?-->/g, "");
   s = s.replace(/<h([1-6])[^>]*>([\s\S]*?)<\/h\1>/gi, (_, l: string, t: string) => `\n\n${"#".repeat(Number(l))} ${t}\n\n`);
   s = s.replace(/<a [^>]*href="([^"]*)"[^>]*>([\s\S]*?)<\/a>/gi, (_, href: string, t: string) => {
-    const text = t.replace(/<[^>]+>/g, "").trim();
+    const text = t.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
     if (!text) return "";
     const url = href.startsWith("/") ? SITE_URL + href : href;
     return /^(https?:|mailto:|tel:)/.test(url) ? `[${text}](${url})` : text;
@@ -45,7 +47,7 @@ export async function GET(req: Request) {
   const raw = new URL(req.url).searchParams.get("path") ?? "/";
   const path = "/" + raw.replace(/^\/+/, "").replace(/\.md$/, "").replace(/^index$/, "");
   if (path.includes("..") || path.startsWith("//") || path.startsWith("/api")) return new Response("Not found\n", { status: 404 });
-  const res = await fetch(SITE_URL + path, { headers: { accept: "text/html" }, next: { revalidate: 3600 } });
+  const res = await fetch(new URL(req.url).origin + path, { headers: { accept: "text/html" } });
   const type = res.headers.get("content-type") ?? "";
   if (!res.ok || !type.includes("text/html")) return new Response("Not found\n", { status: 404 });
   const md = toMarkdown(await res.text());

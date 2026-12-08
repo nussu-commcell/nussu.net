@@ -14,7 +14,7 @@ const nextConfig: NextConfig = {
     return [
       // Agents find the markdown copy and llms.txt from the response headers (RFC 8288).
       { source: "/", headers: [{ key: "Link", value: '</index.md>; rel="alternate"; type="text/markdown", </llms.txt>; rel="describedby"' }] },
-      { source: "/:path((?!api|_next|metrics|og|framer|fonts|images|broadcasts|data).+)", headers: [{ key: "Link", value: '</:path.md>; rel="alternate"; type="text/markdown"' }] },
+      { source: "/:path((?!api|_next|metrics|og|framer|fonts|images|broadcasts|data|index\\.md).+)", headers: [{ key: "Link", value: '</:path.md>; rel="alternate"; type="text/markdown"' }] },
     ];
   },
   async redirects() {
