@@ -13,6 +13,8 @@ const NOISE = [
   /Failed to load resource: net::ERR_(BLOCKED_BY_CLIENT|FAILED|ABORTED)/i,
   /Content Security Policy.*(googletagmanager|google|facebook|clarity)/i,
   /ResizeObserver loop/i,
+  // Next.js link prefetch: a 404 here only means no prefetch data, the click still loads the page.
+  /Failed to load resource.*404.*[?&]_rsc=/i,
   ...(cfg.ignoreConsole || []).map((s) => new RegExp(s, 'i')),
 ];
 const noisy = (t) => NOISE.some((r) => r.test(t));
@@ -33,8 +35,8 @@ for (const route of routes) {
 test('home: no console errors or broken same-site requests', async ({ page, baseURL }) => {
   const errors = [];
   const bad = [];
-  page.on('console', (m) => { if (m.type() === 'error' && !noisy(m.text() + ' ' + (m.location().url || ''))) errors.push(m.text().slice(0, 300)); });
-  page.on('pageerror', (e) => { if (!noisy(String(e))) errors.push('pageerror: ' + String(e).slice(0, 300)); });
+  page.on('console', (m) => { if (m.type() === 'error' && !noisy(m.text() + ' ' + (m.location().url || ''))) errors.push(m.text().slice(0, 300) + (m.location().url ? ' @ ' + m.location().url : '')); });
+  page.on('pageerror', (e) => { if (!noisy(String(e) + ' ' + String(e.stack || ''))) errors.push('pageerror: ' + String(e).slice(0, 300) + ' | ' + String(e.stack || '').split('\n').slice(1, 4).join(' ').slice(0, 400)); });
   const ignoreReq = (cfg.ignoreRequests || []).map((s) => new RegExp(s, 'i'));
   page.on('response', (r) => {
     const u = r.url();
