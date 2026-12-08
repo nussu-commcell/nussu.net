@@ -11,9 +11,6 @@ const SECURITY_HEADERS = [
 ];
 
 const nextConfig: NextConfig = {
-  async headers() {
-    return [{ source: "/:path*", headers: SECURITY_HEADERS },];
-  },
   trailingSlash: false,
   images: { unoptimized: true },
   async rewrites() {
@@ -25,6 +22,7 @@ const nextConfig: NextConfig = {
   },
   async headers() {
     return [
+      { source: "/:path*", headers: SECURITY_HEADERS },
       // Agents find the markdown copy and llms.txt from the response headers (RFC 8288).
       { source: "/", headers: [{ key: "Link", value: '</index.md>; rel="alternate"; type="text/markdown", </llms.txt>; rel="describedby"' }] },
       { source: "/:path((?!api|_next|metrics|og|framer|fonts|images|broadcasts|data|index\\.md).+)", headers: [{ key: "Link", value: '</:path.md>; rel="alternate"; type="text/markdown"' }] },
