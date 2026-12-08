@@ -20,13 +20,13 @@ function toMarkdown(html: string): string {
   let s = main
     .replace(/<(script|style|svg|noscript|template|canvas|video|picture)[\s\S]*?<\/\1>/gi, "")
     .replace(/<!--[\s\S]*?-->/g, "");
-  s = s.replace(/<h([1-6])[^>]*>([\s\S]*?)<\/h\1>/gi, (_, l: string, t: string) => `\n\n${"#".repeat(Number(l))} ${t}\n\n`);
   s = s.replace(/<a [^>]*href="([^"]*)"[^>]*>([\s\S]*?)<\/a>/gi, (_, href: string, t: string) => {
     const text = t.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
     if (!text) return "";
     const url = href.startsWith("/") ? SITE_URL + href : href;
     return /^(https?:|mailto:|tel:)/.test(url) ? `[${text}](${url})` : text;
   });
+  s = s.replace(/<h([1-6])[^>]*>([\s\S]*?)<\/h\1>/gi, (_, l: string, t: string) => `\n\n${"#".repeat(Number(l))} ${t}\n\n`);
   s = s
     .replace(/<(strong|b)[^>]*>([\s\S]*?)<\/\1>/gi, "**$2**")
     .replace(/<li[^>]*>/gi, "\n- ")
