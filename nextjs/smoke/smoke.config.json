@@ -9,8 +9,5 @@
     "/academic-calendar",
     "/accessibility"
   ],
-  "ignoreConsole": [
-    "is not a function"
-  ],
   "name": "nussu"
 }
