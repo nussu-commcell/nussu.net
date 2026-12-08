@@ -21,8 +21,7 @@ export function proxy(req: NextRequest) {
   const { pathname, search } = req.nextUrl;
   if (!pathname.startsWith("/metrics")) {
     const url = req.nextUrl.clone();
-    url.pathname = "/api/md";
-    url.search = `?path=${encodeURIComponent(pathname)}`;
+    url.pathname = pathname === "/" ? "/api/md" : `/api/md${pathname}`;
     return NextResponse.rewrite(url);
   }
   const headers = new Headers(req.headers);

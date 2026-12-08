@@ -44,9 +44,9 @@ function toMarkdown(html: string): string {
   );
 }
 
-export async function GET(req: Request) {
-  const raw = new URL(req.url).searchParams.get("path") ?? "/";
-  const path = "/" + raw.replace(/^\/+/, "").replace(/\.md$/, "").replace(/^index$/, "");
+export async function GET(req: Request, ctx: { params: Promise<{ slug?: string[] }> }) {
+  const { slug = [] } = await ctx.params;
+  const path = "/" + slug.join("/").replace(/\.md$/, "").replace(/^index$/, "");
   if (path.includes("..") || path.startsWith("//") || path.startsWith("/api")) return new Response("Not found\n", { status: 404 });
   const res = await fetch(new URL(req.url).origin + path, { headers: { accept: "text/html" } });
   const type = res.headers.get("content-type") ?? "";
