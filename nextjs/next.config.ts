@@ -3,6 +3,20 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   trailingSlash: false,
   images: { unoptimized: true },
+  async rewrites() {
+    // Markdown copy of any page: /about.md, /index.md for the home page.
+    return [
+      { source: "/index.md", destination: "/api/md" },
+      { source: "/:slug(.+)\\.md", destination: "/api/md/:slug" },
+    ];
+  },
+  async headers() {
+    return [
+      // Agents find the markdown copy and llms.txt from the response headers (RFC 8288).
+      { source: "/", headers: [{ key: "Link", value: '</index.md>; rel="alternate"; type="text/markdown", </llms.txt>; rel="describedby"' }] },
+      { source: "/:path((?!api|_next|metrics|og|framer|fonts|images|broadcasts|data|index\\.md).+)", headers: [{ key: "Link", value: '</:path.md>; rel="alternate"; type="text/markdown"' }] },
+    ];
+  },
   async redirects() {
     return [
       // Old Netlify _redirects: bogus nested paths from Framer's relative links.

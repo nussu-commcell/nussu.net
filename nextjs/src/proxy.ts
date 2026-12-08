@@ -6,12 +6,24 @@
    The tag id here must be the one layout.tsx loads gtag.js with. */
 import { NextResponse, type NextRequest } from "next/server";
 
-export const config = { matcher: ["/metrics/:path*"] };
+/* The second matcher only runs for requests that ask for markdown (Accept: text/markdown): it serves the same
+   page as markdown through /api/md. Normal visitors never reach it. */
+export const config = {
+  matcher: [
+    "/metrics/:path*",
+    { source: "/((?!_next|api|metrics|og|framer|fonts|images|broadcasts|data).*)", has: [{ type: "header", key: "accept", value: ".*text/markdown.*" }] },
+  ],
+};
 
 const TAG_GATEWAY = "https://g-7rflg1jt42.fps.goog";
 
 export function proxy(req: NextRequest) {
   const { pathname, search } = req.nextUrl;
+  if (!pathname.startsWith("/metrics")) {
+    const url = req.nextUrl.clone();
+    url.pathname = pathname === "/" ? "/api/md" : `/api/md${pathname}`;
+    return NextResponse.rewrite(url);
+  }
   const headers = new Headers(req.headers);
   headers.delete("host");
   const country = req.headers.get("x-vercel-ip-country");
