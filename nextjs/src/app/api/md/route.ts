@@ -37,6 +37,7 @@ function toMarkdown(html: string): string {
     decode(s)
       .split("\n")
       .map((l) => l.replace(/[ \t]+/g, " ").trimEnd())
+      .filter((l) => l !== "-")
       .join("\n")
       .replace(/\n{3,}/g, "\n\n")
       .trim() + "\n"
