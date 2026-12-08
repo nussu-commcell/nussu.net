@@ -7,7 +7,7 @@ const nextConfig: NextConfig = {
     // Markdown copy of any page: /about.md, /index.md for the home page.
     return [
       { source: "/index.md", destination: "/api/md?path=/" },
-      { source: "/:path(.+)\\.md", destination: "/api/md?path=/:path" },
+      { source: "/:slug(.+)\\.md", destination: "/api/md?path=/:slug" },
     ];
   },
   async headers() {
