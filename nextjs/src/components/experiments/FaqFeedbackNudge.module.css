@@ -1,0 +1,29 @@
+/* A zero-height marker in the gap above the footer band; the line is placed over that gap, so the page keeps the
+ * same height with or without it. --rhythm is the block's own top padding (128px, 104px tablet, 72px phone). */
+.spot {
+  height: 0;
+  position: relative;
+  width: 100%;
+}
+
+.line {
+  color: var(--soft);
+  font-size: 20px;
+  line-height: 1.6;
+  margin: 0;
+  position: absolute;
+  top: calc(var(--rhythm) / -2);
+  transform: translateY(-50%);
+}
+
+.line a {
+  color: var(--orange);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 809px) {
+  .line {
+    font-size: 18px;
+  }
+}

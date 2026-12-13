@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { HandHeart, Music, Store, Tent, DoorOpen } from "lucide-react";
 import { Block, Callout, Channels, GuideFrame, LanyardHero, PHOTOS, PhotoCards, Schedule, type ScheduleGroup } from "@/components/blocks";
 import { Breadcrumbs } from "@/components/ds";
+import { FreshmanHeroActions } from "@/components/experiments/FreshmanHeroActions";
 import { FRESHMAN_FAQ } from "@/components/freshman/faq-data";
 import { HUB_GUIDES } from "@/content/guides";
 import { SEO, seoMetadata } from "@/lib/seo";
@@ -50,10 +51,7 @@ export default function FreshmanPage() {
           eyebrow="NUS FOP 2026"
           title="Freshman"
           lead="Welcome to NUS! Discover student life, exciting events, and all the resources you need. Join us at the NUS Freshmen Orientation Programme 2026: live, learn and play, and find out how to get the best out of an NUS education."
-          actions={[
-            { label: "NUS orientation site", href: ORIENTATION },
-            { label: "Telegram channel", href: TELEGRAM, variant: "outline" },
-          ]}
+          actionsSlot={<FreshmanHeroActions orientationHref={ORIENTATION} telegramHref={TELEGRAM} />}
           breadcrumbs={<Breadcrumbs items={[{ label: "Home", href: "/" }, ...SEO[PATH].crumbs]} />}
         />
       }

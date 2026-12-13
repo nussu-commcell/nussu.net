@@ -166,6 +166,7 @@ export function PhotoHero({
   title,
   lead,
   actions,
+  actionsSlot,
   image,
   media,
   logo,
@@ -177,6 +178,8 @@ export function PhotoHero({
   lead?: ReactNode;
   chips?: ChipItem[];
   actions?: Action[];
+  /** Buttons chosen on the client (an A/B test); used in place of `actions`. */
+  actionsSlot?: ReactNode;
   image?: Photo;
   media?: ReactNode;
   logo?: { src: string; alt: string };
@@ -197,7 +200,7 @@ export function PhotoHero({
             </h1>
             {lead && <p className={s.lead}>{lead}</p>}
             {/* Hero chips removed (Edward, 4 Dec 2026); `chips` stays in the props so callers still compile. */}
-            <Actions items={actions} className={s.heroActions} />
+            {actionsSlot ? <div className={s.heroActions}>{actionsSlot}</div> : <Actions items={actions} className={s.heroActions} />}
           </Appear>
           <Appear effect="info" className={cx(s.heroMedia, media != null && s.heroStage)} as="div">
             {media ??

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { Banknote, CalendarClock, Handshake, HeartHandshake, Home, Landmark, Tent, Users, UsersRound } from "lucide-react";
+import { InvolvedHeroActions } from "@/components/experiments/InvolvedHeroActions";
 import { FEEDBACK_URL } from "@/components/shell/data";
 import { ABOUT_CRUMB, HOME_CRUMB } from "@/components/pages/about/data";
 import { pageMetadata, titleFor } from "@/components/pages/about/meta";
@@ -37,10 +38,7 @@ export default function GetInvolvedPage() {
         title: "Get Involved",
         lead: "NUSSU is run by students, and every year it needs more. Here are the ways in.",
         chips: ["Committees", "Camps", "Clubs", "Volunteering", "Funding"],
-        actions: [
-          { label: "See the committees", href: "/committees" },
-          { label: "Student Life Fair", href: "/work/student-life-fair", variant: "outline" },
-        ],
+        actionsSlot: <InvolvedHeroActions />,
         image: PHOTOS.recruitment,
         photoTag: { label: "Run by students", tone: "light" },
       }}

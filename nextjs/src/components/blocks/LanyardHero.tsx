@@ -15,12 +15,15 @@ export function LanyardHero({
   title,
   lead,
   actions,
+  actionsSlot,
   breadcrumbs,
 }: {
   eyebrow?: string;
   title: string;
   lead?: ReactNode;
   actions?: Action[];
+  /** Buttons chosen on the client (an A/B test); used in place of `actions`. */
+  actionsSlot?: ReactNode;
   breadcrumbs?: ReactNode;
 }) {
   return (
@@ -33,7 +36,11 @@ export function LanyardHero({
             {title}
           </h1>
           {lead && <p className={s.lead}>{lead}</p>}
-          {actions && actions.length > 0 && (
+          {actionsSlot ? (
+            <div className={s.heroActions}>{actionsSlot}</div>
+          ) : (
+            actions &&
+            actions.length > 0 && (
             <div className={s.heroActions}>
               {actions.map((a) => (
                 <Button key={a.href} href={a.href} variant={a.variant ?? "solid"}>
@@ -41,6 +48,7 @@ export function LanyardHero({
                 </Button>
               ))}
             </div>
+            )
           )}
         </Appear>
         <div className={l.free} aria-label="Draggable NUS student card on a lanyard">

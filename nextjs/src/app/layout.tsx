@@ -6,6 +6,7 @@ import { JsonLd } from "@/components/ds/JsonLd";
 import { OG_SIZE, ogImagePath, siteSchema } from "@/lib/seo";
 import { CLARITY_LOADER } from "@/lib/measurement";
 import { PostHogLoader } from "@/components/measurement/PostHogLoader";
+import { OutboundClicks } from "@/components/measurement/OutboundClicks";
 
 const OG_IMAGE = { url: ogImagePath("NUS Students' Union (NUSSU)", "Events and student welfare"), ...OG_SIZE, alt: SITE_NAME };
 
@@ -42,6 +43,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             {/* Microsoft Clarity and PostHog: src/lib/measurement.ts (production host only, after load). */}
             {CLARITY_LOADER && <Script id="clarity" strategy="afterInteractive">{CLARITY_LOADER}</Script>}
             <PostHogLoader />
+            <OutboundClicks />
           </>
         )}
       </body>

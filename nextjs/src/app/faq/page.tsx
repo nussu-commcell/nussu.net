@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { FaqFeedbackNudge } from "@/components/experiments/FaqFeedbackNudge";
 import { Page } from "@/components/shell/Page";
 import { Breadcrumbs, JsonLd, PageIntro, breadcrumbSchema } from "@/components/ds";
 import { Block, FeatureGrid } from "@/components/blocks";
@@ -39,7 +40,9 @@ export default function FaqPage() {
           }))}
         />
       </Block>
-      <Block bottom="default" />
+      <Block bottom="default">
+        <FaqFeedbackNudge />
+      </Block>
     </Page>
   );
 }
