@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { SITE_NAME, SITE_URL, pageTitle } from "./site";
 import { SOCIAL_ICONS } from "@/components/shell/data";
+import { OG_SIZE, ogCardImage } from "./og-card";
 
 /** One place for the title, description, share image and breadcrumb of every existing route. */
 export type Crumb = { label: string; href?: string };
@@ -9,8 +10,8 @@ export type SeoEntry = {
   title: string;
   /** Under 160 characters, with the page's primary keyword. */
   description: string;
-  /** Text and eyebrow for /og. Work pages keep their cover photo instead. */
-  og?: { title: string; eyebrow: string };
+  /** Short title printed on the /og card (default: `title` without its " | Site" suffix); the card's description is this entry's description. */
+  og?: { title: string };
   /** Breadcrumb trail after "Home". The last item is the page itself. */
   crumbs: Crumb[];
 };
@@ -24,49 +25,49 @@ export const SEO: Record<string, SeoEntry> = {
     title: "NUS Students' Union (NUSSU) | Events and Student Welfare",
     description:
       "The NUS Students' Union (NUSSU) runs RAG & Flag, Union Camp, Supernova and welfare packs for NUS students. See events, news and how to get involved.",
-    og: { title: "NUS Students' Union (NUSSU)", eyebrow: "Events and student welfare" },
+    og: { title: "NUS Students' Union (NUSSU)" },
     crumbs: [],
   },
   "/about": {
     title: "About NUSSU: NUS Students' Union Council and Clubs",
     description:
       "About the NUS Students' Union (NUSSU): its vision, the 47th Executive Committee, constituent clubs, associate halls and colleges, and history since 1949.",
-    og: { title: "About NUSSU", eyebrow: "Council, clubs and history" },
+    og: { title: "About NUSSU" },
     crumbs: [{ label: "About", href: "/about" }],
   },
   "/resources": {
     title: pageTitle("NUS Student Resources"),
     description:
       "NUSSU guides for new NUS students: financial aid, scholarships and wellbeing support, plus weekly event updates from the NUS Students' Union.",
-    og: { title: "NUS Student Resources", eyebrow: "Guides and updates" },
+    og: { title: "NUS Student Resources" },
     crumbs: [{ label: "Resources", href: "/resources" }],
   },
   "/freshman": {
     title: pageTitle("NUS Freshman Orientation 2026"),
     description:
       "NUS freshman orientation 2026: FOP, RAG & Flag, Student Life Fair, Supernova, camp windows from 2 June to 6 July and the Open House Student Village.",
-    og: { title: "NUS Freshman Orientation 2026", eyebrow: "Freshman" },
+    og: { title: "NUS Freshman Orientation 2026" },
     crumbs: [{ label: "Freshman", href: "/freshman" }],
   },
   "/campus-life": {
     title: pageTitle("NUS Campus Life"),
     description:
       "Find NUS campus events and student groups: Supernova, Student Life Fair, Union Camp, welfare gifts and RAG & Flag, all run by the NUS Students' Union.",
-    og: { title: "NUS Campus Life", eyebrow: "Events and student groups" },
+    og: { title: "NUS Campus Life" },
     crumbs: [CAMPUS],
   },
   "/fop": {
     title: pageTitle("NUS FOP 2026"),
     description:
       "NUS FOP 2026: camp dates for hostels, faculty clubs and international students, NUSSU's RAG & Flag, Student Life Fair and Supernova, and where to sign up.",
-    og: { title: "NUS FOP 2026", eyebrow: "Freshman" },
+    og: { title: "NUS FOP 2026" },
     crumbs: [{ label: "Freshman", href: "/freshman" }, { label: "FOP", href: "/fop" }],
   },
   "/yih-reopening": {
     title: pageTitle("Yusof Ishak House Reopening"),
     description:
       "Yusof Ishak House reopening on 15 October 2025, 11am to 6pm: NUSSU history exhibit, Club Room, Computer Lab and cell booths on Level 4.",
-    og: { title: "Yusof Ishak House Reopening", eyebrow: "Campus Life" },
+    og: { title: "Yusof Ishak House Reopening" },
     crumbs: [CAMPUS, { label: "YIH Reopening", href: "/yih-reopening" }],
   },
   "/work/rag-flag": {
@@ -155,24 +156,22 @@ for (const [slug, b] of Object.entries(BLOG)) {
   SEO[`/blog/${slug}`] = {
     title: b.title,
     description: b.description,
-    og: { title: b.label, eyebrow: "NUS Events" },
+    og: { title: b.label },
     crumbs: [RES, { label: b.label, href: `/blog/${slug}` }],
   };
 }
 
 export const abs = (href: string) => (href.startsWith("http") ? href : `${SITE_URL}${href === "/" ? "" : href}`);
 
-/** Relative URL of the generated share image (1200x630). */
-export const ogImagePath = (title: string, eyebrow: string) => `/og?title=${encodeURIComponent(title)}&eyebrow=${encodeURIComponent(eyebrow)}`;
-
-export const OG_SIZE = { width: 1200, height: 630 };
+export { OG_SIZE };
 
 type Img = { url: string; width: number; height: number; alt: string; type?: string };
 
-/** Metadata for one route: title, description, canonical, Open Graph and Twitter. `image` overrides the generated one (work covers). */
+/** Metadata for one route: title, description, canonical, Open Graph and Twitter. `image` overrides the generated card (the home page's approved image). */
 export function seoMetadata(path: string, image?: Img): Metadata {
   const e = SEO[path];
-  const img: Img = image ?? { url: ogImagePath(e.og?.title ?? e.title, e.og?.eyebrow ?? "NUSSU"), ...OG_SIZE, alt: e.og?.title ?? e.title };
+  const short = e.og?.title ?? e.title.replace(/ \| .*$/, "");
+  const img: Img = image ?? ogCardImage({ title: short, description: e.description, path, alt: short });
   return {
     title: e.title,
     description: e.description,

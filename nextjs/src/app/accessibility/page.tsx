@@ -14,7 +14,6 @@ export const metadata: Metadata = pageMetadata({
   description: "Accessibility on nussu.net: what works, the problems we know about, and how to report a barrier to the NUS Students' Union.",
   path: PATH,
   ogTitle: "Accessibility",
-  section: "Legal",
 });
 
 const P = ({ t }: { t: string }) => (

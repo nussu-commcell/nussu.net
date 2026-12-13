@@ -15,7 +15,6 @@ export const metadata: Metadata = pageMeta({
   label: "NUS Houses",
   description: "The four NUS Houses, Helix, LightHouse, Pioneer and Valour: how a House differs from a hall and a college, and how to apply.",
   path: PATH,
-  eyebrow: "Freshman",
 });
 
 const faq: FaqEntry[] = [

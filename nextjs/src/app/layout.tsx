@@ -3,11 +3,13 @@ import Script from "next/script";
 import "./globals.css";
 import { SITE_URL, DEFAULT_TITLE, DEFAULT_DESCRIPTION, SITE_NAME } from "@/lib/site";
 import { JsonLd } from "@/components/ds/JsonLd";
-import { OG_SIZE, ogImagePath, siteSchema } from "@/lib/seo";
+import { siteSchema } from "@/lib/seo";
+import { ogCardImage } from "@/lib/og-card";
 import { CLARITY_LOADER } from "@/lib/measurement";
 import { PostHogLoader } from "@/components/measurement/PostHogLoader";
 
-const OG_IMAGE = { url: ogImagePath("NUS Students' Union (NUSSU)", "Events and student welfare"), ...OG_SIZE, alt: SITE_NAME };
+/** Fallback card for any route that sets no image of its own (the home page has its approved image). */
+const OG_IMAGE = ogCardImage({ title: SITE_NAME, description: DEFAULT_DESCRIPTION, path: "/", alt: SITE_NAME });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

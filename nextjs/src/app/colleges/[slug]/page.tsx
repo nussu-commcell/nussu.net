@@ -10,7 +10,7 @@ export const generateStaticParams = () => colleges.map((c) => ({ slug: c.slug })
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const e = collegeBySlug((await params).slug);
   if (!e) return {};
-  return pageMeta({ label: e.seo.title, description: e.seo.description, path: `/colleges/${e.slug}`, eyebrow: "Colleges" });
+  return pageMeta({ label: e.seo.title, description: e.seo.description, path: `/colleges/${e.slug}` });
 }
 
 export default async function CollegePage({ params }: { params: Promise<{ slug: string }> }) {

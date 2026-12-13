@@ -14,7 +14,6 @@ export const metadata: Metadata = pageMetadata({
   description: `${faqCount()} answers on NUSSU membership, the Council, orientation, events, clubs, halls, welfare and funding, grouped by topic for NUS students.`,
   path: PATH,
   ogTitle: "NUSSU FAQ",
-  section: "About",
 });
 
 export default function FaqPage() {

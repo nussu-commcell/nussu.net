@@ -11,7 +11,6 @@ export const metadata: Metadata = pageMeta({
   label: "Open House",
   description: "NUS Open House at University Town: what to see, the NUSSU Open House Student Village, and the questions to ask current students.",
   path: PATH,
-  eyebrow: "Freshman",
 });
 
 const crumbs = [{ label: "Home", href: "/" }, { label: "Freshman", href: "/freshman" }, { label: "Open House" }];

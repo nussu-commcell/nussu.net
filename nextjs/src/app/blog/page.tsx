@@ -7,7 +7,6 @@ export const metadata = campusMetadata({
   description: `All ${posts.length} weekly issues of This Week with NUSSU since January 2024: NUS events, recruitment and notices from NUSSU, clubs and halls, by year.`,
   path: "/blog",
   ogTitle: "NUS Weekly Updates",
-  eyebrow: "Blog",
 });
 
 export default function BlogPage() {

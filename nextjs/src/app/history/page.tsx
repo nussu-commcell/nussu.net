@@ -15,7 +15,6 @@ export const metadata: Metadata = pageMetadata({
   description: DESCRIPTION,
   path: PATH,
   ogTitle: "NUSSU History",
-  section: "About",
 });
 
 const sources = [

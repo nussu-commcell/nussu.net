@@ -41,6 +41,15 @@ from `src/content/blog-og.json` and picks one of that theme's photos by week. Th
 files in `public/images/{nussu,clubs,residences}`) and run `node scripts/og-blog.mjs` (needs Chrome, on the laptop),
 then commit the JPEGs.
 
+## Link previews
+
+- Pages: the shared page card, drawn by `/og?title=<short title>&desc=<one line>&path=</page>` (`src/app/og/route.tsx`, 1200x630 PNG,
+  Manrope, logo top left, title, description, url bottom left, orange bar; same layout as `~/Images/Logos/NUSSU/og/nussu-og-page-template.html`).
+  Every page helper (`seoMetadata`, `campusMetadata`, `pageMeta`, `pageMetadata`, `resourceMetadata`) builds it with `ogCardImage()` in
+  `src/lib/og-card.ts` from the page's own short title, meta description (cut to about 120 characters at a sentence break) and path.
+  A new page needs nothing extra: use one of those helpers and its card exists.
+- Blog issues: a real NUS photo with the logo (`public/og/blog/*.jpg`, `scripts/og-blog.mjs`). Home: `public/og/home-2026-12.jpg`. Both unchanged.
+
 ## Hosting
 
 Vercel project `nussu-net` (Kelin Studio team), Git-connected to `nussu-commcell/nussu.net`, Root

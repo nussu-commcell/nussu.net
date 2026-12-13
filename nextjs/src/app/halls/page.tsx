@@ -15,7 +15,6 @@ export const metadata: Metadata = pageMeta({
   label: "Halls",
   description: "The six NUS halls of residence on the NUSSU Council: Eusoff, Kent Ridge, King Edward VII, Raffles, Sheares and Temasek, and how to apply.",
   path: PATH,
-  eyebrow: "Freshman",
 });
 
 const faq: FaqEntry[] = [

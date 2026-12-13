@@ -16,7 +16,6 @@ export const metadata: Metadata = pageMetadata({
   description: "Partner with the NUS Students' Union: sponsors, giveaways, events and programmes that reach NUS undergraduates.",
   path: PATH,
   ogTitle: "Partnerships",
-  section: "About",
 });
 
 const faq = faqEntries([

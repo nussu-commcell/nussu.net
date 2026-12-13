@@ -15,7 +15,6 @@ export const metadata: Metadata = pageMetadata({
   description: "How NUS students raise issues with NUSSU: the feedback form, role mailboxes and Instagram, plus who to ask for what.",
   path: PATH,
   ogTitle: "Student Feedback",
-  section: "About",
 });
 
 const faq = faqEntries([

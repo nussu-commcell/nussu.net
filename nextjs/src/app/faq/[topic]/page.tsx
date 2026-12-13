@@ -15,7 +15,7 @@ export const generateStaticParams = () => FAQ_TOPICS.map((t) => ({ topic: t.slug
 export async function generateMetadata({ params }: { params: Promise<{ topic: string }> }): Promise<Metadata> {
   const t = faqTopic((await params).topic);
   if (!t) return {};
-  return pageMetadata({ title: titleFor(t.seoLabel), description: t.description, path: `/faq/${t.slug}`, ogTitle: t.name, section: "FAQ" });
+  return pageMetadata({ title: titleFor(t.seoLabel), description: t.description, path: `/faq/${t.slug}`, ogTitle: t.name });
 }
 
 export default async function FaqTopicPage({ params }: { params: Promise<{ topic: string }> }) {

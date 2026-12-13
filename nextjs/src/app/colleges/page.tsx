@@ -16,7 +16,6 @@ export const metadata: Metadata = pageMeta({
   label: "Colleges",
   description: "The five NUS residential colleges on the NUSSU Council: CAPT, RC4, Tembusu, Ridge View and Acacia, and how a college differs from a hall.",
   path: PATH,
-  eyebrow: "Freshman",
 });
 
 const faq: FaqEntry[] = [

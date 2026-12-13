@@ -11,7 +11,7 @@ export const generateStaticParams = () => committees.map((c) => ({ slug: c.slug 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const c = committeeBySlug((await params).slug);
   if (!c) return {};
-  return pageMetadata({ title: pageTitle(c.seo.title), description: c.seo.description, path: `/committees/${c.slug}`, ogTitle: c.name, section: "Committees" });
+  return pageMetadata({ title: pageTitle(c.seo.title), description: c.seo.description, path: `/committees/${c.slug}`, ogTitle: c.name });
 }
 
 export default async function Committee({ params }: { params: Promise<{ slug: string }> }) {

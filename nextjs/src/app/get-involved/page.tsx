@@ -15,7 +15,6 @@ export const metadata: Metadata = pageMetadata({
   description: "Get involved with NUSSU: committees, Union Camp and Supernova, constituent clubs, volunteering, halls and funded student projects.",
   path: PATH,
   ogTitle: "Get Involved",
-  section: "About",
 });
 
 const faq = faqEntries([

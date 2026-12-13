@@ -14,7 +14,6 @@ export const metadata: Metadata = pageMetadata({
   description: "Privacy on nussu.net: the analytics, advertising and embedded services this site loads, what they collect and how to opt out.",
   path: PATH,
   ogTitle: "Privacy",
-  section: "Legal",
 });
 
 const P = ({ t }: { t: string }) => (

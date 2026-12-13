@@ -10,7 +10,7 @@ export const generateStaticParams = () => halls.map((h) => ({ slug: h.slug }));
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const e = hallBySlug((await params).slug);
   if (!e) return {};
-  return pageMeta({ label: e.seo.title, description: e.seo.description, path: `/halls/${e.slug}`, eyebrow: "Halls" });
+  return pageMeta({ label: e.seo.title, description: e.seo.description, path: `/halls/${e.slug}` });
 }
 
 export default async function HallPage({ params }: { params: Promise<{ slug: string }> }) {

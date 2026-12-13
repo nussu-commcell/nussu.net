@@ -10,7 +10,7 @@ export const generateStaticParams = () => houses.map((h) => ({ slug: h.slug }));
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const e = houseBySlug((await params).slug);
   if (!e) return {};
-  return pageMeta({ label: e.seo.title, description: e.seo.description, path: `/houses/${e.slug}`, eyebrow: "Houses" });
+  return pageMeta({ label: e.seo.title, description: e.seo.description, path: `/houses/${e.slug}` });
 }
 
 export default async function HousePage({ params }: { params: Promise<{ slug: string }> }) {

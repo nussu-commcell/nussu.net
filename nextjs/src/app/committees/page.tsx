@@ -18,7 +18,6 @@ export const metadata: Metadata = pageMetadata({
   description: "The NUSSU committees and units: Student Welfare, Student Life, BizCom, The Ridge, ISR, commIT and more. What each does and how NUS students join.",
   path: PATH,
   ogTitle: "NUSSU Committees",
-  section: "About",
 });
 
 const faq = faqEntries([

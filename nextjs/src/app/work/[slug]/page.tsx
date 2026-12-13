@@ -11,8 +11,7 @@ export const generateStaticParams = () => work.map((w) => ({ slug: w.slug }));
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const item = workBySlug((await params).slug);
   if (!item) return {};
-  const image = { url: item.cover.src, width: item.cover.width, height: item.cover.height, alt: item.cover.alt || item.title.trim() };
-  return seoMetadata(`/work/${item.slug}`, image);
+  return seoMetadata(`/work/${item.slug}`);
 }
 
 /** Dates and places as printed on each page. Student Life Fair, Freshman Welfare Gift and Exam Welfare Pack have no reliable date, so they are CreativeWork. */

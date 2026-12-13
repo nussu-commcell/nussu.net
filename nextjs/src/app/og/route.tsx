@@ -1,46 +1,63 @@
 import { ImageResponse } from "next/og";
-import { FRUTIGER_BOLD_B64, WORDMARK_PNG_B64 } from "./assets";
+import { LOGO_SVG_B64, MANROPE_EXTRABOLD_B64, MANROPE_REGULAR_B64 } from "./assets";
 
 /**
- * Share image for pages without a photo of their own: /og?title=<Title>&eyebrow=<Section>
- * 1200x630, NUSSU look (ground #fafafa, Frutiger Bold title, navy wordmark, orange accent).
+ * Link preview card for pages without a photo: /og?title=<Title>&desc=<One line>&path=</page>
+ * 1200x630, the shared page layout (same as the library card nussu-og-page-template.html):
+ * orange bar on the left, logo top left, title, one-line description, url bottom left. Manrope, navy on white.
+ * Pages build the url with ogCardImage() in src/lib/og-card.ts; /og?title=...&eyebrow=... links shared earlier still draw (no description).
  */
 const W = 1200;
 const H = 630;
-const INK = "#111";
-const GROUND = "#fafafa";
-const ORANGE = "#ef7b00";
-const GREY = "#808080";
+const INK = "#0B1B3A";
+const MUTED = "#4A556B";
+const ORANGE = "#F28C00";
+const LOGO_H = 52;
+const LOGO_W = Math.round((LOGO_H * 1667) / 452); // viewBox 1667x452
 
-const clean = (v: string | null, max: number, fallback: string) => {
+const clean = (v: string | null, max: number, fallback = "") => {
   const s = (v ?? "").replace(/\s+/g, " ").trim().slice(0, max);
   return s || fallback;
+};
+
+const toBuffer = (b64: string) => {
+  const b = Buffer.from(b64, "base64");
+  return b.buffer.slice(b.byteOffset, b.byteOffset + b.byteLength) as ArrayBuffer;
 };
 
 export async function GET(request: Request) {
   const { searchParams } = new URL(request.url);
   const title = clean(searchParams.get("title"), 90, "NUS Students' Union (NUSSU)");
-  const eyebrow = clean(searchParams.get("eyebrow"), 40, "NUSSU");
+  const desc = clean(searchParams.get("desc"), 160);
+  const rawPath = clean(searchParams.get("path"), 100);
+  const path = rawPath.startsWith("/") && rawPath !== "/" ? rawPath : "";
+  const url = `nussu.net${path}`;
 
-  const font = Buffer.from(FRUTIGER_BOLD_B64, "base64");
-  const markSrc = `data:image/png;base64,${WORDMARK_PNG_B64}`;
-
-  const size = title.length <= 24 ? 124 : title.length <= 44 ? 100 : title.length <= 64 ? 82 : 68;
+  const n = title.length;
+  const size = n <= 28 ? 72 : n <= 44 ? 62 : n <= 64 ? 52 : 44;
 
   return new ImageResponse(
     (
-      <div style={{ width: W, height: H, display: "flex", flexDirection: "column", justifyContent: "space-between", background: GROUND, padding: "64px 80px 72px 80px", fontFamily: "Frutiger Bold", position: "relative" }}>
-        <div style={{ position: "absolute", left: 0, top: 0, width: 24, height: H, background: ORANGE }} />
-        <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-          <img src={markSrc} width={217} height={60} alt="" />
-          <div style={{ display: "flex", fontSize: 30, color: GREY, letterSpacing: 1 }}>nussu.net</div>
-        </div>
-        <div style={{ display: "flex", flexDirection: "column" }}>
-          <div style={{ display: "flex", fontSize: 34, color: ORANGE, textTransform: "uppercase", letterSpacing: 4, marginBottom: 28 }}>{eyebrow}</div>
-          <div style={{ display: "flex", fontSize: size, lineHeight: 1.1, color: INK, letterSpacing: -2, maxWidth: 1000 }}>{title}</div>
+      <div style={{ width: W, height: H, display: "flex", background: "#FFFFFF", color: INK, fontFamily: "Manrope", position: "relative" }}>
+        <div style={{ position: "absolute", left: 0, top: 0, width: 12, height: H, background: ORANGE }} />
+        <div style={{ position: "absolute", top: 64, right: 72, bottom: 60, left: 84, display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
+          <img src={`data:image/svg+xml;base64,${LOGO_SVG_B64}`} width={LOGO_W} height={LOGO_H} alt="" style={{ alignSelf: "flex-start" }} />
+          <div style={{ display: "flex", flexDirection: "column" }}>
+            <div style={{ display: "flex", fontWeight: 800, fontSize: size, lineHeight: 1.08, letterSpacing: -0.02 * size, maxWidth: 1010 }}>{title}</div>
+            {desc ? <div style={{ display: "flex", marginTop: 22, fontSize: 28, lineHeight: 1.35, color: MUTED, maxWidth: 900, fontWeight: 400 }}>{desc}</div> : null}
+          </div>
+          <div style={{ display: "flex", fontSize: 24, color: MUTED, fontWeight: 400 }}>{url}</div>
         </div>
       </div>
     ),
-    { width: W, height: H, fonts: [{ name: "Frutiger Bold", data: font.buffer.slice(font.byteOffset, font.byteOffset + font.byteLength) as ArrayBuffer, weight: 400, style: "normal" }], headers: { "cache-control": "public, max-age=31536000, immutable" } },
+    {
+      width: W,
+      height: H,
+      fonts: [
+        { name: "Manrope", data: toBuffer(MANROPE_REGULAR_B64), weight: 400, style: "normal" },
+        { name: "Manrope", data: toBuffer(MANROPE_EXTRABOLD_B64), weight: 800, style: "normal" },
+      ],
+      headers: { "cache-control": "public, max-age=31536000, immutable" },
+    },
   );
 }

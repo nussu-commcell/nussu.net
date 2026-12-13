@@ -18,7 +18,6 @@ export async function generateMetadata({ params }: { params: Promise<{ year: str
     description: `NUS events ${year}: ${nussu.length} NUSSU items and ${others.length} club, hall and student group events, from ${issues.length} weekly issues.`,
     path: `/events/${year}`,
     ogTitle: `NUS Events ${year}`,
-    eyebrow: "Events",
   });
 }
 

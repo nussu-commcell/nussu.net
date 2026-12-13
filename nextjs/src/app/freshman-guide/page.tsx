@@ -13,7 +13,6 @@ export const metadata: Metadata = pageMeta({
   label: "Freshman Guide",
   description: "The NUS orientation timeline for freshmen: camps, FOP, RAG & Flag, Student Life Fair and Supernova, with 2026 dates and links.",
   path: PATH,
-  eyebrow: "Freshman",
 });
 
 const faq: FaqEntry[] = [

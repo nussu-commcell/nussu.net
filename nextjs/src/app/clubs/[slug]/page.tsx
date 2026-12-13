@@ -10,7 +10,7 @@ export const generateStaticParams = () => clubs.map((c) => ({ slug: c.slug }));
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const club = clubBySlug((await params).slug);
   if (!club) return {};
-  return campusMetadata({ title: club.seo.title, description: club.seo.description, path: `/clubs/${club.slug}`, ogTitle: club.short, eyebrow: "NUSSU club" });
+  return campusMetadata({ title: club.seo.title, description: club.seo.description, path: `/clubs/${club.slug}`, ogTitle: club.short });
 }
 
 export default async function ClubRoute({ params }: { params: Promise<{ slug: string }> }) {
