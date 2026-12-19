@@ -1,0 +1,102 @@
+{
+  "business": [
+    {
+      "file": "/images/clubs/business-1.webp",
+      "alt": "Runners and volunteers gathered at the start line of the BizAd Charity Run, the NUS Business Club's flagship charity event",
+      "source": "https://www.nusbcr.com",
+      "licence": "event organisers' own photo (BizAd Charity Run website)"
+    },
+    {
+      "file": "/images/clubs/business-2.webp",
+      "alt": "The first woman runner breaking the finish tape at the BizAd Charity Run",
+      "source": "https://www.nusbcr.com",
+      "licence": "event organisers' own photo (BizAd Charity Run website)",
+      "position": "50% 40%"
+    }
+  ],
+  "computing": [
+    {
+      "file": "/images/clubs/computing-1.webp",
+      "alt": "Students watching the stage at COM Bash, the NUS Students' Computing Club's annual party in the Glassdome",
+      "source": "https://www.flickr.com/photos/137141057@N04/albums/72177720328798171/",
+      "licence": "club's own post (NUS Students' Computing Club Flickr album AY24/25 COM Bash)"
+    },
+    {
+      "file": "/images/clubs/computing-2.webp",
+      "alt": "Students at a booth talking to members of the NUS SoC AI Society during Computing Day, organised by the NUS Students' Computing Club",
+      "source": "https://www.flickr.com/photos/137141057@N04/albums/72177720328988801/",
+      "licence": "club's own post (NUS Students' Computing Club Flickr album AY24/25 Computing Day)"
+    }
+  ],
+  "law": [
+    {
+      "file": "/images/clubs/law-1.webp",
+      "alt": "The 47th Law Club Management Committee in formal wear on the steps outside the NUS Faculty of Law",
+      "source": "https://www.nuslawclub.com",
+      "licence": "club's own post (NUS Law Club website)"
+    },
+    {
+      "file": "/images/clubs/law-2.webp",
+      "alt": "NUS Law Club members in costumes and masks posing together at a Law Club event",
+      "source": "https://www.nuslawclub.com/events-1",
+      "licence": "club's own post (NUS Law Club website, Events page)"
+    }
+  ],
+  "science": [
+    {
+      "file": "/images/clubs/science-1.webp",
+      "alt": "Freshmen and seniors in light blue shirts posing behind the SCAMP letters at Science Camp, run by the NUS Science Club",
+      "source": "https://www.nussciencelife.com/science-camp",
+      "licence": "club's own post (NUS Science Club website)"
+    },
+    {
+      "file": "/images/clubs/science-2.webp",
+      "alt": "Freshmen and committee members gathered behind the SOW letters at Science Orientation Week, run by the NUS Science Club",
+      "source": "https://www.nussciencelife.com/science-orientation-week",
+      "licence": "club's own post (NUS Science Club website)"
+    }
+  ],
+  "community-service": [
+    {
+      "file": "/images/clubs/community-service-1.webp",
+      "alt": "A large group of NUS Community Service Club volunteers kneeling and standing together for a group photo",
+      "source": "https://www.nus-csc.org/",
+      "licence": "club's own post (NUS Community Service Club website)"
+    },
+    {
+      "file": "/images/clubs/community-service-2.webp",
+      "alt": "Two NUS Community Service Club members in club event shirts seated at a table during a club activity",
+      "source": "https://www.nus-csc.org/",
+      "licence": "club's own post (NUS Community Service Club website)"
+    }
+  ],
+  "medicine-and-nursing": [
+    {
+      "file": "/images/clubs/medicine-and-nursing-1.webp",
+      "alt": "MedNurse RAG 2023 performers on stage in front of their hand built floats at NUS RAG Day",
+      "source": "https://sma.org.sg/news/2024/May/MedNurse-RAG-and-Flag-Champions-of-2023",
+      "licence": "SMA News article by a MedNurse student; photo credit Ooi Wei Chern, used with credit"
+    },
+    {
+      "file": "/images/clubs/medicine-and-nursing-2.webp",
+      "alt": "MedNurse RAG and Flag 2023 committee and participants in red and black shirts posing together",
+      "source": "https://sma.org.sg/news/2024/May/MedNurse-RAG-and-Flag-Champions-of-2023",
+      "licence": "SMA News article by a MedNurse student; photo credited to MedNurse Flag"
+    }
+  ],
+  "political-association": [
+    {
+      "file": "/images/clubs/political-association-1.webp",
+      "alt": "Audience and guests seated in the lecture theatre at the NUS Students' Political Association Kent Ridge Ministerial Forum 2023",
+      "source": "https://t.me/s/nuspasg/407",
+      "licence": "club's own post (NUSPA Telegram channel)"
+    },
+    {
+      "file": "/images/clubs/political-association-2.webp",
+      "alt": "A moderator and guest speaker on stage at the NUS Students' Political Association Kent Ridge Ministerial Forum 2023",
+      "source": "https://t.me/s/nuspasg/407",
+      "licence": "club's own post (NUSPA Telegram channel)",
+      "position": "70% 50%"
+    }
+  ]
+}
